@@ -22,3 +22,6 @@ Medidas tomadas no modelo de 576x1024; aplicar em proporção.
 - "Leia a legenda" também numa caixa amarela com texto preto: `"rodape_destaque": true`.
 - O vídeo final sai sempre sem som e sem música.
 - Modelo de configuração: `video-debentures-cra-cri/texto.json`.
+
+## Posição do texto (preferência do Marcus)
+- Sempre centralizar o bloco de texto na vertical, no meio da tela, mesmo que cubra o rosto.
