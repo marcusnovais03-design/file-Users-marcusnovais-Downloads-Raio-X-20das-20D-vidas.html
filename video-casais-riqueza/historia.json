@@ -1,16 +1,17 @@
 {
   "linhas": [
     "Sozinho você *junta dinheiro.*",
-    "Juntos vocês *constroem riqueza.*",
+    "Juntos vocês *constroem*",
+    "*riqueza.*",
     "",
     "Concorda? 👇",
     "",
     "Siga *@mnovais* para",
     "construir riqueza."
   ],
-  "tamanho_titulo": 52,
-  "y": 0.38,
-  "tamanho": 52,
+  "tamanho_titulo": 56,
+  "y": 0.364,
+  "tamanho": 56,
   "passo": 1.32,
   "paragrafo": 0.7,
   "escurecer": 0.4
