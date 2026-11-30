@@ -1,0 +1,22 @@
+{
+  "linhas": [
+    "Saldo investido:",
+    "*R$ 890.000,00*",
+    "",
+    "Reserva de emergência:",
+    "*R$ 15.000,00*",
+    "",
+    "Conta bancária:",
+    "*R$ 1.000,00*",
+    "",
+    "Eu: \"não posso,",
+    "não tenho dinheiro.\"",
+    "Isso é disciplina."
+  ],
+  "tamanho_titulo": 54,
+  "y": 0.3,
+  "tamanho": 54,
+  "passo": 1.32,
+  "paragrafo": 0.6,
+  "escurecer": 0.4
+}
