@@ -4,8 +4,8 @@ Duração alvo: 60 a 75 segundos. Linha: leitura → tradução → tensão → 
 Visual: Marcus falando para a câmera; textos na tela no novo padrão (letra branca, destaque amarelo no preto).
 
 ## 1. Gancho (0–5s)
-**Fala:** "Na sexta eu estive num encontro com empresários. E saí de lá preocupado."
-**Texto na tela:** O que eu ouvi de **empresários** sobre a reforma tributária
+**Fala:** "Na sexta eu estive num encontro com empresários. E se você é empresário, tem algumas questões que precisam te preocupar agora."
+**Texto na tela:** Empresário, **preste atenção** nisso
 
 ## 2. Leitura: o que está acontecendo (5–18s)
 **Fala:** "A maioria está deixando para entender a reforma tributária em 2027. Só que 2027 é quando a conta começa a chegar. E muita gente vai ter surpresa, inclusive imposto bem maior do que esperava."
