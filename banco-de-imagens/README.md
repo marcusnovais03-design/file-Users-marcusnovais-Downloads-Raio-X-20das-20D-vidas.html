@@ -17,3 +17,15 @@ As demais fotos (02 a 13) são de trabalhos anteriores e podem ser usadas para v
 O modelo de tela dividida (gráfico em cima e foto embaixo, de `carrossel-bluechips-segundo-turno`) foi usado só uma vez e **não** é o padrão.
 
 As fotos 14 (`14-camisa-branca-selfie.jpg`) e 15 (`15-pensativo-camisa-polo.jpg`) também estão disponíveis.
+
+## NOVO PADRÃO VISUAL (a partir de 30/11/2026, vale para carrosséis e stories)
+
+Substitui o modelo de fundos alternados azul-marinho/creme. Referência: `carrossel-come-cotas/stories.html` (story-01 a 03).
+
+- **Fundo:** foto do Marcus em **todos os slides**, escurecida com preto transparente (`rgba(0,0,0,.66)`). Pode repetir as fotos do banco.
+- **Letras:** brancas. Título em Inter Display, peso 900, caixa alta, grande.
+- **Destaques:** amarelo `#f3d46e` sobre faixa preta (no lugar do vermelho).
+- **Etiqueta acima do título:** texto amarelo pequeno, caixa alta, espaçado, sem fundo.
+- **Distribuição:** bloco de texto alinhado à esquerda na parte de baixo (sobre o corpo), rosto livre em cima.
+- **Sem quadros ou caixas de fundo** no texto. Gráficos e números podem entrar, em branco/amarelo, sem caixas pesadas.
+- Rodapé "Marcus Novais | Planejador Financeiro, CFP®" nos carrosséis; numeração discreta.
