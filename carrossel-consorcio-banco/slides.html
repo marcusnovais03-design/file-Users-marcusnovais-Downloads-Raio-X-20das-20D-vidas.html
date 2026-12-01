@@ -20,13 +20,13 @@
 <body>
 <script>
 const S=[
-['p1','50% 15%',`<div class="tag">Consórcio</div><h1>🚫 Evite fazer consórcio <span class="y">no banco</span></h1><p>Explico 👉</p>`],
-['p2','50% 30%',`<div class="tag">O que acontece no banco</div><h1>É balcão: <span class="y">"temos essa carta aqui, fecha?"</span></h1><p>O gerente oferece a primeira carta que aparece na tela. <b>Sem estudo de grupo, prazo, taxa de administração ou estratégia de lance.</b></p>`],
-['p3','100% 30%',`<div class="tag">O preço disso</div><h1>Você entra no grupo <span class="y">que estava disponível naquele dia</span></h1><p>Muitas vezes com taxa de administração alta e prazo maior do que precisava. <b>Não o ideal para o seu objetivo.</b></p>`],
-['p4','60% 35%',`<div class="tag">Depois da assinatura</div><h1>O atendimento <span class="y">some</span></h1><p>Precisou de informação? "Liga na central." Foi contemplado? "Liga na central." Quer entender lance embutido ou redução de parcela? <b class="y">"Liga na central."</b></p>`],
-['p5','50% 20%',`<div class="tag">Por que isso acontece</div><h1>O incentivo termina na assinatura. <span class="y">O seu problema começa ali.</span></h1><p>Para o banco, consórcio é <b>meta batida</b>, não relacionamento.</p>`],
-['p6','50% 30%',`<div class="tag">O erro mais caro</div><h1>A carta vira só <span class="y">"sonho"</span></h1><p>Quando poderia ser <b>estratégia de alavancagem patrimonial</b>, com grupo escolhido a dedo e lance planejado.</p>`],
-['p1','50% 15%',`<div class="tag">Consórcio é estratégia</div><h1>Quer estruturar um consórcio <span class="y">de forma eficiente?</span></h1><p><b class="y">Acesse o link na BIO e me chame.</b></p>`],
+['a','50% 20%',`<div class="tag">Consórcio</div><h1>🚫 Evite fazer consórcio <span class="y">no banco</span></h1><p>Explico 👉</p>`],
+['b','50% 20%',`<div class="tag">O que acontece no banco</div><h1>É balcão: <span class="y">"temos essa carta aqui, fecha?"</span></h1><p>O gerente oferece a primeira carta que aparece na tela. <b>Sem estudo de grupo, prazo, taxa de administração ou estratégia de lance.</b></p>`],
+['a','50% 20%',`<div class="tag">O preço disso</div><h1>Você entra no grupo <span class="y">que estava disponível naquele dia</span></h1><p>Muitas vezes com taxa de administração alta e prazo maior do que precisava. <b>Não o ideal para o seu objetivo.</b></p>`],
+['b','50% 20%',`<div class="tag">Depois da assinatura</div><h1>O atendimento <span class="y">some</span></h1><p>Precisou de informação? "Liga na central." Foi contemplado? "Liga na central." Quer entender lance embutido ou redução de parcela? <b class="y">"Liga na central."</b></p>`],
+['a','50% 20%',`<div class="tag">Por que isso acontece</div><h1>O incentivo termina na assinatura. <span class="y">O seu problema começa ali.</span></h1><p>Para o banco, consórcio é <b>meta batida</b>, não relacionamento.</p>`],
+['b','50% 20%',`<div class="tag">O erro mais caro</div><h1>A carta vira só <span class="y">"sonho"</span></h1><p>Quando poderia ser <b>estratégia de alavancagem patrimonial</b>, com grupo escolhido a dedo e lance planejado.</p>`],
+['a','50% 20%',`<div class="tag">Consórcio é estratégia</div><h1>Quer estruturar um consórcio <span class="y">de forma eficiente?</span></h1><p><b class="y">Acesse o link na BIO e me chame.</b></p>`],
 ];
 S.forEach(([img,pos,h],i)=>{ const s=document.createElement('section'); s.className='slide';
   s.innerHTML=`<img src="img/${img}.jpg" style="object-position:${pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t">${h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
