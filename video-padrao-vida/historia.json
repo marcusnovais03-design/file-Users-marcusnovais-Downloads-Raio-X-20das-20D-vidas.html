@@ -1,20 +1,23 @@
 {
   "linhas": [
     "Tem gente que investe para não",
-    "depender mais do salário e, no meio",
-    "do caminho, sobe tanto o padrão de",
-    "vida que passa a precisar ainda",
+    "depender mais do *salário* e, no meio",
+    "do caminho, sobe tanto o *padrão de*",
+    "*vida* que passa a precisar ainda",
     "mais dele.",
     "",
     "Ganhar mais dinheiro e conquistar",
     "*independência financeira* não são,",
-    "necessariamente, a mesma coisa."
+    "necessariamente, a mesma coisa.",
+    "",
+    "Siga *@mnovais* para construir",
+    "sua independência financeira."
   ],
   "tamanho_titulo": 50,
   "tamanho": 50,
   "passo": 1.32,
-  "paragrafo": 0.7,
+  "paragrafo": 1.4,
   "escurecer": 0.4,
-  "y": 0.353,
+  "y": 0.296,
   "alinhar": "centro"
 }
