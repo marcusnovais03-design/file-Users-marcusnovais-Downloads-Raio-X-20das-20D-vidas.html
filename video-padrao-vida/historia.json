@@ -1,0 +1,19 @@
+{
+  "linhas": [
+    "Tem gente que investe para não",
+    "depender mais do salário e, no meio",
+    "do caminho, sobe tanto o padrão de",
+    "vida que passa a precisar ainda",
+    "mais dele.",
+    "",
+    "Ganhar mais dinheiro e conquistar",
+    "*independência financeira* não são,",
+    "necessariamente, a mesma coisa."
+  ],
+  "tamanho_titulo": 50,
+  "tamanho": 50,
+  "passo": 1.32,
+  "paragrafo": 0.7,
+  "escurecer": 0.4,
+  "y": 0.353
+}
