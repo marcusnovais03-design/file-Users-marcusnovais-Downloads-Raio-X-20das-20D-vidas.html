@@ -59,7 +59,9 @@ def main(spec_path, src, out):
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                          "-of", "csv=p=0", src]).decode())
     dur = min(dur, sp.get("duracao", dur))
-    vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];"
+    pre = sp.get("pre_filtro", "")  # ex.: "delogo=..." para apagar legenda já gravada no vídeo
+    pre = pre + "," if pre else ""
+    vf = (f"[0:v]{pre}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];"
           f"[v][1:v]overlay=0:0,format=yuv420p")
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", src, "-i", tmp, "-filter_complex", vf,
                            "-an", "-t", f"{dur:.3f}", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
