@@ -8,16 +8,13 @@
     "",
     "Ganhar mais dinheiro e conquistar",
     "*independência financeira* não são,",
-    "necessariamente, a mesma coisa.",
-    "",
-    "Siga *@mnovais* para construir",
-    "sua independência financeira."
+    "necessariamente, a mesma coisa."
   ],
-  "tamanho_titulo": 50,
-  "tamanho": 50,
+  "tamanho_titulo": 44,
+  "tamanho": 44,
   "passo": 1.32,
   "paragrafo": 1.4,
   "escurecer": 0.4,
-  "y": 0.296,
+  "y": 0.367,
   "alinhar": "centro"
 }
