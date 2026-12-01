@@ -37,6 +37,9 @@ def main(spec_path, src, out):
             continue
         line, emo = split_emoji(line)
         x = x0
+        if sp.get("alinhar") == "centro":  # centraliza cada linha na horizontal
+            tw = f.getlength(line.replace("*", "")) + (s * 1.2 if emo else 0)
+            x = (W - tw) / 2
         for j, part in enumerate(re.split(r"\*", line)):
             if not part:
                 continue

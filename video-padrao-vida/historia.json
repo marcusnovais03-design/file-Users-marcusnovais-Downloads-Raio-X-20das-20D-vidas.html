@@ -15,5 +15,6 @@
   "passo": 1.32,
   "paragrafo": 0.7,
   "escurecer": 0.4,
-  "y": 0.353
+  "y": 0.353,
+  "alinhar": "centro"
 }
