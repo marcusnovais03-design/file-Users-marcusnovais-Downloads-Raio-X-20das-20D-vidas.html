@@ -86,12 +86,6 @@ def static_layer():
     y = 150
     for line in TITLE:
         tw = d.textlength(line, font=f); stroke_text(d, ((W - tw) / 2, y), line, f, WHITE, 7); y += lh
-    # marca "enriquecer"
-    fp = ImageFont.truetype(PLAY, 92); fp.set_variation_by_axes([400])
-    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).text(
-        ((W - d.textlength('enriquecer', font=fp)) / 2, 1690), 'enriquecer', font=fp, fill=(0, 0, 0, 200), stroke_width=4, stroke_fill=(0, 0, 0, 200))
-    im = Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)), im); d = ImageDraw.Draw(im)
-    d.text(((W - d.textlength('enriquecer', font=fp)) / 2, 1688), 'enriquecer', font=fp, fill=WHITE)
     return im
 
 @lru_cache(None)
