@@ -32,7 +32,7 @@ const S=[
 ['w4','50% 15%',`<div class="tag">A lição</div><h1>Riqueza de verdade é <span class="y">tempo, disciplina e propósito</span></h1><p><b class="y">Qual desses fatos mais te marcou?</b> Comenta aqui 👇</p>`]];
 const CRED={"w1": "Foto: USA International Trade Administration (domínio público)", "w2": "Foto: TEDizen / Wikimedia Commons, CC BY 2.0", "w3": "Foto: anuário da Woodrow Wilson High School (domínio público)", "w4": "Foto: Mark Hirschey / Wikimedia Commons, CC BY-SA 2.0", "w5": "Foto: Anthony Quintano / Wikimedia Commons, CC BY 4.0", "w6": "Foto: Gage Skidmore / Wikimedia Commons, CC BY-SA 2.0", "w7": "Foto: Casa Branca (domínio público)"};
 S.forEach(([img,pos,h],i)=>{ const s=document.createElement('section'); s.className='slide';
-  s.innerHTML=`<img src="img/${img}.jpg" style="object-position:${pos}"><div class="dim"></div><div class="cred">${CRED[img]||""}</div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t">${h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
+  s.innerHTML=`<img src="img/${img}.jpg" style="object-position:${pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t">${h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
   document.body.appendChild(s); });
 const all=[...document.querySelectorAll('.slide')];
 window.setT=()=>{};
