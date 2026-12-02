@@ -19,5 +19,9 @@
   "passo": 1.32,
   "paragrafo": 0.8,
   "escurecer": 0.45,
-  "y": 0.3
+  "y": 0.3,
+  "marca": "Siga @mnovais",
+  "marca_y": 0.75,
+  "marca_tamanho": 42,
+  "marca_opacidade": 0.5
 }
