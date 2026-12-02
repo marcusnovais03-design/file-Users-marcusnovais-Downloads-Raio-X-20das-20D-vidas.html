@@ -1,0 +1,16 @@
+{
+  "linhas": [
+    "Quanto mais você olha",
+    "seus investimentos,",
+    "mais vontade tem de",
+    "*fazer alguma coisa.*"
+  ],
+  "alinhar": "centro",
+  "tamanho_titulo": 64,
+  "tamanho": 64,
+  "passo": 1.3,
+  "paragrafo": 0.8,
+  "escurecer": 0.4,
+  "marca": "@mnovais",
+  "y": 0.418
+}
