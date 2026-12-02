@@ -1,0 +1,24 @@
+{
+  "linhas": [
+    "Warren Buffett",
+    "(1930 – 2026)",
+    "",
+    "\"O mercado de ações transfere",
+    "dinheiro dos impacientes",
+    "para os pacientes.\"",
+    "",
+    "O maior investidor da história",
+    "nos deixou.",
+    "",
+    "O legado dele fica: *paciência,*",
+    "*disciplina e longo prazo.* 🌳"
+  ],
+  "alinhar": "centro",
+  "tamanho_titulo": 60,
+  "tamanho": 46,
+  "passo": 1.32,
+  "paragrafo": 0.8,
+  "escurecer": 0.45,
+  "pre_filtro": "delogo=x=8:y=408:w=462:h=50",
+  "y": 0.328
+}
