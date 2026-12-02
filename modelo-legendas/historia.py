@@ -52,6 +52,11 @@ def main(spec_path, src, out):
             txt.alpha_composite(em, (round(x + s * 0.25), round(y + s * 0.6 - em.height / 2)))
         y += s * sp.get("passo", 1.3)
 
+    if sp.get("marca"):  # marca d'água discreta (ex.: @mnovais)
+        fm = ImageFont.truetype(BOLD, sp.get("marca_tamanho", 38))
+        alpha = int(255 * sp.get("marca_opacidade", 0.4))
+        dt.text((W / 2, sp.get("marca_y", 0.16) * H), sp["marca"], font=fm,
+                fill=(255, 255, 255, alpha), anchor="mt")
     img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)))
     img.alpha_composite(txt)
     tmp = os.path.splitext(out)[0] + "_historia.png"
