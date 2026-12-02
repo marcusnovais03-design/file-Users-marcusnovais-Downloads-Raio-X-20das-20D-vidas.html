@@ -1,0 +1,23 @@
+{
+  "fonte_titulo": "fonts/Montserrat-SemiBold.ttf",
+  "fonte_caixa": "fonts/Montserrat-Medium.ttf",
+  "fonte_negrito": "fonts/Montserrat-ExtraBold.ttf",
+  "titulo": ["Como chegar no 1º MILHÃO", "começando aos 45 anos:"],
+  "titulo_cores": [null, null],
+  "titulo_escala": 1.25,
+  "titulo_escalas": [1.0, 1.0],
+  "titulo_y": 0.25,
+  "caixas": [
+    ["Dos 45 aos 50, invista R$ 3.000 por mês.", "Com 50 anos terá → R$ 239.567,35"],
+    ["Dos 50 aos 55, invista R$ 2.000 por mês.", "Com 55 anos terá → R$ 577.182,68"],
+    ["Dos 55 aos 60, invista R$ 1.500 por mês.", "Com 60 anos terá → R$ 1.125.584,73"]
+  ],
+  "caixa_escala": 1.15,
+  "caixa_gap": 30,
+  "caixas_y": 0.39,
+  "rodape": ["Com uma carteira diversificada 👇"],
+  "rodape_destaque": true,
+  "rodape_escala": 1.3,
+  "rodape_y": 0.72,
+  "rodape_em": 0
+}
