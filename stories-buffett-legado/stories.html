@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Stories Buffett</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Inter",sans-serif; color:#fff; background:#000; }
+  .st { width:1080px; height:1920px; position:relative; overflow:hidden; }
+  body.single .st { display:none; } body.single .st.on { display:block; }
+  .st > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .dim { position:absolute; inset:0; background:rgba(0,0,0,.66); }
+  .t { position:absolute; left:70px; right:70px; }
+  .tag { font-weight:900; font-size:30px; letter-spacing:.14em; text-transform:uppercase; color:#f3d46e; }
+  h1 { font-family:"Inter Display","Inter",sans-serif; font-weight:900; text-transform:uppercase; font-size:88px; line-height:1.02; letter-spacing:-.045em; margin-top:14px; }
+  p { font-size:42px; line-height:1.28; font-weight:500; margin-top:24px; }
+  p b { font-weight:800; }
+  .y { color:#f3d46e; background:#000; padding:0 .12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .big { font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:120px; line-height:1; letter-spacing:-.04em; margin-top:18px; }
+  .arrow { font-size:60px; font-weight:900; color:#f3d46e; margin:6px 0; }
+</style></head>
+<body>
+<section class="st"><img src="a.jpg" style="object-position:50% 30%"><div class="dim"></div>
+ <div class="t" style="top:1000px"><div class="tag">1930 – 2026</div>
+  <h1>Morre Warren Buffett, <span class="y">o maior investidor da história</span></h1>
+  <p>Ele deixou um histórico que poucos no mundo conseguem igualar.</p></div>
+</section>
+<section class="st"><img src="b.jpg" style="object-position:50% 20%"><div class="dim"></div>
+ <div class="t" style="top:860px"><div class="tag">O número que resume tudo</div>
+  <div class="big">US$ 100 <span style="font-size:60px">em 1965</span></div>
+  <div class="arrow">↓</div>
+  <div class="big"><span class="y">US$ 7 milhões</span></div>
+  <p>O mesmo valor no S&amp;P 500 virou cerca de <b>US$ 50 mil</b>. A diferença? <b class="y">Paciência, disciplina e tempo.</b></p></div>
+</section>
+<section class="st"><img src="c.jpg" style="object-position:50% 15%"><div class="dim"></div>
+ <div class="t" style="top:820px">
+  <h1 style="font-size:80px">Se tivesse investido US$ 100 com o Buffett em 1965, <span class="y">você teria aguentado até hoje?</span></h1></div>
+</section>
+<script>
+const all=[...document.querySelectorAll('.st')];
+window.show=i=>{document.body.classList.add('single');all.forEach((s,j)=>s.classList.toggle('on',j===i));};
+</script>
+</body></html>
