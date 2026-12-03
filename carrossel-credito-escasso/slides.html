@@ -25,7 +25,7 @@ const S=[
 ['a','58% 30%',`<div class="tag">O outro lado da crise</div><h1>É na crise que estão <span class="y">as melhores oportunidades</span></h1><p>Estoque com desconto, fornecedor aceitando negociar, concorrente fragilizado à venda. <b>Mas só aproveita quem tem fôlego.</b></p>`],
 ['b','56% 30%',`<div class="tag">A tensão</div><h1>2027 pode ser <span class="y">um ano difícil</span></h1><p>Juros altos, consumo mais fraco e crédito caro. Quem entrar sem colchão vai <b>correr atrás do banco no pior momento</b>. Quem entrar preparado vai ditar as regras.</p>`],
 ['a','58% 30%',`<div class="tag">Como eu olho para isso</div><h1>Não basta ter caixa. <span class="y">Tem que ser caixa bem investido.</span></h1><p>Dinheiro parado perde para a inflação. Caixa estratégico <b>rende, tem liquidez e está pronto</b> para quando a oportunidade aparecer.</p>`],
-['b','56% 30%',`<div class="tag">Prepare-se agora</div><h1>Quer estar pronto para <span class="y">a próxima crise?</span></h1><p><b class="y">Acesse o link na BIO e me chame.</b></p>`]];
+['b','56% 30%',`<div class="tag">Prepare-se agora</div><h1>Quer saber como preparar o seu caixa <span class="y">para 2027?</span></h1><p><b class="y">Acesse o link na BIO e me chame.</b></p>`]];
 S.forEach(([img,pos,h],i)=>{ const s=document.createElement('section'); s.className='slide';
   s.innerHTML=`<img src="img/${img}.jpg" style="object-position:${pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t">${h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
   document.body.appendChild(s); });
