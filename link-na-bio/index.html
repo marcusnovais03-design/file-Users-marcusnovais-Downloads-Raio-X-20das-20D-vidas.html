@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Marcus Novais | Assessor de Investimentos</title>
-<meta name="description" content="Assessor de Investimentos CFP® e CGA. Planejamento financeiro 360°, investimentos, previdência e sucessão patrimonial.">
-<meta property="og:title" content="Marcus Novais | Assessor de Investimentos">
-<meta property="og:description" content="Planejamento financeiro 360° para você investir com estratégia.">
+<title>Marcus Novais | Planejador Financeiro CFP®</title>
+<meta name="description" content="Marcus Novais — Planejador Financeiro, CFP® e Assessor de Investimentos.">
+<meta property="og:title" content="Marcus Novais | Planejador Financeiro CFP®">
+<meta property="og:description" content="Planejador Financeiro, CFP® e Assessor de Investimentos.">
 <meta property="og:image" content="foto.jpg">
 <meta name="theme-color" content="#0b0f17">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,61 +14,47 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0b0f17; --bg2:#111827; --card:#151c2b; --line:#243049;
-    --text:#eef2f8; --muted:#9aa6bd; --gold:#d4af6a; --gold2:#f1d9a4;
-    --ok:#3ecf8e; --radius:18px;
+    --bg:#0b0f17; --card:#151c2b; --line:#243049;
+    --text:#eef2f8; --muted:#9aa6bd; --gold:#d4af6a; --gold2:#f1d9a4; --ok:#3ecf8e;
+    --radius:18px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
   body{
     font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--text);
     background:radial-gradient(1200px 600px at 50% -200px,#1b2640 0%,var(--bg) 60%) fixed,var(--bg);
     min-height:100vh;-webkit-font-smoothing:antialiased;line-height:1.55;
   }
-  .wrap{max-width:480px;margin:0 auto;padding:40px 16px 56px}
-  /* partículas de fundo */
+  .wrap{max-width:480px;margin:0 auto;padding:48px 16px 40px;min-height:100vh;display:flex;flex-direction:column}
   canvas#bg{position:fixed;inset:0;z-index:-1;opacity:.5}
 
-  /* ---------- topo ---------- */
   header{text-align:center}
-  .avatar{position:relative;width:132px;height:132px;margin:0 auto 18px}
+  .avatar{position:relative;width:140px;height:140px;margin:0 auto 20px}
   .avatar::before{
     content:"";position:absolute;inset:-5px;border-radius:50%;
     background:conic-gradient(from 0deg,var(--gold),transparent 40%,var(--gold2) 60%,transparent 85%,var(--gold));
     animation:spin 6s linear infinite;
   }
-  .avatar img,.avatar .initials{
-    position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;
-    border:4px solid var(--bg);background:var(--card);
-  }
-  .avatar .initials{display:none;align-items:center;justify-content:center;
-    font:700 44px "Playfair Display",serif;color:var(--gold)}
-  .avatar .online{position:absolute;right:8px;bottom:8px;width:18px;height:18px;border-radius:50%;
-    background:var(--ok);border:3px solid var(--bg);box-shadow:0 0 0 0 rgba(62,207,142,.6);animation:pulse 2s infinite}
+  .avatar img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid var(--bg);background:var(--card)}
+  .avatar .online{position:absolute;right:9px;bottom:9px;width:18px;height:18px;border-radius:50%;
+    background:var(--ok);border:3px solid var(--bg);animation:pulse 2s infinite}
   @keyframes spin{to{transform:rotate(360deg)}}
-  @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(62,207,142,0)}100%{box-shadow:0 0 0 0 rgba(62,207,142,0)}}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(62,207,142,.6)}70%,100%{box-shadow:0 0 0 10px rgba(62,207,142,0)}}
 
-  h1{font:700 30px/1.15 "Playfair Display",serif;letter-spacing:.2px}
-  .role{color:var(--muted);font-size:15px;margin-top:6px}
-  .badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
-  .badge{font-size:12px;font-weight:600;letter-spacing:.4px;padding:6px 12px;border-radius:999px;
-    border:1px solid rgba(212,175,106,.45);color:var(--gold2);background:rgba(212,175,106,.08)}
-  .typing{margin-top:18px;font-size:17px;font-weight:500;min-height:52px}
-  .typing b{color:var(--gold)}
-  .caret{display:inline-block;width:2px;height:18px;background:var(--gold);vertical-align:-3px;margin-left:2px;animation:blink 1s steps(1) infinite}
-  @keyframes blink{50%{opacity:0}}
+  h1{font:700 30px/1.15 "Playfair Display",serif}
+  .role{color:var(--muted);font-size:15px;margin-top:8px}
+  .role b{color:var(--gold2);font-weight:600}
 
-  /* ---------- botões ---------- */
-  .links{display:grid;gap:12px;margin-top:28px}
+  .links{display:grid;gap:12px;margin-top:32px}
   .btn{
     display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:var(--radius);
     background:var(--card);border:1px solid var(--line);color:var(--text);text-decoration:none;
-    font-weight:600;font-size:15.5px;transition:transform .2s,border-color .2s,background .2s;position:relative;overflow:hidden;
+    font-weight:600;font-size:15.5px;transition:transform .2s,border-color .2s;position:relative;overflow:hidden;
   }
   .btn:hover,.btn:focus-visible{transform:translateY(-2px);border-color:var(--gold)}
   .btn svg{width:22px;height:22px;flex:none}
-  .btn small{display:block;word-break:break-all;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:1px}
-  .btn .arrow{margin-left:auto;opacity:.5}
+  .btn > span:not(.arrow){min-width:0}
+  .btn small{display:block;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:1px;word-break:break-all}
+  .btn .arrow{margin-left:auto;opacity:.5;flex:none}
   .btn.primary{background:linear-gradient(135deg,var(--gold),#b8924b);color:#1a1307;border:none}
   .btn.primary small{color:#3b2c10}
   .btn.primary::after{
@@ -78,282 +64,77 @@
   }
   @keyframes shine{0%,60%{left:-60%}100%{left:130%}}
 
-  /* ---------- seções ---------- */
-  section{margin-top:44px}
-  h2{font:700 22px "Playfair Display",serif;margin-bottom:14px;display:flex;align-items:center;gap:10px}
-  h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
-  .about p+p{margin-top:12px}
-  .about p{color:#d3dae6;font-size:15px}
+  .fade{animation:fade .8s ease both}
+  .links .fade:nth-child(2){animation-delay:.1s}.links .fade:nth-child(3){animation-delay:.2s}
+  @keyframes fade{from{opacity:0;transform:translateY(14px)}}
 
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
-  .stat{text-align:center;padding:14px 6px;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
-  .stat strong{display:block;font:700 24px "Playfair Display",serif;color:var(--gold)}
-  .stat span{font-size:11.5px;color:var(--muted);line-height:1.3;display:block;margin-top:2px}
-
-  /* serviços em acordeão */
-  .svc{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:10px;overflow:hidden}
-  .svc button{all:unset;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;padding:16px;box-sizing:border-box;font-weight:600;font-size:15px}
-  .svc button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;border-radius:14px}
-  .svc .ico{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:rgba(212,175,106,.12);font-size:18px;flex:none}
-  .svc .plus{margin-left:auto;transition:transform .3s;color:var(--gold);font-size:20px;line-height:1}
-  .svc .body{max-height:0;transition:max-height .35s ease;padding:0 16px}
-  .svc .body p{color:var(--muted);font-size:14px;padding-bottom:16px}
-  .svc.open .plus{transform:rotate(45deg)}
-
-  /* passos */
-  .steps{counter-reset:s;display:grid;gap:10px}
-  .step{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
-  .step::before{counter-increment:s;content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
-    background:var(--gold);color:#1a1307;font-weight:700;font-size:14px}
-  .step b{display:block;font-size:15px}
-  .step span{font-size:13.5px;color:var(--muted)}
-
-  /* simulador */
-  .sim label{display:flex;justify-content:space-between;font-size:13.5px;color:var(--muted);margin:14px 0 6px}
-  .sim label output{color:var(--text);font-weight:600}
-  .sim input[type=range]{width:100%;accent-color:var(--gold);height:28px}
-  .result{margin-top:18px;padding:16px;border-radius:14px;background:var(--bg2);border:1px dashed rgba(212,175,106,.5);text-align:center}
-  .result small{color:var(--muted);font-size:12.5px}
-  .result strong{display:block;font:700 32px "Playfair Display",serif;color:var(--gold2);margin:4px 0}
-  .result .split{font-size:12.5px;color:var(--muted)}
-  .sim .btn{margin-top:14px;justify-content:center}
-
-  /* reveal */
-  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-  .reveal.in{opacity:1;transform:none}
-
-  footer{margin-top:48px;text-align:center;color:#6f7b92;font-size:11.5px;line-height:1.6}
-  footer .social{display:flex;justify-content:center;gap:14px;margin-bottom:16px}
+  footer{margin-top:auto;padding-top:48px;text-align:center;color:#6f7b92;font-size:11.5px;line-height:1.6}
+  footer .social{display:flex;justify-content:center;gap:16px;margin-bottom:14px}
   footer .social a{color:var(--muted)}
   footer .social svg{width:22px;height:22px}
 
-  @media (prefers-reduced-motion:reduce){
-    *,*::before,*::after{animation:none!important;transition:none!important}
-    .reveal{opacity:1;transform:none}
-  }
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <canvas id="bg" aria-hidden="true"></canvas>
 
 <main class="wrap">
-
-  <!-- ============ TOPO ============ -->
-  <header class="reveal">
+  <header class="fade">
     <div class="avatar">
-      <img id="foto" src="foto.jpg" alt="Foto de Marcus Novais">
-      <div class="initials" id="initials">MN</div>
+      <img src="foto.jpg" alt="Foto de Marcus Novais">
       <span class="online" title="Disponível para conversar"></span>
     </div>
-    <h1 data-cfg="nome">Marcus Novais</h1>
-    <p class="role" data-cfg="cargo">Assessor de Investimentos · Private</p>
-    <div class="badges">
-      <span class="badge">CFP®</span>
-      <span class="badge">CGA</span>
-      <span class="badge">Planejamento 360°</span>
-    </div>
-    <p class="typing" aria-live="polite">Te ajudo com <b id="typed"></b><span class="caret"></span></p>
+    <h1>Marcus Novais</h1>
+    <p class="role">Planejador Financeiro, <b>CFP®</b><br>e Assessor de Investimentos</p>
   </header>
 
-  <!-- ============ LINKS ============ -->
-  <nav class="links reveal" aria-label="Contatos">
-    <a class="btn primary" id="lnk-whats" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
+  <nav class="links" aria-label="Contatos">
+    <a class="btn primary fade" href="diagnostico.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M9 3h6v3H9z"/><path d="M15 4.5h2.5A1.5 1.5 0 0 1 19 6v14a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 20V6a1.5 1.5 0 0 1 1.5-1.5H9"/><path d="m8.5 13 2.5 2.5 4.5-5"/></svg>
+      <span>Diagnóstico Financeiro<small>Agende uma conversa gratuita</small></span>
+      <span class="arrow">→</span>
+    </a>
+    <a class="btn fade" id="lnk-whats" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.500-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
       <span>Falar comigo no WhatsApp<small>Resposta rápida · sem compromisso</small></span>
       <span class="arrow">→</span>
     </a>
-    <a class="btn" href="#simulador">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
-      <span>Simule quanto seu dinheiro pode render<small>Leva 10 segundos</small></span>
-      <span class="arrow">→</span>
-    </a>
-    <a class="btn" id="lnk-email">
+    <a class="btn fade" id="lnk-email">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
       <span>Enviar um e-mail<small id="email-txt"></small></span>
       <span class="arrow">→</span>
     </a>
   </nav>
 
-  <!-- ============ QUEM SOU EU ============ -->
-  <section class="reveal" id="sobre">
-    <h2>Quem sou eu</h2>
-    <div class="card about">
-      <p>Sou <strong>Marcus Novais</strong>, assessor de investimentos na <strong>Private XP</strong>, com as certificações <strong>CFP®</strong> (Certified Financial Planner) e <strong>CGA</strong> (Certificação de Gestores ANBIMA).</p>
-      <p>Meu trabalho é olhar para a sua vida financeira por inteiro — investimentos, aposentadoria, proteção da família e sucessão — e transformar isso em um plano claro, com metas e acompanhamento de perto.</p>
-      <p>Acredito que investir bem não é sobre achar “o melhor produto”, e sim sobre ter <strong>estratégia</strong> alinhada aos seus objetivos.</p>
-      <div class="stats">
-        <div class="stat"><strong data-count="360" data-suffix="°">0</strong><span>visão do seu patrimônio</span></div>
-        <div class="stat"><strong data-count="2">0</strong><span>certificações de mercado</span></div>
-        <div class="stat"><strong data-count="100" data-suffix="%">0</strong><span>atendimento personalizado</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ O QUE EU FAÇO ============ -->
-  <section class="reveal">
-    <h2>O que eu faço</h2>
-    <div id="servicos"></div>
-  </section>
-
-  <!-- ============ COMO FUNCIONA ============ -->
-  <section class="reveal">
-    <h2>Como funciona</h2>
-    <div class="steps">
-      <div class="step"><div><b>Conversa inicial</b><span>Entendo seu momento de vida, objetivos e o que te incomoda hoje nos seus investimentos.</span></div></div>
-      <div class="step"><div><b>Diagnóstico 360°</b><span>Analiso carteira, custos, riscos, proteção, previdência e questões de sucessão.</span></div></div>
-      <div class="step"><div><b>Plano de ação</b><span>Você recebe uma estratégia clara, com prioridades e alocação adequada ao seu perfil.</span></div></div>
-      <div class="step"><div><b>Acompanhamento</b><span>Revisões periódicas e ajustes conforme sua vida e o mercado mudam.</span></div></div>
-    </div>
-  </section>
-
-  <!-- ============ SIMULADOR ============ -->
-  <section class="reveal" id="simulador">
-    <h2>Simulador rápido</h2>
-    <div class="card sim">
-      <label for="s-ini">Valor inicial <output id="o-ini"></output></label>
-      <input type="range" id="s-ini" min="0" max="1000000" step="5000" value="50000">
-      <label for="s-mes">Aporte mensal <output id="o-mes"></output></label>
-      <input type="range" id="s-mes" min="0" max="50000" step="250" value="2000">
-      <label for="s-anos">Prazo <output id="o-anos"></output></label>
-      <input type="range" id="s-anos" min="1" max="40" step="1" value="15">
-      <label for="s-taxa">Rentabilidade estimada ao ano <output id="o-taxa"></output></label>
-      <input type="range" id="s-taxa" min="4" max="15" step="0.5" value="10">
-      <div class="result">
-        <small>Patrimônio estimado</small>
-        <strong id="res">R$ 0</strong>
-        <div class="split" id="split"></div>
-      </div>
-      <a class="btn primary" id="lnk-sim" target="_blank" rel="noopener">Quero um plano para chegar lá →</a>
-    </div>
-  </section>
-
-  <!-- ============ RODAPÉ ============ -->
   <footer>
     <div class="social">
       <a id="lnk-insta" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
       <a id="lnk-linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
     </div>
-    <p>Simulação meramente ilustrativa, com taxa constante e sem considerar impostos, custos ou inflação. Não constitui promessa de rentabilidade nem recomendação de investimento. Rentabilidade passada não é garantia de rentabilidade futura.</p>
-    <p style="margin-top:8px">Assessor de investimentos vinculado à XP Investimentos, nos termos da Resolução CVM nº 178/23.</p>
-    <p style="margin-top:8px">© <span id="ano"></span> Marcus Novais</p>
+    <p>Assessor de investimentos vinculado à XP Investimentos, nos termos da Resolução CVM nº 178/23.</p>
+    <p style="margin-top:6px">© <span id="ano"></span> Marcus Novais</p>
   </footer>
 </main>
 
 <script>
-/* =====================================================================
-   CONFIGURAÇÃO — edite apenas este bloco
-   ===================================================================== */
+/* ===== CONFIGURAÇÃO — edite apenas este bloco ===== */
 const CONFIG = {
-  whatsapp:  "5511974800077",          // DDI + DDD + número, só dígitos
+  whatsapp:  "5511974800077",   // DDI + DDD + número, só dígitos
   mensagemWhats: "Olá, Marcus! Vim pelo Instagram e gostaria de conversar sobre meus investimentos.",
   email:     "marcus.novais@privateinvestimentos.com.br",
   instagram: "https://instagram.com/mnovais",
-  linkedin:  "https://www.linkedin.com/in/marcus-v-novais/",
-  frases: ["planejamento financeiro 360°", "investimentos com estratégia", "aposentadoria e previdência", "sucessão patrimonial", "proteção da sua família"],
-  servicos: [
-    {ico:"🧭", t:"Planejamento financeiro 360°", d:"Organizo sua vida financeira de ponta a ponta: fluxo de caixa, reserva, metas, investimentos, proteção, previdência e sucessão — tudo conectado em um único plano."},
-    {ico:"📈", t:"Assessoria em investimentos", d:"Construção e acompanhamento de carteira alinhada ao seu perfil e objetivos: renda fixa, fundos, ações, FIIs e ativos internacionais."},
-    {ico:"🏖️", t:"Aposentadoria e previdência", d:"Quanto você precisa acumular para viver de renda? Defino o número, o caminho e a estrutura mais eficiente, incluindo PGBL/VGBL."},
-    {ico:"🛡️", t:"Proteção patrimonial", d:"Seguros de vida e estratégias para que imprevistos não comprometam o padrão de vida da sua família."},
-    {ico:"🏛️", t:"Sucessão e patrimônio", d:"Planejamento sucessório para reduzir custos, tempo e conflitos na transmissão do patrimônio."},
-    {ico:"🌎", t:"Investimentos internacionais", d:"Diversificação em moeda forte e acesso a ativos globais para proteger e expandir seu patrimônio."}
-  ]
+  linkedin:  "https://www.linkedin.com/in/marcus-v-novais/"
 };
-/* ===================================================================== */
-
+/* =================================================== */
 const $ = s => document.querySelector(s);
-const brl = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0});
-const wa = msg => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
-
-// links
-$("#lnk-whats").href = wa(CONFIG.mensagemWhats);
+$("#lnk-whats").href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(CONFIG.mensagemWhats)}`;
 $("#lnk-email").href = "mailto:" + CONFIG.email;
-$("#email-txt").textContent = CONFIG.email;
+$("#email-txt").textContent = "Contato profissional";
 $("#lnk-insta").href = CONFIG.instagram;
 $("#lnk-linkedin").href = CONFIG.linkedin;
 $("#ano").textContent = new Date().getFullYear();
-
-// foto: se não existir, mostra as iniciais
-const foto = $("#foto");
-const semFoto = () => { foto.style.display = "none"; $("#initials").style.display = "flex"; };
-foto.addEventListener("error", semFoto);
-if (foto.complete && !foto.naturalWidth) semFoto();
-
-// serviços (acordeão)
-$("#servicos").innerHTML = CONFIG.servicos.map((s,i) => `
-  <div class="svc">
-    <button aria-expanded="false" aria-controls="svc${i}"><span class="ico">${s.ico}</span>${s.t}<span class="plus">+</span></button>
-    <div class="body" id="svc${i}"><p>${s.d}</p></div>
-  </div>`).join("");
-document.querySelectorAll(".svc button").forEach(b => b.addEventListener("click", () => {
-  const item = b.parentElement, body = item.querySelector(".body"), open = !item.classList.contains("open");
-  item.classList.toggle("open", open);
-  b.setAttribute("aria-expanded", open);
-  body.style.maxHeight = open ? body.scrollHeight + "px" : 0;
-}));
-
-// efeito de digitação
-(() => {
-  const el = $("#typed"); let f = 0, c = 0, del = false;
-  (function tick(){
-    const w = CONFIG.frases[f];
-    el.textContent = w.slice(0, c += del ? -1 : 1);
-    let t = del ? 35 : 70;
-    if (!del && c === w.length) { del = true; t = 1600; }
-    else if (del && c === 0) { del = false; f = (f + 1) % CONFIG.frases.length; t = 300; }
-    setTimeout(tick, t);
-  })();
-})();
-
-// animação ao rolar + contadores
-const io = new IntersectionObserver(es => es.forEach(e => {
-  if (!e.isIntersecting) return;
-  e.target.classList.add("in");
-  e.target.querySelectorAll("[data-count]").forEach(n => {
-    const end = +n.dataset.count, suf = n.dataset.suffix || "", t0 = performance.now();
-    (function step(t){ const p = Math.min((t - t0) / 1400, 1);
-      n.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suf;
-      if (p < 1) requestAnimationFrame(step); })(t0);
-  });
-  io.unobserve(e.target);
-}), {threshold:.15});
-document.querySelectorAll(".reveal").forEach(el => io.observe(el));
-
-// simulador
-const sim = () => {
-  const ini = +$("#s-ini").value, mes = +$("#s-mes").value, anos = +$("#s-anos").value, taxa = +$("#s-taxa").value;
-  const n = anos * 12, i = Math.pow(1 + taxa / 100, 1 / 12) - 1;
-  const fv = ini * Math.pow(1 + i, n) + (i ? mes * (Math.pow(1 + i, n) - 1) / i : mes * n);
-  const investido = ini + mes * n;
-  $("#o-ini").textContent = brl(ini); $("#o-mes").textContent = brl(mes);
-  $("#o-anos").textContent = anos + (anos > 1 ? " anos" : " ano");
-  $("#o-taxa").textContent = taxa.toLocaleString("pt-BR") + "% a.a.";
-  $("#res").textContent = brl(fv);
-  $("#split").textContent = `Você investe ${brl(investido)} · juros de ${brl(fv - investido)}`;
-  $("#lnk-sim").href = wa(`Olá, Marcus! Fiz a simulação no seu site: ${brl(ini)} iniciais + ${brl(mes)}/mês por ${anos} anos. Quero montar um plano para chegar a ${brl(fv)}.`);
-};
-document.querySelectorAll(".sim input").forEach(r => r.addEventListener("input", sim));
-sim();
-
-// partículas sutis de fundo
-(() => {
-  const cv = $("#bg"), ctx = cv.getContext("2d"); let W, H, pts;
-  const init = () => { W = cv.width = innerWidth; H = cv.height = innerHeight;
-    pts = Array.from({length: Math.min(60, W / 12)}, () => ({x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-.5)*.25, vy:(Math.random()-.5)*.25})); };
-  init(); addEventListener("resize", init);
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  (function draw(){
-    ctx.clearRect(0,0,W,H);
-    pts.forEach((p,a) => {
-      p.x = (p.x + p.vx + W) % W; p.y = (p.y + p.vy + H) % H;
-      ctx.fillStyle = "rgba(212,175,106,.55)"; ctx.fillRect(p.x, p.y, 1.6, 1.6);
-      for (let b = a + 1; b < pts.length; b++) { const q = pts[b], d = Math.hypot(p.x-q.x, p.y-q.y);
-        if (d < 110) { ctx.strokeStyle = `rgba(212,175,106,${.12*(1-d/110)})`; ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.lineTo(q.x,q.y); ctx.stroke(); } }
-    });
-    requestAnimationFrame(draw);
-  })();
-})();
 </script>
+<script src="fundo.js"></script>
 </body>
 </html>

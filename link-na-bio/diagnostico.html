@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diagnóstico Financeiro | Marcus Novais</title>
+<meta name="description" content="Agende uma conversa para avaliar seu planejamento financeiro.">
+<meta name="theme-color" content="#0b0f17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0f17; --bg2:#111827; --card:#151c2b; --line:#243049;
+    --text:#eef2f8; --muted:#9aa6bd; --gold:#d4af6a; --gold2:#f1d9a4; --ok:#3ecf8e; --err:#f07272;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--text);
+    background:radial-gradient(1200px 600px at 50% -200px,#1b2640 0%,var(--bg) 60%) fixed,var(--bg);
+    min-height:100vh;-webkit-font-smoothing:antialiased;line-height:1.5;
+  }
+  .wrap{max-width:480px;margin:0 auto;padding:20px 16px 40px}
+  canvas#bg{position:fixed;inset:0;z-index:-1;opacity:.5}
+
+  .back{display:inline-flex;align-items:center;gap:10px;color:var(--muted);text-decoration:none;font-size:14px}
+  .back img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+  .back:hover{color:var(--text)}
+
+  header{text-align:center;margin:28px 0 24px}
+  .ico{width:60px;height:60px;margin:0 auto 14px;border-radius:18px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--gold),#b8924b);color:#1a1307;box-shadow:0 8px 30px rgba(212,175,106,.25)}
+  .ico svg{width:30px;height:30px}
+  h1{font:700 30px/1.15 "Playfair Display",serif}
+  header p{color:var(--muted);font-size:15.5px;margin-top:10px}
+
+  fieldset{border:0}
+  legend{font-weight:600;font-size:15px;margin-bottom:12px}
+  .opts{display:grid;gap:10px}
+  .opt{position:relative}
+  .opt input{position:absolute;opacity:0;pointer-events:none}
+  .opt label{
+    display:flex;gap:14px;align-items:center;padding:15px 16px;border-radius:var(--radius);cursor:pointer;
+    background:var(--card);border:1px solid var(--line);font-size:14.5px;font-weight:500;transition:border-color .2s,background .2s,transform .15s;
+  }
+  .opt label:hover{border-color:#3a4a6b}
+  .opt label:active{transform:scale(.99)}
+  .opt .radio{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;transition:.2s}
+  .opt .radio::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--gold);transform:scale(0);transition:transform .2s}
+  .opt input:checked + label{border-color:var(--gold);background:rgba(212,175,106,.08)}
+  .opt input:checked + label .radio{border-color:var(--gold)}
+  .opt input:checked + label .radio::after{transform:scale(1)}
+  .opt input:focus-visible + label{outline:2px solid var(--gold);outline-offset:2px}
+
+  .fields{display:grid;gap:12px;margin-top:26px}
+  .field label{display:block;font-size:13.5px;color:var(--muted);margin-bottom:6px}
+  .field input{
+    width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);
+    color:var(--text);font:500 16px Inter,sans-serif;transition:border-color .2s;
+  }
+  .field input::placeholder{color:#5d6880}
+  .field input:focus{outline:none;border-color:var(--gold)}
+  .field input.invalid{border-color:var(--err)}
+
+  .msg-err{color:var(--err);font-size:13px;margin-top:10px;min-height:18px}
+
+  .submit{
+    width:100%;margin-top:14px;padding:17px;border:0;border-radius:var(--radius);cursor:pointer;position:relative;overflow:hidden;
+    background:linear-gradient(135deg,var(--gold),#b8924b);color:#1a1307;font:700 16px Inter,sans-serif;transition:transform .2s,opacity .2s;
+  }
+  .submit:hover{transform:translateY(-2px)}
+  .submit:disabled{opacity:.6;cursor:wait;transform:none}
+  .submit::after{
+    content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);
+    transform:skewX(-20deg);animation:shine 3.5s infinite;
+  }
+  @keyframes shine{0%,60%{left:-60%}100%{left:130%}}
+  .privacy{text-align:center;color:#6f7b92;font-size:12px;margin-top:12px}
+
+  /* sucesso */
+  .done{display:none;text-align:center;padding:36px 20px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+  .done .check{width:64px;height:64px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;background:rgba(62,207,142,.15);color:var(--ok)}
+  .done .check svg{width:32px;height:32px}
+  .done h2{font:700 24px "Playfair Display",serif}
+  .done p{color:var(--muted);margin-top:8px;font-size:15px}
+  .done a{display:inline-flex;gap:8px;align-items:center;margin-top:20px;padding:13px 20px;border-radius:12px;
+    border:1px solid var(--gold);color:var(--gold2);text-decoration:none;font-weight:600;font-size:14.5px}
+  body.sent form{display:none}
+  body.sent .done{display:block;animation:fade .6s ease both}
+
+  .fade{animation:fade .7s ease both}
+  @keyframes fade{from{opacity:0;transform:translateY(14px)}}
+
+  footer{margin-top:40px;text-align:center;color:#6f7b92;font-size:11.5px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<main class="wrap">
+  <a class="back" href="./"><img src="foto.jpg" alt="">← Voltar</a>
+
+  <header class="fade">
+    <div class="ico">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M9 3h6v3H9z"/><path d="M15 4.5h2.5A1.5 1.5 0 0 1 19 6v14a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 20V6a1.5 1.5 0 0 1 1.5-1.5H9"/><path d="m8.5 13 2.5 2.5 4.5-5"/></svg>
+    </div>
+    <h1>Diagnóstico Financeiro</h1>
+    <p>Agende uma conversa para avaliar seu planejamento financeiro.</p>
+  </header>
+
+  <!-- Formulário capturado automaticamente pelo Netlify Forms -->
+  <form name="diagnostico" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="fade" novalidate>
+    <input type="hidden" name="form-name" value="diagnostico">
+    <p hidden><label>Não preencha: <input name="bot-field"></label></p>
+
+    <fieldset>
+      <legend>Qual é o seu momento?</legend>
+      <div class="opts">
+        <div class="opt"><input type="radio" name="objetivo" id="o1" value="Já invisto, mas quero uma assessoria próxima dos meus investimentos"><label for="o1"><span class="radio"></span>Já invisto, mas quero uma assessoria próxima dos meus investimentos.</label></div>
+        <div class="opt"><input type="radio" name="objetivo" id="o2" value="Quero uma segunda opinião dos meus investimentos"><label for="o2"><span class="radio"></span>Quero uma segunda opinião dos meus investimentos.</label></div>
+        <div class="opt"><input type="radio" name="objetivo" id="o3" value="Quero começar e saber como investir"><label for="o3"><span class="radio"></span>Quero começar e saber como investir.</label></div>
+        <div class="opt"><input type="radio" name="objetivo" id="o4" value="Quero sair do endividamento"><label for="o4"><span class="radio"></span>Quero sair do endividamento.</label></div>
+      </div>
+    </fieldset>
+
+    <div class="fields">
+      <div class="field"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" placeholder="Seu nome completo"></div>
+      <div class="field"><label for="telefone">Telefone (WhatsApp)</label><input id="telefone" name="telefone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="(11) 90000-0000"></div>
+      <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com"></div>
+    </div>
+
+    <p class="msg-err" id="err" role="alert"></p>
+    <button class="submit" type="submit" id="btn">Quero agendar</button>
+    <p class="privacy">🔒 Seus dados são usados apenas para este contato.</p>
+  </form>
+
+  <div class="done" role="status">
+    <div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
+    <h2>Recebi seus dados!</h2>
+    <p>Obrigado, <span id="primeiro-nome"></span>. Vou entrar em contato em breve para marcarmos sua conversa.</p>
+    <a id="lnk-whats" target="_blank" rel="noopener">Falar no WhatsApp agora →</a>
+  </div>
+
+  <footer>Assessor de investimentos vinculado à XP Investimentos, nos termos da Resolução CVM nº 178/23.</footer>
+</main>
+
+<script>
+const WHATSAPP = "5511974800077"; // DDI + DDD + número, só dígitos
+
+const $ = s => document.querySelector(s);
+const form = $("form"), err = $("#err"), btn = $("#btn");
+const tel = $("#telefone");
+
+// máscara de telefone
+tel.addEventListener("input", () => {
+  const d = tel.value.replace(/\D/g, "").slice(0, 11);
+  tel.value = d.length > 10 ? `(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}`
+            : d.length > 6  ? `(${d.slice(0,2)}) ${d.slice(2,6)}-${d.slice(6)}`
+            : d.length > 2  ? `(${d.slice(0,2)}) ${d.slice(2)}`
+            : d.length ? `(${d}` : "";
+});
+form.querySelectorAll("input").forEach(i => i.addEventListener("input", () => { i.classList.remove("invalid"); err.textContent = ""; }));
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const obj = form.querySelector("input[name=objetivo]:checked");
+  const nome = $("#nome"), email = $("#email");
+  const checks = [
+    [!obj, null, "Escolha a opção que melhor descreve o seu momento."],
+    [nome.value.trim().length < 2, nome, "Informe seu nome."],
+    [tel.value.replace(/\D/g, "").length < 10, tel, "Informe um telefone válido com DDD."],
+    [!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim()), email, "Informe um e-mail válido."]
+  ];
+  const fail = checks.find(c => c[0]);
+  if (fail) {
+    err.textContent = fail[2];
+    if (fail[1]) { fail[1].classList.add("invalid"); fail[1].focus(); }
+    else form.querySelector("fieldset").scrollIntoView({behavior:"smooth", block:"center"});
+    return;
+  }
+
+  const primeiro = nome.value.trim().split(/\s+/)[0];
+  const texto = `Olá, Marcus! Sou ${nome.value.trim()} e quero agendar meu Diagnóstico Financeiro.\nMomento: ${obj.value}.\nTelefone: ${tel.value}\nE-mail: ${email.value.trim()}`;
+  const linkWhats = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`;
+
+  btn.disabled = true; btn.textContent = "Enviando…";
+  try {
+    const r = await fetch("/", {
+      method: "POST",
+      headers: {"Content-Type": "application/x-www-form-urlencoded"},
+      body: new URLSearchParams(new FormData(form)).toString()
+    });
+    if (!r.ok) throw new Error(r.status);
+    $("#primeiro-nome").textContent = primeiro;
+    $("#lnk-whats").href = linkWhats;
+    document.body.classList.add("sent");
+    scrollTo({top:0, behavior:"smooth"});
+  } catch {
+    // se o envio falhar, manda a pessoa direto para o WhatsApp com os dados preenchidos
+    location.href = linkWhats;
+  } finally {
+    btn.disabled = false; btn.textContent = "Quero agendar";
+  }
+});
+</script>
+<script src="fundo.js"></script>
+</body>
+</html>
