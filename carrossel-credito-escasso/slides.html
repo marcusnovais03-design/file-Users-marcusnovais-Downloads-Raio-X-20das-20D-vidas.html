@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Crédito escasso</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Inter",sans-serif; color:#fff; background:#000; }
+  .slide { width:1080px; height:1350px; position:relative; overflow:hidden; margin:0 auto 40px; }
+  body.single .slide { display:none; margin:0; } body.single .slide.on { display:block; }
+  .slide > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .dim { position:absolute; inset:0; background:rgba(0,0,0,.66); }
+  .t { position:absolute; left:70px; right:70px; bottom:150px; }
+  .tag { font-weight:900; font-size:28px; letter-spacing:.14em; text-transform:uppercase; color:#f3d46e; }
+  h1 { font-family:"Inter Display","Inter",sans-serif; font-weight:900; text-transform:uppercase; font-size:80px; line-height:1.02; letter-spacing:-.045em; margin-top:14px; }
+  p { font-size:36px; line-height:1.3; font-weight:500; margin-top:22px; }
+  p b { font-weight:800; }
+  .y { color:#f3d46e; background:#000; padding:0 .12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .count { position:absolute; top:56px; right:70px; font-weight:800; font-size:24px; letter-spacing:.08em; opacity:.8; }
+  .foot { position:absolute; left:70px; right:70px; bottom:56px; display:flex; justify-content:space-between; font-weight:700; font-size:23px; opacity:.85; }
+  .foot span { display:inline-block; width:2px; height:20px; background:#fff; margin:0 9px -3px; }
+</style></head>
+<body>
+<script>
+const S=[
+['a','58% 30%',`<div class="tag">Empresário, leia isso</div><h1>Crédito escasso virou <span class="y">oportunidade</span></h1><p>Mas só para um tipo de empresa. 👉</p>`],
+['b','56% 30%',`<div class="tag">O que está acontecendo</div><h1>O banco <span class="y">fechou a torneira</span></h1><p>Com juros altos e risco maior, o crédito ficou caro e difícil. Para Alexandre Cruz, da JiveMauá, gestora com <b>R$ 25 bilhões</b>, isso abre espaço para quem tem dinheiro disponível.</p>`],
+['a','58% 30%',`<div class="tag">O que isso significa</div><h1>Na crise, <span class="y">quem tem caixa dita as regras</span></h1><p>Compra estoque com desconto, negocia prazo com fornecedor, adquire concorrente fragilizado. <b>Enquanto o outro está pedindo empréstimo caro.</b></p>`],
+['b','56% 30%',`<div class="tag">A tensão</div><h1>2027 pode ser <span class="y">um ano difícil</span></h1><p>Juros altos, consumo mais fraco e crédito caro. A empresa que entrar sem colchão vai <b>depender do banco no pior momento.</b></p>`],
+['a','58% 30%',`<div class="tag">Como eu olho para isso</div><h1>Não basta ter caixa. <span class="y">Tem que ser caixa bem investido.</span></h1><p>Dinheiro parado na conta perde para a inflação. Caixa estratégico <b>rende, tem liquidez e está pronto</b> para a hora da oportunidade.</p>`],
+['b','56% 30%',`<div class="tag">Para 2027</div><h1>Quer montar um caixa <span class="y">que trabalha pela sua empresa?</span></h1><p><b class="y">Acesse o link na BIO e me chame.</b></p>`]];
+S.forEach(([img,pos,h],i)=>{ const s=document.createElement('section'); s.className='slide';
+  s.innerHTML=`<img src="img/${img}.jpg" style="object-position:${pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t">${h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
+  document.body.appendChild(s); });
+const all=[...document.querySelectorAll('.slide')];
+window.setT=()=>{};
+window.show=i=>{document.body.classList.add('single');all.forEach((s,j)=>s.classList.toggle('on',j===i));};
+</script>
+</body></html>
