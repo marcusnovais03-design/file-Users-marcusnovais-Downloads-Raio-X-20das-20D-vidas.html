@@ -1,0 +1,161 @@
+<title>Estudo de Concorrentes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: estudo de mercado para um assessor
+   IDEA página de caderno de análise de um jornal financeiro
+   PICTURE barras de engajamento e volume dos 6 perfis, lado a lado
+   COLOUR branco, tinta #14110f, ultramarino #1d2bd8, cinza frio
+   TYPE Spectral 500 + Inter
+   LAYOUT título com a conclusão, gráfico duplo largo; no celular empilha */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mute:light-dark(#5d6170,#a3a6b8);--line:light-dark(#e3e5ec,#262a3d);--soft:light-dark(#f3f4f8,#151829);--acc:light-dark(#1d2bd8,#8d97ff);--acc2:light-dark(#c9cdf7,#323a8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);max-width:20ch}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:18px;color:var(--mute);margin-top:14px}
+.meta{font-size:13px;color:var(--mute);margin-top:10px}
+.charts{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 40px;margin-top:30px}
+.chart h3{font-size:15px;font-weight:600}
+.chart .sub{font-size:13px;color:var(--mute);margin:0 0 12px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr) 64px;align-items:center;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.row .bar{height:16px;background:var(--acc2);border-radius:2px}
+.row.hi .bar{background:var(--acc)}
+.row.me{font-weight:600}
+.row.me .bar{background:repeating-linear-gradient(135deg,var(--acc) 0 4px,transparent 4px 8px);border:1px solid var(--acc)}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-top:1px solid var(--line)}
+th{font-weight:600;background:var(--soft)}
+td:first-child{font-weight:600;white-space:nowrap}
+.alt{background:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}
+ol.big{margin:0;padding-left:22px}
+ol.big li{margin-bottom:12px}
+.gap li::marker{color:var(--acc);font-weight:700}
+.pos{border-left:3px solid var(--acc);padding:6px 0 6px 18px;font-family:Spectral,Georgia,serif;font-size:clamp(21px,2.6vw,27px);line-height:1.3;max-width:40ch;margin:18px 0}
+.cal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.day{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.day .d{font-family:Spectral,Georgia,serif;font-size:22px;line-height:1.1}
+.day .d small{display:block;font-family:Inter,sans-serif;font-size:13px;color:var(--mute)}
+.item{margin-bottom:8px;font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 7px;border-radius:3px;background:var(--soft);border:1px solid var(--line);margin-right:6px}
+.tag.r{color:var(--acc);border-color:var(--acc)}
+.cta{font-size:13px;color:var(--mute)}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;margin-top:16px}
+.kpi div{border-top:2px solid var(--ink);padding-top:8px}
+.kpi b{display:block;font-family:Spectral,Georgia,serif;font-size:30px;font-weight:500;white-space:nowrap}
+.kpi span{font-size:13px;color:var(--mute)}
+@media(max-width:820px){.charts,.cols,.cal{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row{grid-template-columns:118px minmax(0,1fr) 56px;font-size:13px}table{font-size:13px}th,td{padding:8px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;border:0;padding:4px 0;white-space:normal}.stack td::before{content:attr(data-l);font-weight:600;color:var(--mute);font-size:12px}.day{grid-template-columns:60px minmax(0,1fr)}}
+</style>
+
+<section class="band"><div class="wrap">
+<h1>Engajamento não acompanha tamanho, e nenhum concorrente fala de família e empresa</h1>
+<p class="lede">Estudo de 6 perfis de finanças comparados ao @mnovais, com o posicionamento e o calendário que saem dele.</p>
+<p class="meta">Dados públicos do Instagram via Windsor.ai, posts de 3/11 a 3/12/2026. Engajamento = curtidas + comentários por post (mediana) ÷ seguidores. As curtidas incluem Reels de teste, o que reduz a mediana de quem testa muito.</p>
+
+<div class="charts">
+ <div class="chart"><h3>Engajamento por post, em % dos seguidores</h3><p class="sub">O menor perfil em vídeo curto e humor lidera com folga</p><div id="eng"></div></div>
+ <div class="chart"><h3>Posts publicados em 30 dias</h3><p class="sub">Volume alto não garantiu engajamento</p><div id="vol"></div><p class="note">@mnovais: 144 posts. O Instagram não fornece curtidas por post da sua própria conta neste conector, então o engajamento dela não entra no gráfico da esquerda.</p></div>
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Os 6 perfis no quadro de análise</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Perfil</th><th>Público-alvo</th><th>Diferencial</th><th>Formatos</th><th>Engajamento</th><th>Tom de voz</th><th>Chamada</th></tr></thead>
+<tbody id="quadro"></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+<div><h2>Padrão do nicho: todos fazem</h2>
+<ol class="big">
+<li><b>Notícia do dia vira conteúdo.</b> Paraguai, Copom, novo ministro e Buffett apareceram em quase todos na mesma semana.</li>
+<li><b>Reels são a base, mas carrossel e imagem fazem os maiores picos</b> de Leandro, Marília e Marcus Araujo.</li>
+<li><b>Comentário com palavra-chave</b> (CONSULTA, CONSULTORIA, EU QUERO, AULÃO) no lugar de depender só do link da bio.</li>
+<li><b>Testes em volume:</b> 240 posts do Marcus Araujo, dezenas só com "Siga soumarcusaraujo".</li>
+<li><b>Isca gratuita antes da venda:</b> aulão, avaliação ou diagnóstico.</li>
+</ol></div>
+<div><h2>A brecha: nenhum faz</h2>
+<ol class="big gap">
+<li><b>Sucessão e patrimônio da família:</b> inventário, ITCMD, holding, seguro de vida. Seus posts sobre o tema foram dos poucos que trouxeram seguidores.</li>
+<li><b>Solução para o caixa do empresário:</b> dividendos tributados e reforma tributária aparecem como notícia, nunca como plano.</li>
+<li><b>Presença regional:</b> todos falam com o Brasil. Mais de 900 dos seus seguidores reais estão em São Paulo e no ABC.</li>
+<li><b>Planejamento 360 visível:</b> os outros vendem orçamento, carteira ou curso. Ninguém mostra investimentos, previdência, seguro, sucessão e empresa juntos.</li>
+</ol></div>
+</div></section>
+
+<section class="band alt"><div class="wrap cols">
+<div><h2>Posicionamento do @mnovais</h2>
+<p class="pos">O planejador financeiro de quem tem patrimônio e família para proteger, em São Paulo e no ABC.</p>
+<p>Três pilares de conteúdo: <b>notícia traduzida para o patrimônio</b>, <b>família e sucessão</b>, <b>empresário e caixa</b>. Chamada padrão: "Comente DIAGNÓSTICO", com resposta automática no Direct.</p></div>
+<div><h2>O que copiar</h2>
+<ol class="big">
+<li>Título de 3 a 5 palavras na tela, como os picos do Rian.</li>
+<li>Imagem simples com uma frase, como a de 36 mil curtidas do Marcus Araujo.</li>
+<li>Palavra-chave no comentário em todo post de valor.</li>
+<li>Uma isca recorrente: aulão mensal ou PDF de diagnóstico.</li>
+</ol></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Calendário de 14 dias: 4 a 17 de dezembro</h2>
+<p>Publicado no perfil: até 2 posts por dia. À parte, 3 a 5 Reels de teste por dia, cada um com gancho diferente; só vai para o perfil o que passar nos 3 critérios (≥ 1.000 views, rejeição ≤ 45%, salvamentos + compartilhamentos ≥ 1% do alcance). Todo conteúdo pago ou com produto passa pelo compliance da XP antes.</p>
+<div class="cal" id="cal"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Ponto de partida para comparar em 30 dias</h2>
+<div class="kpi">
+<div><b>2.654</b><span>seguidores em 3/12</span></div>
+<div><b>184</b><span>alcance mediano por Reel</span></div>
+<div><b>~2/dia</b><span>novos seguidores em média</span></div>
+<div><b>144</b><span>posts nos últimos 30 dias</span></div>
+</div>
+<p class="note">Próxima análise: refazer este estudo e a do @mnovais por volta de 3 de janeiro de 2027.</p>
+</div></section>
+
+<script>
+{
+const P=[
+{u:"@contaoutra.invest",f:158569,n:16,e:2.56,pub:"Jovem que quer investir no exterior",dif:"Humor e memes sobre economia",fmt:"100% Reels curtos, legenda de uma linha",eng:"O maior do grupo, 2,56%",tom:"Irônico, informal",cta:"Lançamento de curso"},
+{u:"@mariliadfontes",f:291706,n:35,e:0.23,pub:"Investidor de renda fixa",dif:"Autoridade: livros, CNN, sócia da Nord",fmt:"Reels e posts pós-Copom, lives",eng:"Médio e estável; pico em carrossel",tom:"Técnico, sóbrio",cta:"Quase nunca pede ação"},
+{u:"@leandro.varos",f:702988,n:24,e:0.19,pub:"Investidor informado",dif:"Explica o porquê com dados",fmt:"Carrosséis longos de notícia",eng:"Picos em notícia polêmica (12 mil)",tom:"Analítico, jornalístico",cta:"Comente CONSULTORIA; publis"},
+{u:"@falecomrian",f:1689553,n:95,e:0.09,pub:"Massa, iniciante",dif:"Notícia quente com título curto",fmt:"Reels em volume, título de 3 a 5 palavras",eng:"Picos em fofoca e choque (73 mil)",tom:"Sensacionalista",cta:"Comente EU QUERO para curso"},
+{u:"@soumarcusaraujo",f:190000,n:240,e:0.06,pub:"Quem ganha bem e vive no limite",dif:"Orçamento e renegociação de dívidas",fmt:"Volume altíssimo, muitos testes",eng:"Picos em imagem simples (36 mil)",tom:"Amigo próximo, sem jargão",cta:"Aulão gratuito; diagnóstico gratuito"},
+{u:"@franmerten",f:39519,n:43,e:0.03,pub:"Mulheres que ganham bem",dif:"História pessoal de liberdade financeira",fmt:"Reels longos",eng:"Baixo; picos em família e filhos",tom:"Íntimo, primeira pessoa",cta:"Comente CONSULTA"}];
+const max=Math.max(...P.map(p=>p.e));
+document.getElementById("eng").innerHTML=P.map((p,i)=>`<div class="row${i==0?' hi':''}"><span>${p.u}</span><div class="bar" style="width:${p.e/max*100}%"></div><span class="v">${p.e.toFixed(2).replace('.',',')}%</span></div>`).join("");
+const V=[...P.map(p=>({u:p.u,n:p.n})),{u:"@mnovais",n:144,me:1}].sort((a,b)=>b.n-a.n);
+const vm=Math.max(...V.map(v=>v.n));
+document.getElementById("vol").innerHTML=V.map(v=>`<div class="row${v.me?' me':''}"><span>${v.u}</span><div class="bar" style="width:${v.n/vm*100}%"></div><span class="v">${v.n}</span></div>`).join("");
+const L=["Perfil","Público-alvo","Diferencial","Formatos","Engajamento","Tom de voz","Chamada"];
+document.getElementById("quadro").innerHTML=P.map(p=>{const c=[p.u+" · "+(p.f>=1e6?(p.f/1e6).toFixed(2).replace('.',',')+" mi":Math.round(p.f/1000)+" mil"),p.pub,p.dif,p.fmt,p.eng,p.tom,p.cta];return "<tr>"+c.map((x,i)=>`<td data-l="${L[i]}">${x}</td>`).join("")+"</tr>"}).join("");
+const C=[
+["4","sex",[["Reel","As 3 regras do Buffett para quem investe R$ 1.000 por mês","BUFFETT"],["Carrossel","5 erros que travam o inventário e o patrimônio da família","SUCESSÃO"]]],
+["5","sáb",[["Reel","Seu dinheiro está protegido se o banco quebrar? O FGC em 60 segundos","DIAGNÓSTICO"],["Imagem","A fatura de janeiro começa a ser escrita em dezembro",""]]],
+["6","dom",[["Reel","Simulação: quanto custa o inventário de um patrimônio de R$ 2 milhões em SP","SUCESSÃO"]]],
+["7","seg",[["Reel","Notícia da semana traduzida: o que muda no seu patrimônio","DIAGNÓSTICO"],["Carrossel","Dividendos tributados em 2027: 4 decisões para o caixa da sua empresa","EMPRESA"]]],
+["8","ter",[["Reel","Empresário: separe caixa da empresa, reserva e provisão de impostos","EMPRESA"]]],
+["9","qua",[["Reel","Juros e mercado da semana: o que fazer com a renda fixa agora","DIAGNÓSTICO"],["Imagem","Patrimônio sem planejamento vira problema da família",""]]],
+["10","qui",[["Reel","PGBL: faltam 3 semanas para abater até 12% do IR","PGBL"]]],
+["11","sex",[["Reel","13º e bônus: a ordem certa antes de gastar","DIAGNÓSTICO"],["Carrossel","Seguro de vida é liquidez para o inventário, não despesa","SUCESSÃO"]]],
+["12","sáb",[["Reel","Imóvel no nome de quem já faleceu: a bomba-relógio da família","SUCESSÃO"]]],
+["13","dom",[["Carrossel","Quem sou eu: CFP®, planejamento 360 e como funciona o diagnóstico","DIAGNÓSTICO"]]],
+["14","seg",[["Reel","Notícia da semana traduzida para o patrimônio","DIAGNÓSTICO"],["Imagem","Você trabalha pelo dinheiro ou ele trabalha para você?",""]]],
+["15","ter",[["Carrossel","Holding familiar: para quem faz sentido e para quem não faz","SUCESSÃO"]]],
+["16","qua",[["Reel","Planejamento 360 em 60 segundos: as 5 peças do patrimônio","DIAGNÓSTICO"]]],
+["17","qui",[["Stories","Caixinha de perguntas sobre PGBL e 13º",""],["Reel","Lembrete: PGBL até 31/12, quem declara no modelo completo","PGBL"]]]];
+document.getElementById("cal").innerHTML=C.map(([d,w,it])=>`<div class="day"><div class="d">${d}/12<small>${w}</small></div><div>${it.map(([t,x,k])=>`<div class="item"><span class="tag${t=="Reel"?" r":""}">${t}</span>${x}${k?`<div class="cta">Comente ${k}</div>`:""}</div>`).join("")}</div></div>`).join("");
+}
+</script>
