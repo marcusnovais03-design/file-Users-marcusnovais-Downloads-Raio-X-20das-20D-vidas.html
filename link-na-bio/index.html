@@ -53,7 +53,7 @@
   .badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
   .badge{font-size:12px;font-weight:600;letter-spacing:.4px;padding:6px 12px;border-radius:999px;
     border:1px solid rgba(212,175,106,.45);color:var(--gold2);background:rgba(212,175,106,.08)}
-  .typing{margin-top:18px;font-size:17px;font-weight:500;min-height:26px}
+  .typing{margin-top:18px;font-size:17px;font-weight:500;min-height:52px}
   .typing b{color:var(--gold)}
   .caret{display:inline-block;width:2px;height:18px;background:var(--gold);vertical-align:-3px;margin-left:2px;animation:blink 1s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
@@ -67,7 +67,7 @@
   }
   .btn:hover,.btn:focus-visible{transform:translateY(-2px);border-color:var(--gold)}
   .btn svg{width:22px;height:22px;flex:none}
-  .btn small{display:block;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:1px}
+  .btn small{display:block;word-break:break-all;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:1px}
   .btn .arrow{margin-left:auto;opacity:.5}
   .btn.primary{background:linear-gradient(135deg,var(--gold),#b8924b);color:#1a1307;border:none}
   .btn.primary small{color:#3b2c10}
@@ -163,11 +163,6 @@
       <span>Falar comigo no WhatsApp<small>Resposta rápida · sem compromisso</small></span>
       <span class="arrow">→</span>
     </a>
-    <a class="btn" id="lnk-agenda" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
-      <span>Agendar uma reunião gratuita<small>Diagnóstico financeiro de 30 min</small></span>
-      <span class="arrow">→</span>
-    </a>
     <a class="btn" href="#simulador">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
       <span>Simule quanto seu dinheiro pode render<small>Leva 10 segundos</small></span>
@@ -250,12 +245,11 @@
    CONFIGURAÇÃO — edite apenas este bloco
    ===================================================================== */
 const CONFIG = {
-  whatsapp:  "5500000000000",          // DDI + DDD + número, só dígitos (ex.: 5511999998888)
+  whatsapp:  "5511974800077",          // DDI + DDD + número, só dígitos
   mensagemWhats: "Olá, Marcus! Vim pelo Instagram e gostaria de conversar sobre meus investimentos.",
-  agenda:    "",                       // link do Calendly / Google Agenda. Vazio = usa o WhatsApp
-  email:     "seuemail@exemplo.com",
-  instagram: "https://instagram.com/seu_usuario",
-  linkedin:  "https://linkedin.com/in/seu-perfil",
+  email:     "marcus.novais@privateinvestimentos.com.br",
+  instagram: "https://instagram.com/mnovais",
+  linkedin:  "https://www.linkedin.com/in/marcus-v-novais/",
   frases: ["planejamento financeiro 360°", "investimentos com estratégia", "aposentadoria e previdência", "sucessão patrimonial", "proteção da sua família"],
   servicos: [
     {ico:"🧭", t:"Planejamento financeiro 360°", d:"Organizo sua vida financeira de ponta a ponta: fluxo de caixa, reserva, metas, investimentos, proteção, previdência e sucessão — tudo conectado em um único plano."},
@@ -274,7 +268,6 @@ const wa = msg => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(ms
 
 // links
 $("#lnk-whats").href = wa(CONFIG.mensagemWhats);
-$("#lnk-agenda").href = CONFIG.agenda || wa("Olá, Marcus! Gostaria de agendar uma reunião de diagnóstico financeiro.");
 $("#lnk-email").href = "mailto:" + CONFIG.email;
 $("#email-txt").textContent = CONFIG.email;
 $("#lnk-insta").href = CONFIG.instagram;
