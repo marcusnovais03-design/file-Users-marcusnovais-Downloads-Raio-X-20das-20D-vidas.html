@@ -34,19 +34,33 @@ EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 
 
 def split_emoji(line):
-    """Separa emoji no fim da linha (ex.: 'Veja por que 👇')."""
-    line = line.rstrip("\ufe0f")  # remove seletor de variação (ex.: 🛍️)
-    if line and ord(line[-1]) >= 0x1F000:
-        return line[:-1].rstrip(), line[-1]
+    """Separa emoji(s) no fim da linha (ex.: 'Veja por que 👇' ou '... 💪📈')."""
+    line = line.replace("\ufe0f", "").rstrip()  # remove seletor de variação (ex.: 🛍️)
+    i = len(line)
+    while i > 0 and ord(line[i - 1]) >= 0x1F000:
+        i -= 1
+    if i < len(line):
+        return line[:i].rstrip(), line[i:]
     return line, None
 
 
-def emoji_img(ch, height):
+def _emoji_one(ch, height):
     f = ImageFont.truetype(EMOJI_FONT, 109)
     im = Image.new("RGBA", (136, 128), (0, 0, 0, 0))
     ImageDraw.Draw(im).text((0, 0), ch, font=f, embedded_color=True)
     im = im.crop(im.getbbox())
     return im.resize((round(im.width * height / im.height), round(height)), Image.LANCZOS)
+
+
+def emoji_img(chars, height):
+    """Um ou mais emojis lado a lado."""
+    parts = [_emoji_one(c, height) for c in chars]
+    gap = round(height * 0.12)
+    out = Image.new("RGBA", (sum(p.width for p in parts) + gap * (len(parts) - 1), round(height)), (0, 0, 0, 0))
+    x = 0
+    for p in parts:
+        out.alpha_composite(p, (x, 0)); x += p.width + gap
+    return out
 
 
 def shadow_text(img, lines, font, y, pitch, highlight=None, hl_color="#F5C400", colors=None, pad=1.0):
