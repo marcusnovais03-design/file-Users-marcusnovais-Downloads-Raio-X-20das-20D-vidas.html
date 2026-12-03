@@ -1,0 +1,25 @@
+{
+  "linhas": [
+    "O IPTU 2027 já chegou no DDA. 🏠",
+    "O ano nem acabou...",
+    "*e as contas já estão chegando.*",
+    "",
+    "Ele tem um IPTU de *R$ 2.420,00*",
+    "para pagar.",
+    "",
+    "Mas não vai tirar do salário:",
+    "*vai pagar com o rendimento*",
+    "*dos investimentos.* 📈"
+  ],
+  "alinhar": "centro",
+  "tamanho_titulo": 50,
+  "tamanho": 50,
+  "passo": 1.32,
+  "paragrafo": 1.0,
+  "escurecer": 0.4,
+  "marca": "Siga @mnovais",
+  "marca_tamanho": 42,
+  "marca_opacidade": 0.5,
+  "y": 0.341,
+  "marca_y": 0.695
+}
