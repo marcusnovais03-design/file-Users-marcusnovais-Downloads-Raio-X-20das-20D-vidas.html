@@ -9,7 +9,9 @@
     "",
     "Mas não vai tirar do salário:",
     "*vai pagar com o rendimento*",
-    "*dos investimentos.* 📈"
+    "*dos investimentos.* 📈",
+    "",
+    "*Isso é liberdade financeira!* 🙌"
   ],
   "alinhar": "centro",
   "tamanho_titulo": 50,
@@ -20,6 +22,6 @@
   "marca": "Siga @mnovais",
   "marca_tamanho": 42,
   "marca_opacidade": 0.5,
-  "y": 0.341,
-  "marca_y": 0.695
+  "y": 0.31,
+  "marca_y": 0.724
 }
