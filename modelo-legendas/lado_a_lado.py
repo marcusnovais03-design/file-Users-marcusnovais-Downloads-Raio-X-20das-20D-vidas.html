@@ -50,8 +50,10 @@ def main(cfg_path, left, right, out):
     tmp = os.path.splitext(out)[0] + "_lado.png"
     ov.save(tmp)
     t = min(dur(left), dur(right), c.get("duracao", 999))
-    vf = (f"[0:v]scale={HALF}:{H}:force_original_aspect_ratio=increase,crop={HALF}:{H},setsar=1[a];"
-          f"[1:v]scale={HALF}:{H}:force_original_aspect_ratio=increase,crop={HALF}:{H},setsar=1[b];"
+    # corte_x: posição horizontal do recorte (0 = esquerda, 0.5 = centro, 1 = direita)
+    cl = c["esquerda"].get("corte_x", 0.5); cr = c["direita"].get("corte_x", 0.5)
+    vf = (f"[0:v]scale={HALF}:{H}:force_original_aspect_ratio=increase,crop={HALF}:{H}:(iw-{HALF})*{cl}:0,setsar=1[a];"
+          f"[1:v]scale={HALF}:{H}:force_original_aspect_ratio=increase,crop={HALF}:{H}:(iw-{HALF})*{cr}:0,setsar=1[b];"
           f"[a][b]hstack=2[v];[v][2:v]overlay=0:0,format=yuv420p")
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", left, "-i", right, "-i", tmp,
                            "-filter_complex", vf, "-an", "-t", f"{t:.3f}", "-c:v", "libx264", "-crf", "18",
