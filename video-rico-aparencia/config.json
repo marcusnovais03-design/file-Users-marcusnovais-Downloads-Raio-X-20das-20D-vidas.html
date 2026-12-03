@@ -1,0 +1,35 @@
+{
+  "esquerda": {
+    "titulo": [
+      "Empresário rico",
+      "de aparência"
+    ],
+    "itens": [
+      "- Zero de reserva",
+      "- Ganha 50 mil",
+      "- Gasta 50 mil",
+      "- Zero investido",
+      "- Carro 300 mil",
+      "financiado"
+    ]
+  },
+  "direita": {
+    "titulo": [
+      "Empresário rico",
+      "de verdade"
+    ],
+    "itens": [
+      "- 200 mil de reserva",
+      "- Ganha 40 mil",
+      "- Gasta 30 mil",
+      "- 500 mil investidos",
+      "- Carro 150 mil",
+      "quitado"
+    ]
+  },
+  "fonte": "fonts/SourceSerif4-Regular.ttf",
+  "tamanho": 44,
+  "titulo_y": 0.5,
+  "marca": "Siga @mnovais",
+  "marca_y": 0.44
+}
