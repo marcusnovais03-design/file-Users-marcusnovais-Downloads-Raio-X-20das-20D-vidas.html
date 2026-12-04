@@ -1,0 +1,37 @@
+{
+  "esquerda": {
+    "titulo": [
+      "Empresário que",
+      "parece rico"
+    ],
+    "itens": [
+      "- Relógio de 80 mil",
+      "parcelado",
+      "- Viagem no cartão",
+      "em 12x",
+      "- Empresa paga as",
+      "contas pessoais",
+      "- Zero de aposentadoria"
+    ],
+    "corte_x": 0.85
+  },
+  "direita": {
+    "titulo": [
+      "Empresário que",
+      "é rico de verdade"
+    ],
+    "itens": [
+      "- Pró-labore definido",
+      "- Reserva de 12 meses",
+      "- Viagem paga à vista",
+      "- Investe 30% do",
+      "que ganha",
+      "- 1 milhão investido"
+    ]
+  },
+  "fonte": "fonts/SourceSerif4-Regular.ttf",
+  "tamanho": 41,
+  "titulo_y": 0.5,
+  "marca": "Siga @mnovais",
+  "marca_y": 0.44
+}
