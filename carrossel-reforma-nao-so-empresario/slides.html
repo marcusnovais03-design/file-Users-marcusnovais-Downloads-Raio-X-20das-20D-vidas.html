@@ -26,7 +26,7 @@ const S=[
 ['r3','22% 50%',`<div class="tag">Quem mais sente</div><h1>O efeito <span class="y">chega em todo mundo</span></h1><p>Diarista, eletricista, personal, cabeleireira, quem aluga imóvel, o pequeno MEI. E, no fim da fila, <b class="y">você, que contrata esses serviços.</b></p>`],
 ['r4','68% 50%',`<div class="tag">A pergunta que ninguém faz</div><h1>Quem vai pagar essa conta? <span class="y">Muitas vezes, quem contrata.</span></h1><p>Imposto novo raramente fica só com quem presta o serviço. <b>Ele costuma aparecer no preço.</b></p>`],
 ['r5','36% 50%',`<div class="tag">Como eu olho para isso</div><h1>Reforma tributária é <span class="y">planejamento financeiro da família</span></h1><p>Não é só assunto de contador e de empresa. Mexe no seu orçamento, nos seus custos e, se você presta serviço, <b>na sua renda.</b></p>`],
-['marcus','50% 25%',`<div class="tag">E você?</div><h1>Já parou para pensar <span class="y">como a reforma vai mexer no seu bolso?</span></h1><p>Comenta aqui 👇 ou <b class="y">acesse o link na BIO e me chame.</b></p>`]];
+['marcus','50% 25%',`<div class="tag">E você?</div><h1>Já parou para pensar <span class="y">como a reforma vai mexer no seu bolso?</span></h1><p>Comenta aqui 👇 <b class="y">se vai impactar no seu bolso.</b></p>`]];
 S.forEach(([img,pos,h],i)=>{ const s=document.createElement('section'); s.className='slide';
   s.innerHTML=`<img src="img/${img}.jpg" style="object-position:${pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t">${h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
   document.body.appendChild(s); });
