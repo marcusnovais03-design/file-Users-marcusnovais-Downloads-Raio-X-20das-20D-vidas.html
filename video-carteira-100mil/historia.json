@@ -1,0 +1,25 @@
+{
+  "linhas": [
+    "*Se você tem mais de R$ 100 mil*",
+    "*investidos, deveria ter:* 💼",
+    "",
+    "*1 -* Parte da carteira em dólar 💵",
+    "*2 -* Nada concentrado num só ativo",
+    "*3 -* Reserva de emergência separada",
+    "*4 -* Proteção contra a inflação (IPCA+)",
+    "*5 -* Rebalanceamento 1 vez por ano",
+    "*6 -* Uma viagem por ano paga",
+    "pelos rendimentos ✈️"
+  ],
+  "tamanho_titulo": 44,
+  "tamanho": 44,
+  "passo": 1.42,
+  "paragrafo": 0.9,
+  "escurecer": 0.45,
+  "marca": "Siga @mnovais",
+  "marca_tamanho": 42,
+  "marca_opacidade": 0.5,
+  "x": 112,
+  "y": 0.348,
+  "marca_y": 0.692
+}
