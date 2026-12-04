@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Reforma não é só do empresário</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Inter",sans-serif; color:#fff; background:#000; }
+  .slide { width:1080px; height:1350px; position:relative; overflow:hidden; margin:0 auto 40px; }
+  body.single .slide { display:none; margin:0; } body.single .slide.on { display:block; }
+  .slide > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .dim { position:absolute; inset:0; background:rgba(0,0,0,.66); }
+  .t { position:absolute; left:70px; right:70px; bottom:150px; }
+  .tag { font-weight:900; font-size:28px; letter-spacing:.14em; text-transform:uppercase; color:#f3d46e; }
+  h1 { font-family:"Inter Display","Inter",sans-serif; font-weight:900; text-transform:uppercase; font-size:80px; line-height:1.02; letter-spacing:-.045em; margin-top:14px; }
+  p { font-size:36px; line-height:1.3; font-weight:500; margin-top:22px; }
+  p b { font-weight:800; }
+  .y { color:#f3d46e; background:#000; padding:0 .12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .count { position:absolute; top:56px; right:70px; font-weight:800; font-size:24px; letter-spacing:.08em; opacity:.8; }
+  .foot { position:absolute; left:70px; right:70px; bottom:56px; display:flex; justify-content:space-between; font-weight:700; font-size:23px; opacity:.85; }
+  .foot span { display:inline-block; width:2px; height:20px; background:#fff; margin:0 9px -3px; }
+</style></head>
+<body>
+<script>
+const S=[
+['r1','50% 35%',`<div class="tag">Reforma tributária</div><h1>Você acha que a reforma é <span class="y">problema só do empresário?</span></h1><p>Ela vai chegar na sua casa. 👉</p>`],
+['diarista','55% 30%',`<div class="tag">O caso que pouca gente viu</div><h1>A diarista que cobra R$ 230 por dia <span class="y">pode pagar imposto novo em 2027</span></h1><p>Cinco diárias por semana, 48 semanas por ano: <b>R$ 55,2 mil</b> de faturamento. Acima do limite de isenção de hoje, de <b>R$ 40,5 mil.</b></p>`],
+['r6','50% 35%',`<div class="tag">O que muda</div><h1>CNPJ e <span class="y">nota fiscal</span></h1><p>A partir de 2027, autônomos que se enquadrarem na nova CBS terão de se inscrever no CNPJ e emitir documento fiscal. <b>O MEI também passa a ter nota fiscal obrigatória.</b></p>`],
+['r3','50% 35%',`<div class="tag">Quem mais sente</div><h1>O efeito <span class="y">chega em todo mundo</span></h1><p>Diarista, eletricista, personal, cabeleireira, quem aluga imóvel, o pequeno MEI. E, no fim da fila, <b class="y">você, que contrata esses serviços.</b></p>`],
+['r4','50% 35%',`<div class="tag">A pergunta que ninguém faz</div><h1>Quem vai pagar essa conta? <span class="y">Muitas vezes, quem contrata.</span></h1><p>Imposto novo raramente fica só com quem presta o serviço. <b>Ele costuma aparecer no preço.</b></p>`],
+['r5','50% 40%',`<div class="tag">Como eu olho para isso</div><h1>Reforma tributária é <span class="y">planejamento financeiro da família</span></h1><p>Não é só assunto de contador e de empresa. Mexe no seu orçamento, nos seus custos e, se você presta serviço, <b>na sua renda.</b></p>`],
+['r2','50% 40%',`<div class="tag">E você?</div><h1>Já parou para pensar <span class="y">como a reforma vai mexer no seu bolso?</span></h1><p>Comenta aqui 👇 ou <b class="y">acesse o link na BIO e me chame.</b></p>`]];
+S.forEach(([img,pos,h],i)=>{ const s=document.createElement('section'); s.className='slide';
+  s.innerHTML=`<img src="img/${img}.jpg" style="object-position:${pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t">${h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
+  document.body.appendChild(s); });
+const all=[...document.querySelectorAll('.slide')];
+window.setT=()=>{};
+window.show=i=>{document.body.classList.add('single');all.forEach((s,j)=>s.classList.toggle('on',j===i));};
+</script>
+</body></html>
