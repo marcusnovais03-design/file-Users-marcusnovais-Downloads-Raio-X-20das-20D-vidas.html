@@ -37,7 +37,7 @@ def split_emoji(line):
     """Separa emoji(s) no fim da linha (ex.: 'Veja por que 👇' ou '... 💪📈')."""
     line = line.replace("\ufe0f", "").rstrip()  # remove seletor de variação (ex.: 🛍️)
     i = len(line)
-    while i > 0 and ord(line[i - 1]) >= 0x1F000:
+    while i > 0 and (ord(line[i - 1]) >= 0x1F000 or 0x2600 <= ord(line[i - 1]) <= 0x27BF):
         i -= 1
     if i < len(line):
         return line[:i].rstrip(), line[i:]
