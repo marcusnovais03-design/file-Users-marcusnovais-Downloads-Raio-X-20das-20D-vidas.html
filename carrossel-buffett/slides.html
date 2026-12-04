@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Warren Buffett</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Inter",sans-serif; color:#fff; background:#000; }
+  .slide { width:1080px; height:1350px; position:relative; overflow:hidden; margin:0 auto 40px; }
+  body.single .slide { display:none; margin:0; } body.single .slide.on { display:block; }
+  .slide > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .dim { position:absolute; inset:0; background:rgba(0,0,0,.66); }
+  .t { position:absolute; left:70px; right:70px; bottom:150px; }
+  .tag { font-weight:900; font-size:28px; letter-spacing:.14em; text-transform:uppercase; color:#f3d46e; }
+  h1 { font-family:"Inter Display","Inter",sans-serif; font-weight:900; text-transform:uppercase; font-size:80px; line-height:1.02; letter-spacing:-.045em; margin-top:14px; }
+  p { font-size:36px; line-height:1.3; font-weight:500; margin-top:22px; }
+  p b { font-weight:800; }
+  .y { color:#f3d46e; background:#000; padding:0 .12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .count { position:absolute; top:56px; right:70px; font-weight:800; font-size:24px; letter-spacing:.08em; opacity:.8; }
+  .foot { position:absolute; left:70px; right:70px; bottom:56px; display:flex; justify-content:space-between; font-weight:700; font-size:23px; opacity:.85; }
+  .foot span { display:inline-block; width:2px; height:20px; background:#fff; margin:0 9px -3px; }
+  .cred { position:absolute; left:70px; top:60px; font-size:16px; opacity:.6; }
+</style></head>
+<body>
+<script>
+const S=[
+['w1','50% 30%',`<div class="tag">Warren Buffett</div><h1>7 fatos curiosos sobre o <span class="y">maior investidor do mundo</span></h1><p>O número 3 explica muita coisa. 👉</p>`],
+['w2','50% 40%',`<div class="tag">Fato 1 · Humildade</div><h1>Mora na mesma casa <span class="y">desde 1958</span></h1><p>Comprou por <b>US$ 31,5 mil</b> em Omaha e nunca trocou. Com uma fortuna de mais de US$ 100 bilhões.</p>`],
+['w3','50% 20%',`<div class="tag">Fato 2 · Começo cedo</div><h1>Comprou a primeira ação <span class="y">aos 11 anos</span></h1><p>E declarou Imposto de Renda pela primeira vez aos 13, com o dinheiro de entregar jornais.</p>`],
+['w4','50% 20%',`<div class="tag">Fato 3 · O poder do tempo</div><h1>A maior parte da fortuna veio <span class="y">depois dos 50 anos</span></h1><p>Não foi sorte rápida. Foram <b>décadas de juros compostos</b> trabalhando a favor dele.</p>`],
+['w5','50% 15%',`<div class="tag">Fato 4 · Salário</div><h1>Recebia <span class="y">US$ 100 mil por ano</span></h1><p>Por décadas, foi o salário do comandante da Berkshire Hathaway, uma das maiores empresas do mundo. <b>A riqueza dele estava nas ações, não no salário.</b></p>`],
+['w5','50% 10%; transform:scale(1.25); transform-origin:50% 20%',`<div class="tag">Fato 5 · Simplicidade</div><h1>Café da manhã no <span class="y">McDonald&#39;s</span></h1><p>Por anos, parou no drive-thru a caminho do trabalho. Escolhia o lanche mais barato quando a bolsa caía.</p>`],
+['w7','50% 30%',`<div class="tag">Fato 6 · Generosidade</div><h1>Prometeu doar <span class="y">mais de 99% da fortuna</span></h1><p>Já doou dezenas de bilhões de dólares, a maior parte para a Fundação Gates. E criou com Bill Gates o <b>Giving Pledge</b>, que convida bilionários a doar a maior parte do que têm.</p>`],
+['w1','45% 30%',`<div class="tag">Fato 7 · O almoço mais caro</div><h1>Um almoço com ele valia <span class="y">milhões de dólares</span></h1><p>Em 21 leilões, de 2000 a 2022, vendeu um almoço por ano e doou tudo a uma instituição que ajuda pessoas em situação de rua. O último, em 2022, saiu por <b>US$ 19 milhões</b>.</p>`],
+['w4','50% 15%',`<div class="tag">A lição</div><h1>Riqueza de verdade é <span class="y">tempo, disciplina e propósito</span></h1><p><b class="y">Qual desses fatos mais te marcou?</b> Comenta aqui 👇</p>`]];
+const CRED={"w1": "Foto: USA International Trade Administration (domínio público)", "w2": "Foto: TEDizen / Wikimedia Commons, CC BY 2.0", "w3": "Foto: anuário da Woodrow Wilson High School (domínio público)", "w4": "Foto: Mark Hirschey / Wikimedia Commons, CC BY-SA 2.0", "w5": "Foto: Anthony Quintano / Wikimedia Commons, CC BY 4.0", "w6": "Foto: Gage Skidmore / Wikimedia Commons, CC BY-SA 2.0", "w7": "Foto: Casa Branca (domínio público)"};
+S.forEach(([img,pos,h],i)=>{ const s=document.createElement('section'); s.className='slide';
+  s.innerHTML=`<img src="img/${img}.jpg" style="object-position:${pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t">${h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
+  document.body.appendChild(s); });
+const all=[...document.querySelectorAll('.slide')];
+window.setT=()=>{};
+window.show=i=>{document.body.classList.add('single');all.forEach((s,j)=>s.classList.toggle('on',j===i));};
+</script>
+</body></html>
