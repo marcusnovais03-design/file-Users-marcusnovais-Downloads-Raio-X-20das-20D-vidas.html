@@ -1,0 +1,21 @@
+{
+  "linhas": [
+    "Ele não parcelou a viagem.",
+    "Não usou o cartão.",
+    "Não mexeu no salário.",
+    "",
+    "*A viagem foi paga pelos juros*",
+    "*dos investimentos dele.* ✈️📈"
+  ],
+  "alinhar": "centro",
+  "tamanho_titulo": 56,
+  "tamanho": 56,
+  "passo": 1.32,
+  "paragrafo": 1.0,
+  "escurecer": 0.4,
+  "marca": "Siga @mnovais",
+  "marca_tamanho": 42,
+  "marca_opacidade": 0.5,
+  "y": 0.394,
+  "marca_y": 0.641
+}
