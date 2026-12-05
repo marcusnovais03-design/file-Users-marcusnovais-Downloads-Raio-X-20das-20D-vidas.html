@@ -1,0 +1,27 @@
+{
+  "fonte_caixa": "fonts/SourceSerif4-Regular.ttf",
+  "titulo": [],
+  "caixas": [
+    [
+      "A riqueza silenciosa tem esses 8 sinais:"
+    ],
+    [
+      "1. Casa quitada. Zero financiamento.",
+      "2. Reserva de emergência de 12 meses.",
+      "3. Patrimônio investido sem precisar resgatar.",
+      "4. Contas em dia. Nenhuma dívida tira o sono.",
+      "5. Viajar sem parcelar no cartão.",
+      "6. Comprar por gosto, não para impressionar.",
+      "7. Dizer não ao que tira a sua paz.",
+      "8. Aumentar os investimentos, não as despesas.",
+      "",
+      "Encaminha pra quem precisa ver isso."
+    ]
+  ],
+  "caixa_escala": 0.95,
+  "caixa_alinhar": "esquerda",
+  "caixa_gap": 330,
+  "caixas_y": 0.12,
+  "rodape": [],
+  "rodape_em": 0
+}
