@@ -1,0 +1,32 @@
+{
+  "linhas": [
+    "*A riqueza silenciosa tem*",
+    "*esses 8 sinais:* 🤫",
+    "",
+    "*1.* Casa quitada. Zero financiamento.",
+    "*2.* Reserva de emergência de 12 meses.",
+    "*3.* Patrimônio investido sem precisar",
+    "resgatar.",
+    "*4.* Contas em dia. Nenhuma dívida",
+    "tira o sono.",
+    "*5.* Viajar sem parcelar no cartão.",
+    "*6.* Comprar por gosto, não para",
+    "impressionar.",
+    "*7.* Dizer não ao que tira a sua paz.",
+    "*8.* Aumentar os investimentos,",
+    "não as despesas.",
+    "",
+    "Encaminha pra quem precisa ver isso."
+  ],
+  "tamanho_titulo": 40,
+  "tamanho": 40,
+  "passo": 1.36,
+  "paragrafo": 0.8,
+  "escurecer": 0.5,
+  "marca": "Siga @mnovais",
+  "marca_tamanho": 40,
+  "marca_opacidade": 0.5,
+  "x": 135,
+  "y": 0.275,
+  "marca_y": 0.756
+}
