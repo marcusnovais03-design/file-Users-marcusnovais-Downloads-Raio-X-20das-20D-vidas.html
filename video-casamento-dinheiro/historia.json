@@ -1,0 +1,23 @@
+{
+  "linhas": [
+    "*5 coisas para o dinheiro não*",
+    "*acabar com o seu casamento* 💍",
+    "",
+    "*1 -* Esconder dívidas ou compras",
+    "*2 -* Nunca conversar sobre dinheiro",
+    "*3 -* Cada um com planos diferentes",
+    "*4 -* Viver acima do que o casal ganha",
+    "*5 -* Não ter reserva para os imprevistos"
+  ],
+  "tamanho_titulo": 42,
+  "tamanho": 42,
+  "passo": 1.42,
+  "paragrafo": 0.9,
+  "escurecer": 0.45,
+  "marca": "Siga @mnovais",
+  "marca_tamanho": 42,
+  "marca_opacidade": 0.5,
+  "x": 120,
+  "y": 0.386,
+  "marca_y": 0.654
+}
