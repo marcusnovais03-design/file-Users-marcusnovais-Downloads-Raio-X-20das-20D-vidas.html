@@ -1,0 +1,18 @@
+{
+  "linhas": [
+    "Eu vendo o Bitcoin cair",
+    "enquanto meu amigo dizia",
+    "*\"agora é só subir\"* 🚀📉"
+  ],
+  "alinhar": "centro",
+  "tamanho_titulo": 60,
+  "tamanho": 60,
+  "passo": 1.32,
+  "paragrafo": 1.0,
+  "escurecer": 0.35,
+  "marca": "Siga @mnovais",
+  "marca_tamanho": 42,
+  "marca_opacidade": 0.5,
+  "y": 0.443,
+  "marca_y": 0.597
+}
