@@ -17,7 +17,10 @@
     "*Investimentos: R$ 2.600* 📈",
     "",
     "Investindo dos 26 aos 41",
-    "→ *R$ 1.035.954* 🎯"
+    "→ *R$ 1.035.954* 🎯",
+    "",
+    "*E vocês, com quantos anos*",
+    "*querem chegar lá?* 👇"
   ],
   "alinhar": "centro",
   "tamanho_titulo": 48,
@@ -28,7 +31,7 @@
   "marca": "Siga @mnovais",
   "marca_tamanho": 38,
   "marca_opacidade": 0.5,
-  "y": 0.267,
-  "marca_y": 0.759,
+  "y": 0.232,
+  "marca_y": 0.791,
   "titulo_linhas": 2
 }
