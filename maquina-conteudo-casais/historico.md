@@ -11,3 +11,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-06 | manhã | Carrossel | 13º: método dos 3 potes | Monzo + PEIC/CNC |
 | 2026-12-06 | manhã | Estático | Brigar por dinheiro é falta de reunião | CFP Board 2026 |
 | 2026-12-06 | manhã | Bônus negócios | Casal sócio: reunião não é no jantar | Housel cap. 16 |
+| 2026-12-06 | tarde | Reels | Money scripts: brigam por crenças | BYU + Klontz + Housel cap. 1 |
+| 2026-12-06 | tarde | Carrossel | Copom 9/12: o que a Selic muda pro casal | Focus/BCB + Housel cap. 12 |
+| 2026-12-06 | tarde | Estático | Natal: experiência > presente | Van Boven & Gilovich + Housel |
+| 2026-12-06 | tarde | Bônus negócios | Um empreende, outro CLT: quem segura a casa | Housel caps. 6 e 13 |
