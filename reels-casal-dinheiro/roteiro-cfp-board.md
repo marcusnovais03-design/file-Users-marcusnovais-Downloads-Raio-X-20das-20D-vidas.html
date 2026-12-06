@@ -23,6 +23,6 @@ Texto na tela: **2 EM CADA 5 DECIDIRAM SEM CONTAR**
 "Dinheiro guardado em silêncio vira desconfiança. E desconfiança sai mais cara do que qualquer dívida. Conversar sobre dinheiro não é controlar o outro. É construir junto."
 Texto na tela: **NÃO É CONTROLE. É CONSTRUIR JUNTO.**
 
-**26–30s | CTA** (meio sorriso)
-"Me conta aqui: você já escondeu alguma compra do seu parceiro? Pode falar, eu não conto pra ninguém."
-Texto na tela: **Comenta aqui 👇**
+**26–30s | CTA**
+"Quer começar essa conversa sem virar briga? Comenta PLANO que eu te envio um plano de 30 dias de finanças em casal."
+Texto na tela: **Comenta PLANO 👇**
