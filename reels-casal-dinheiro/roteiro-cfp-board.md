@@ -1,15 +1,15 @@
-# Reels: "O assunto mais difícil do casal não é sexo. É dinheiro." (≈30 segundos)
+# Reels: o assunto que o casal evita (≈30 segundos)
 
 Base: CFP Board / Morning Consult, "To Have and to Hold", outubro de 2026. 820 adultos casados ou morando juntos nos EUA, pesquisa de 2 a 4 de setembro de 2026.
 
 Tom: conversa, perto da câmera.
 
 **0–3s | Gancho**
-"O assunto mais difícil do casal não é sexo. É dinheiro."
-Texto na tela: **O ASSUNTO MAIS DIFÍCIL DO CASAL NÃO É SEXO**
+"Quase metade dos casais tem um assunto que evita em casa. E não é o que você está pensando."
+Texto na tela: **FINANÇAS DO CASAL: O ASSUNTO QUE NINGUÉM QUER TER**
 
 **3–10s**
-"E não sou eu que estou dizendo. Uma pesquisa de outubro, feita nos Estados Unidos pela CFP Board, a entidade americana dos planejadores financeiros, mostrou: 46% dizem que dinheiro é o assunto mais desconfortável de conversar com o parceiro."
+"É dinheiro. Uma pesquisa de outubro, feita nos Estados Unidos pela CFP Board, a entidade americana dos planejadores financeiros, mostrou: 46% dizem que dinheiro é o assunto mais desconfortável de conversar com o parceiro."
 Texto na tela: **46% → DINHEIRO É O ASSUNTO MAIS DESCONFORTÁVEL**
 
 **10–15s**
