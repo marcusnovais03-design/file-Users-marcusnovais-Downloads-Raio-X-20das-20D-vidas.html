@@ -30,8 +30,8 @@ def main(spec_path, src, out):
     y = sp.get("y", 0.08) * H
     size = sp.get("tamanho", 50)
     for i, line in enumerate(sp["linhas"]):
-        s = sp.get("tamanho_titulo", round(size * 1.25)) if i == 0 else size
-        f = ImageFont.truetype(XBOLD if i == 0 else BOLD, s)
+        s = sp.get("tamanho_titulo", round(size * 1.25)) if i < sp.get("titulo_linhas", 1) else size
+        f = ImageFont.truetype(XBOLD if i < sp.get("titulo_linhas", 1) else BOLD, s)
         if not line:
             y += s * sp.get("paragrafo", 0.7)
             continue
