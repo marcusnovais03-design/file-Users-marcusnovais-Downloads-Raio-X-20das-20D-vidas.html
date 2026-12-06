@@ -6,7 +6,7 @@
 
 2. **O que é** — tag: O que a regra mudou
    Título: O banco agora precisa **dizer quanto ganha com você**
-   Apoio: Pela Resolução CVM 179, bancos e corretoras informam o que recebem com os seus investimentos: corretagem, custódia e a parte da taxa dos fundos que volta para eles.
+   Apoio: Pela Resolução CVM 179, bancos e corretoras enviam um extrato a cada trimestre com o que recebem pelos seus investimentos, como a parte das taxas dos fundos que fica com quem distribui.
 
 3. **Tradução** — tag: O ponto que pouca gente percebe
    Título: É um avanço. **Mas mostra só uma parte.**
@@ -18,7 +18,7 @@
 
 5. **O que não aparece 2** — tag: Custo invisível nº 2
    Título: **O que já sai de dentro da cota**
-   Apoio: Taxa de performance, despesas do fundo, come-cotas e imposto são descontados antes de você ver o rendimento. Você só enxerga o resultado final.
+   Apoio: Despesas do fundo, come-cotas e imposto são descontados antes de você ver o rendimento. E na renda fixa, o ganho do banco costuma vir embutido na taxa que você recebe. Você só enxerga o resultado final.
 
 6. **Âncora** — tag: Como eu olho para isso
    Título: O custo que mais pesa **é o que você não vê**
