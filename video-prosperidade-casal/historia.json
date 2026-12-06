@@ -10,14 +10,14 @@
     "Envia para o seu par e curta ❤️"
   ],
   "alinhar": "centro",
-  "tamanho_titulo": 50,
-  "tamanho": 50,
+  "tamanho_titulo": 46,
+  "tamanho": 46,
   "passo": 1.32,
   "paragrafo": 1.0,
   "escurecer": 0.4,
   "marca": "Siga @mnovais",
   "marca_tamanho": 42,
   "marca_opacidade": 0.5,
-  "y": 0.375,
-  "marca_y": 0.66
+  "y": 0.385,
+  "marca_y": 0.65
 }
