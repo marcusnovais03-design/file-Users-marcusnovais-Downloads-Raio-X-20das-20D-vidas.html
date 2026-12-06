@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Carrossel – Dinheiro parado em fundo DI</title>
+<style>
+:root{--cream:#EEE8DC;--ink:#141315;--red:#DE2836;--gray:#B2ACA4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#555;font-family:'Inter',sans-serif;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;padding:96px 88px 0;display:flex;flex-direction:column}
+.dark{background:var(--ink);color:var(--cream)}
+.light{background:var(--cream);color:var(--ink)}
+.tag{font-size:26px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;opacity:.7}
+.foot{position:absolute;left:88px;right:88px;bottom:44px;font-size:19px;line-height:1.4;opacity:.62}
+.handle{position:absolute;right:88px;top:96px;font-size:24px;font-weight:700;opacity:.75}
+.pg{position:absolute;left:88px;top:96px}
+h1{font-weight:900;letter-spacing:-.035em;line-height:.92}
+.big{font-size:180px;color:var(--red)}
+.sub{font-size:58px;font-weight:800;line-height:1.08;letter-spacing:-.02em}
+.p{font-size:38px;font-weight:500;line-height:1.35}
+.red{color:var(--red)}
+.swipe{margin-top:auto;margin-bottom:130px;font-size:30px;font-weight:700;opacity:.8}
+/* bars */
+.bar{height:92px;border-radius:14px;display:flex;align-items:center;padding:0 30px;font-size:38px;font-weight:800;margin-top:18px}
+.lbl{font-size:28px;font-weight:600;margin-top:34px;opacity:.8}
+/* bank slides */
+.bank .name{font-size:90px;font-weight:900;letter-spacing:-.03em;line-height:.98;margin-top:44px}
+.bank .hint{font-size:32px;font-weight:600;opacity:.85;margin-top:14px}
+.card{border-radius:28px;padding:30px 40px;margin-top:26px}
+.card .ty{font-size:26px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.card .pl{font-size:88px;font-weight:900;letter-spacing:-.03em;line-height:1;margin-top:10px}
+.card .pl small{font-size:34px;font-weight:700;letter-spacing:0;opacity:.8}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:16px}
+.grid div{font-size:22px;font-weight:600;opacity:.8;line-height:1.25}
+.grid b{display:block;font-size:44px;font-weight:900;opacity:1;letter-spacing:-.02em}
+.loss{margin-top:16px;font-size:27px;font-weight:600;line-height:1.3}
+.loss b{font-weight:900}
+.check{display:flex;gap:26px;align-items:flex-start;margin-top:40px}
+.check .n{flex:0 0 72px;height:72px;border-radius:50%;background:var(--red);color:var(--cream);font-size:38px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.check p{font-size:36px;font-weight:600;line-height:1.3}
+.check p b{font-weight:900}
+</style></head><body>
+
+<!-- 1 CAPA -->
+<section class="slide dark" id="s1">
+  <div class="tag">Raio-X da renda fixa</div><div class="handle">@mnovais</div>
+  <h1 class="big" style="margin-top:150px">R$ 254<br>bilhões</h1>
+  <p class="sub" style="margin-top:40px">parados em fundos que rendem <span class="red">menos que o CDI.</span></p>
+  <p class="p" style="margin-top:36px;color:var(--gray)">E quem está lá dentro ainda paga taxa ao banco por isso.</p>
+  <div class="swipe">Arrasta pro lado e veja se o seu dinheiro está aqui →</div>
+  <div class="foot">Soma do patrimônio de 8 fundos de renda fixa e DI dos 4 maiores bancos de varejo. Fonte: CVM, 03/12/2026.</div>
+</section>
+
+<!-- 2 REGUA -->
+<section class="slide light" id="s2">
+  <div class="tag">A régua</div><div class="handle">@mnovais</div>
+  <h1 class="sub" style="margin-top:90px;font-size:70px">Em 2026, o CDI rendeu <span class="red">12,95%</span>.</h1>
+  <p class="p" style="margin-top:34px">Um fundo DI existe para entregar algo perto disso. Mas a taxa de administração é cobrada <b>todo dia</b>, faça chuva ou faça sol.</p>
+  <div class="lbl">CDI no ano</div>
+  <div class="bar" style="width:100%;background:var(--ink);color:var(--cream)">12,95%</div>
+  <div class="lbl">Fundo DI com taxa de 1% a.a.</div>
+  <div class="bar" style="width:93%;background:#6E6964;color:var(--cream)">12,07% · 93% do CDI</div>
+  <div class="lbl">Fundo "automático" com taxa alta</div>
+  <div class="bar" style="width:76%;background:var(--red);color:var(--cream)">9,85% · 76% do CDI</div>
+  <p class="p" style="margin-top:36px;font-size:32px">Agora veja quanto dinheiro está nessa situação, banco por banco. →</p>
+  <div class="foot">CDI de 31/12/2025 a 03/12/2026 (Banco Central). Rentabilidade dos fundos líquida de taxas e antes do IR. Rentabilidade passada não garante rentabilidade futura.</div>
+</section>
+
+<!-- 3 AMARELO -->
+<section class="slide bank" id="s3" style="background:#FCE600;color:#1E3B8A">
+  <div class="tag">Banco 1 de 4</div><div class="handle">@mnovais</div>
+  <div class="name">O Banco Amarelo</div>
+  <div class="hint">Aquele do amarelo com azul. Você sabe qual é.</div>
+  <div class="card" style="background:#1E3B8A;color:#FCE600">
+    <div class="ty">Fundo Renda Fixa "Automático"</div>
+    <div class="pl">R$ 187,9 bi <small>de patrimônio</small></div>
+    <div class="grid"><div><b>até 4%*</b>taxa ao ano</div><div><b>9,85%</b>no ano</div><div><b>76%</b>do CDI</div></div>
+    <div class="loss">A cada R$ 100 mil: <b>R$ 3.100 a menos</b> que o CDI · 173 mil cotistas</div>
+  </div>
+  <div class="card" style="background:#fff;color:#1E3B8A">
+    <div class="ty">Fundo DI "Plus"</div>
+    <div class="pl">R$ 41,0 bi <small>de patrimônio</small></div>
+    <div class="grid"><div><b>1,00%</b>taxa ao ano</div><div><b>11,92%</b>no ano</div><div><b>92%</b>do CDI</div></div>
+    <div class="loss">A cada R$ 100 mil: <b>R$ 1.030 a menos</b> que o CDI · 594 mil cotistas</div>
+  </div>
+  <div class="foot">*Taxa máxima registrada na CVM; a cobrança efetiva pode ser menor. Fonte: CVM (informe diário e cadastro) e BCB. Período: 31/12/2025 a 03/12/2026.</div>
+</section>
+
+<!-- 4 LARANJA -->
+<section class="slide bank" id="s4" style="background:#EC7000;color:#fff">
+  <div class="tag">Banco 2 de 4</div><div class="handle">@mnovais</div>
+  <div class="name">O Banco Laranja</div>
+  <div class="hint">Laranja com azul-marinho. Esse você reconhece de longe.</div>
+  <div class="card" style="background:#003399;color:#fff">
+    <div class="ty">Fundo Renda Fixa Simples</div>
+    <div class="pl">R$ 3,3 bi <small>de patrimônio</small></div>
+    <div class="grid"><div><b>1,75%</b>taxa ao ano</div><div><b>11,04%</b>no ano</div><div><b>85%</b>do CDI</div></div>
+    <div class="loss">A cada R$ 100 mil: <b>R$ 1.910 a menos</b> que o CDI</div>
+  </div>
+  <div class="card" style="background:#fff;color:#003399">
+    <div class="ty">Fundo DI</div>
+    <div class="pl">R$ 2,9 bi <small>de patrimônio</small></div>
+    <div class="grid"><div><b>1,00%</b>taxa ao ano</div><div><b>12,07%</b>no ano</div><div><b>93%</b>do CDI</div></div>
+    <div class="loss">A cada R$ 100 mil: <b>R$ 880 a menos</b> que o CDI · 20 mil cotistas</div>
+  </div>
+  <div class="foot">Taxa conforme cadastro da CVM. Fonte: CVM e BCB. Período: 31/12/2025 a 03/12/2026. Rentabilidade passada não garante rentabilidade futura.</div>
+</section>
+
+<!-- 5 VERMELHO-MAGENTA -->
+<section class="slide bank" id="s5" style="background:linear-gradient(135deg,#CC092F 0%,#B81565 100%);color:#fff">
+  <div class="tag">Banco 3 de 4</div><div class="handle">@mnovais</div>
+  <div class="name">O Banco Vermelho de Osasco</div>
+  <div class="hint">O vermelho que puxa pro magenta.</div>
+  <div class="card" style="background:#fff;color:#CC092F">
+    <div class="ty">Fundo DI "Pedra Preciosa"</div>
+    <div class="pl">R$ 12,6 bi <small>de patrimônio</small></div>
+    <div class="grid"><div><b>1,20%</b>taxa ao ano</div><div><b>11,65%</b>no ano</div><div><b>90%</b>do CDI</div></div>
+    <div class="loss">A cada R$ 100 mil: <b>R$ 1.300 a menos</b> que o CDI</div>
+  </div>
+  <div class="card" style="background:rgba(0,0,0,.28);color:#fff">
+    <div class="ty">Fundo Renda Fixa "Automático"</div>
+    <div class="pl">R$ 3,3 bi <small>de patrimônio</small></div>
+    <div class="grid"><div><b>1,50%</b>taxa ao ano</div><div><b>10,38%</b>no ano</div><div><b>80%</b>do CDI</div></div>
+    <div class="loss">A cada R$ 100 mil: <b>R$ 2.560 a menos</b> que o CDI · 164 mil cotistas</div>
+  </div>
+  <div class="foot">Taxa conforme lâmina do fundo (CVM). Fonte: CVM e BCB. Período: 31/12/2025 a 03/12/2026. Rentabilidade passada não garante rentabilidade futura.</div>
+</section>
+
+<!-- 6 VERMELHO ESPANHOL -->
+<section class="slide bank" id="s6" style="background:#EC0000;color:#fff">
+  <div class="tag">Banco 4 de 4</div><div class="handle">@mnovais</div>
+  <div class="name">O Banco Vermelho Espanhol</div>
+  <div class="hint">Vermelho puro, sotaque de Madri.</div>
+  <div class="card" style="background:#fff;color:#EC0000">
+    <div class="ty">Fundo DI "Master"</div>
+    <div class="pl">R$ 3,1 bi <small>de patrimônio</small></div>
+    <div class="grid"><div><b>1,00%</b>taxa ao ano</div><div><b>12,11%</b>no ano</div><div><b>94%</b>do CDI</div></div>
+    <div class="loss">A cada R$ 100 mil: <b>R$ 830 a menos</b> que o CDI · 19 mil cotistas</div>
+  </div>
+  <div class="card" style="background:#141315;color:#fff">
+    <div class="ty">Fundo DI</div>
+    <div class="pl">R$ 623 mi <small>de patrimônio</small></div>
+    <div class="grid"><div><b>1,75%</b>taxa ao ano</div><div><b>11,30%</b>no ano</div><div><b>87%</b>do CDI</div></div>
+    <div class="loss">A cada R$ 100 mil: <b>R$ 1.640 a menos</b> que o CDI · 53 mil cotistas</div>
+  </div>
+  <div class="foot">Taxa conforme cadastro da CVM. Fonte: CVM e BCB. Período: 31/12/2025 a 03/12/2026. Rentabilidade passada não garante rentabilidade futura.</div>
+</section>
+
+<!-- 7 TOTAL -->
+<section class="slide dark" id="s7">
+  <div class="tag">A conta</div><div class="handle">@mnovais</div>
+  <p class="p" style="margin-top:130px;color:var(--gray)">Somando só esses 8 fundos:</p>
+  <h1 class="big" style="margin-top:30px">R$ 6,6<br>bilhões</h1>
+  <p class="sub" style="margin-top:40px">foi o que esse dinheiro <span class="red">deixou de render</span> em 2026, comparado ao CDI.</p>
+  <p class="p" style="margin-top:40px;color:var(--gray)">Não é golpe, não é crise. É dinheiro parado no lugar errado, pagando taxa pela comodidade.</p>
+  <div class="foot">Estimativa: patrimônio em 03/12/2026 × diferença entre o fundo e o CDI de 31/12/2025 a 03/12/2026. Fonte: CVM e BCB.</div>
+</section>
+
+<!-- 8 CHECKLIST -->
+<section class="slide light" id="s8">
+  <div class="tag">Como saber se é o seu caso</div><div class="handle">@mnovais</div>
+  <h1 class="sub" style="margin-top:90px;font-size:68px">Abra o app do seu banco e confira 4 coisas:</h1>
+  <div class="check"><div class="n">1</div><p>A <b>taxa de administração</b> do seu fundo DI ou renda fixa passa de <b>0,5% ao ano</b>?</p></div>
+  <div class="check"><div class="n">2</div><p>Ele rendeu <b>menos de 95% do CDI</b> nos últimos 12 meses?</p></div>
+  <div class="check"><div class="n">3</div><p>O nome tem <b>"Automático"</b>, "Ágil" ou "Plus"? Pode ser a aplicação automática da conta.</p></div>
+  <div class="check"><div class="n">4</div><p>Você nem lembra <b>quando aplicou</b> nesse fundo?</p></div>
+  <p class="p" style="margin-top:50px;font-size:34px"><b>Respondeu "sim" para alguma?</b> Existem opções de liquidez diária que pagam 100% do CDI ou mais, sem taxa de administração.</p>
+  <div class="foot">Conteúdo educativo, não é recomendação de investimento. Avalie seu perfil, prazos e objetivos antes de mudar.</div>
+</section>
+
+<!-- 9 CTA -->
+<section class="slide dark" id="s9">
+  <div class="tag">Próximo passo</div><div class="handle">@mnovais</div>
+  <h1 class="sub" style="margin-top:150px;font-size:84px">Quer saber quanto o <span class="red">seu dinheiro</span> está deixando na mesa?</h1>
+  <p class="p" style="margin-top:50px;color:var(--gray)">Comenta <b style="color:var(--cream)">"TAXA"</b> ou me chama na DM. Eu faço um raio-x da sua renda fixa e te mostro, em número, a diferença.</p>
+  <div style="margin-top:auto;margin-bottom:150px">
+    <div style="font-size:52px;font-weight:600">Marcus Novais</div>
+    <div style="font-size:92px;font-weight:900;color:var(--red);letter-spacing:-.03em">@mnovais</div>
+    <div style="font-size:28px;font-weight:600;color:var(--gray);margin-top:10px">Assessor de Investimentos · CFP® · CGA</div>
+  </div>
+  <div class="foot">Salva esse post e manda pra quem ainda deixa o dinheiro "no automático".</div>
+</section>
+</body></html>
