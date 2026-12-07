@@ -19,3 +19,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-07 | manhã | Carrossel | Regime de bens: decisão de 5 min | STJ out/2026 |
 | 2026-12-07 | manhã | Estático | Riqueza é o que você não vê | Housel |
 | 2026-12-07 | manhã | Bônus negócios | 13º dos funcionários x reserva da família | PF/PJ |
+| 2026-12-07 | tarde | Reels | Dinheiro parado do casal x inflação | Focus 07/12 + Housel |
+| 2026-12-07 | tarde | Carrossel | IR 2027: isenção R$ 5 mil e o casal | Lei 15.270 |
+| 2026-12-07 | tarde | Estático | Ilusão do fim da história: plano 2027 | Science 2013 + Housel |
+| 2026-12-07 | tarde | Bônus negócios | Acordo de sócios em família | Sebrae + SBT News |
