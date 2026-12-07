@@ -1,0 +1,35 @@
+{
+  "linhas": [
+    "*5 conversas de dinheiro*",
+    "*que o casal precisa ter*",
+    "*antes do Natal* 🎄",
+    "",
+    "*1 -* Quanto gastar com presentes",
+    "sem estourar",
+    "*2 -* O que fazer com o 13º salário",
+    "*3 -* As contas de janeiro",
+    "(IPVA, IPTU, escola)",
+    "*4 -* A meta financeira de 2027",
+    "*5 -* O que cada um quer mudar",
+    "no ano que vem",
+    "",
+    "Envia para o seu par ❤️"
+  ],
+  "alinhar": "centro",
+  "centro_ate": 3,
+  "titulo_linhas": 3,
+  "tamanho_titulo": 62,
+  "tamanho": 44,
+  "passo": 1.36,
+  "paragrafo": 0.9,
+  "escurecer": 0.45,
+  "marca": "Siga @mnovais",
+  "marca_tamanho": 40,
+  "marca_opacidade": 0.5,
+  "x": 169,
+  "y": 0.277,
+  "marca_y": 0.752,
+  "centro_extra": [
+    13
+  ]
+}
