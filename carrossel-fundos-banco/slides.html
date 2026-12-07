@@ -27,7 +27,7 @@
   .fill.y2 { background:#f3d46e; }
   .fill.r { background:#e8574b; color:#fff; }
   /* bancos */
-  .bank h1 { font-size:88px; }
+  .bank h1 { font-size:120px; }
   .fund { margin-top:56px; border-top:4px solid var(--fg); padding-top:26px; }
   .fund .nm { font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:54px; text-transform:uppercase; letter-spacing:-.02em; }
   .stats { display:flex; gap:20px; margin-top:22px; }
@@ -54,10 +54,10 @@ const bar=(lb,v,pc,cls)=>`<div class="bar"><div class="lb"><span>${lb}</span><b>
 const S=[
 {img:'capa',pos:'50% 30%',h:`<div class="t"><div class="tag">Fundos de banco</div><h1>Seu banco está <span class="y">cobrando para o seu dinheiro render menos</span></h1><p><b>R$ 254 bilhões</b> estão parados em fundos que perdem para o CDI. E quem está lá dentro ainda paga taxa por isso. 👉</p></div>`},
 {h:`<div class="top"><div class="tag">A régua</div><h1>O CDI rendeu <span class="y">12,95%</span> em 2026</h1><p>É a referência mínima para qualquer fundo conservador. Veja a diferença:</p><div class="bars">${bar('CDI','12,95%',100,'')}${bar('Fundo com taxa de 1%','12,04%',93,'y2')}${bar('Fundo "automático"','9,84%',76,'r')}</div><div class="note">CDI acumulado de 02/01 a 03/12/2026 (Banco Central).</div></div>`},
-{bg:'#f8d117',fg:'#1b3a8c',ac:'#1b3a8c',h:bank('O Banco Amarelo',fund('Fundo RF "Automático"','R$ 187,9 bi','até 4%',76),fund('Fundo DI "Plus"','R$ 41,0 bi','1%',92))},
-{bg:'#ec7000',fg:'#0b1f4b',ac:'#0b1f4b',h:bank('O Banco Laranja',fund('Fundo RF Simples','R$ 3,3 bi','1,75%',85),fund('Fundo DI','R$ 2,9 bi','1%',93))},
-{bg:'#c8104e',fg:'#fff',ac:'#fff',h:bank('O Banco Vermelho<br>de Osasco',fund('Fundo DI "Pedra Preciosa"','R$ 12,6 bi','1,20%',90),fund('Fundo RF "Automático"','R$ 3,3 bi','1,50%',80))},
-{bg:'#e30613',fg:'#fff',ac:'#fff',h:bank('O Banco Vermelho<br>Espanhol',fund('Fundo DI "Master"','R$ 3,1 bi','1%',94),fund('Fundo DI','R$ 623 mi','1,75%',87))},
+{bg:'#f8d117',fg:'#1b3a8c',ac:'#1b3a8c',h:bank('Banco A',fund('Fundo RF "Automático"','R$ 187,9 bi','até 4%',76),fund('Fundo DI "Plus"','R$ 41,0 bi','1%',92))},
+{bg:'#ec7000',fg:'#0b1f4b',ac:'#0b1f4b',h:bank('Banco B',fund('Fundo RF Simples','R$ 3,3 bi','1,75%',85),fund('Fundo DI','R$ 2,9 bi','1%',93))},
+{bg:'#c8104e',fg:'#fff',ac:'#fff',h:bank('Banco C',fund('Fundo DI "Pedra Preciosa"','R$ 12,6 bi','1,20%',90),fund('Fundo RF "Automático"','R$ 3,3 bi','1,50%',80))},
+{bg:'#e30613',fg:'#fff',ac:'#fff',h:bank('Banco D',fund('Fundo DI "Master"','R$ 3,1 bi','1%',94),fund('Fundo DI','R$ 623 mi','1,75%',87))},
 {h:`<div class="top" style="top:330px"><div class="tag">Onde eles se escondem</div><h1>O cofrinho do app <span class="y">pode ser um desses fundos</span></h1><p>Em alguns bancos, o cofrinho e a aplicação automática do saldo da conta colocam o seu dinheiro em fundos como esses.</p><p>Você não escolhe o fundo. <b class="y">O app escolhe por você.</b> E a taxa sai do seu rendimento todo dia.</p></div>`},
 {h:`<div class="top" style="top:300px"><div class="tag">A conta</div><div class="big">R$ 6,6 bi</div><h1 style="font-size:66px">é quanto esses 8 fundos <span class="y">deixaram de render</span> em relação ao CDI</h1><p>São cerca de <b>R$ 26 a menos para cada R$ 1.000</b> aplicados. Dinheiro que deveria estar trabalhando para você, e ficou pelo caminho entre taxa e rendimento fraco.</p></div>`},
 {h:`<div class="top" style="top:260px"><div class="tag">Confira no app do seu banco</div><h1>Seu fundo passa <span class="y">neste teste?</span></h1><div class="chk"><div><span>A taxa de administração é <b>maior que 0,5% ao ano?</b></span></div><div><span>Rendeu <b>menos de 95% do CDI</b> nos últimos 12 meses?</span></div><div><span>Você <b>nem lembra quando aplicou</b> nele?</span></div></div><p style="margin-top:60px">Marcou um ou mais? <b class="y">Você pode estar pagando para perder.</b></p></div>`},
