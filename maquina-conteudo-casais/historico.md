@@ -15,3 +15,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-06 | tarde | Carrossel | Copom 9/12: o que a Selic muda pro casal | Focus/BCB + Housel cap. 12 |
 | 2026-12-06 | tarde | Estático | Natal: experiência > presente | Van Boven & Gilovich + Housel |
 | 2026-12-06 | tarde | Bônus negócios | Um empreende, outro CLT: quem segura a casa | Housel caps. 6 e 13 |
+| 2026-12-07 | manhã | Reels | Briga perpétua x resolvível (Gottman) | Gottman Institute + Cornell 2026 + Housel cap. 11 |
+| 2026-12-07 | manhã | Carrossel | Regime de bens: decisão de 5 min | STJ out/2026 |
+| 2026-12-07 | manhã | Estático | Riqueza é o que você não vê | Housel |
+| 2026-12-07 | manhã | Bônus negócios | 13º dos funcionários x reserva da família | PF/PJ |
