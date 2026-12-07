@@ -1,7 +1,8 @@
 {
   "linhas": [
-    "*Prós e contras de*",
-    "*ficar rico juntos* 💍",
+    "*Prós e contras*",
+    "*de ficar rico juntos* 💍",
+    "",
     "",
     "CONTRAS ❌",
     "• Leva tempo",
@@ -20,12 +21,12 @@
   "alinhar": "centro",
   "centro_ate": 2,
   "centro_extra": [
-    13,
     14,
-    15
+    15,
+    16
   ],
   "titulo_linhas": 2,
-  "tamanho_titulo": 60,
+  "tamanho_titulo": 74,
   "tamanho": 42,
   "passo": 1.36,
   "paragrafo": 0.8,
@@ -34,6 +35,6 @@
   "marca_tamanho": 40,
   "marca_opacidade": 0.5,
   "x": 185,
-  "y": 0.272,
-  "marca_y": 0.759
+  "y": 0.253,
+  "marca_y": 0.777
 }
