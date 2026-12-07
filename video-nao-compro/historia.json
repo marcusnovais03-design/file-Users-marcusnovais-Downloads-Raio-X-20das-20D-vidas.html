@@ -1,27 +1,26 @@
 {
   "linhas": [
-    "*Coisas que eu NÃO*",
-    "*compro como PLANEJADOR*",
-    "*FINANCEIRO* 💸",
+    "*Coisas que eu*",
+    "*NÃO compro como*",
+    "*PLANEJADOR FINANCEIRO* 💸",
     "",
     "*1 -* Carro zero financiado",
-    "*2 -* Fundos DI com taxa de Adm.",
-    "acima de 0,30%",
+    "*2 -* Fundo DI com taxa acima de 0,3%",
     "*3 -* Título de capitalização",
     "*4 -* Compra no Pix Parcelado"
   ],
   "alinhar": "centro",
   "titulo_linhas": 3,
-  "tamanho_titulo": 62,
-  "tamanho": 48,
+  "tamanho_titulo": 58,
+  "tamanho": 45,
   "passo": 1.36,
   "paragrafo": 1.0,
   "escurecer": 0.45,
   "marca": "Siga @mnovais",
   "marca_tamanho": 42,
   "marca_opacidade": 0.5,
-  "y": 0.341,
-  "marca_y": 0.694,
+  "y": 0.367,
+  "marca_y": 0.668,
   "centro_ate": 3,
-  "x": 141
+  "x": 109
 }
