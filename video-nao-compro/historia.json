@@ -1,8 +1,8 @@
 {
   "linhas": [
     "*Coisas que eu NÃO*",
-    "*compro como planejador*",
-    "*financeiro* 💸",
+    "*compro como PLANEJADOR*",
+    "*FINANCEIRO* 💸",
     "",
     "*1 -* Carro zero financiado",
     "*2 -* Fundos DI com taxa de Adm.",
@@ -21,5 +21,7 @@
   "marca_tamanho": 42,
   "marca_opacidade": 0.5,
   "y": 0.341,
-  "marca_y": 0.694
+  "marca_y": 0.694,
+  "centro_ate": 3,
+  "x": 141
 }
