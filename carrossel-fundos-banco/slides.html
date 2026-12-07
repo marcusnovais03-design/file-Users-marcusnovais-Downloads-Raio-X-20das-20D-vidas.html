@@ -52,7 +52,7 @@ const fund=(nm,pl,tx,pc)=>`<div class="fund"><div class="nm">${nm}</div><div cla
 const bank=(nm,f1,f2)=>`<div class="top bank"><div class="tag">Fundos de banco</div><h1>${nm}</h1>${f1}${f2}</div>`;
 const bar=(lb,v,pc,cls)=>`<div class="bar"><div class="lb"><span>${lb}</span><b>${pc}% do CDI</b></div><div class="track"><div class="fill ${cls}" style="width:${pc}%">${v}</div></div></div>`;
 const S=[
-{img:'capa',pos:'50% 30%',h:`<div class="t"><div class="tag">Fundos de banco</div><h1>Seu banco está <span class="y">cobrando para o seu dinheiro render menos</span></h1><p><b>R$ 254 bilhões</b> estão parados em fundos que perdem para o CDI. E quem está lá dentro ainda paga taxa por isso. 👉</p></div>`},
+{img:'capa',pos:'50% 30%',h:`<div class="t"><div class="tag">Fundos de banco</div><h1>Tem aposentado pagando 4% ao banco <span class="y">para ganhar menos que o CDI</span></h1><p>E ele não está sozinho: são <b>R$ 254 bilhões</b> parados em fundos assim. 👉</p></div>`},
 {h:`<div class="top"><div class="tag">A régua</div><h1>O CDI rendeu <span class="y">12,95%</span> em 2026</h1><p>É a referência mínima para qualquer fundo conservador. Veja a diferença:</p><div class="bars">${bar('CDI','12,95%',100,'')}${bar('Fundo com taxa de 1%','12,04%',93,'y2')}${bar('Fundo "automático"','9,84%',76,'r')}</div><div class="note">CDI acumulado de 02/01 a 03/12/2026 (Banco Central).</div></div>`},
 {bg:'#f8d117',fg:'#1b3a8c',ac:'#1b3a8c',h:bank('Banco A',fund('Fundo RF "Automático"','R$ 187,9 bi','até 4%',76),fund('Fundo DI "Plus"','R$ 41,0 bi','1%',92))},
 {bg:'#ec7000',fg:'#0b1f4b',ac:'#0b1f4b',h:bank('Banco B',fund('Fundo RF Simples','R$ 3,3 bi','1,75%',85),fund('Fundo DI','R$ 2,9 bi','1%',93))},
