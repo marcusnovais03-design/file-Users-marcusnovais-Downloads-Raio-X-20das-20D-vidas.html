@@ -23,3 +23,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-07 | tarde | Carrossel | IR 2027: isenção R$ 5 mil e o casal | Lei 15.270 |
 | 2026-12-07 | tarde | Estático | Ilusão do fim da história: plano 2027 | Science 2013 + Housel |
 | 2026-12-07 | tarde | Bônus negócios | Acordo de sócios em família | Sebrae + SBT News |
+| 2026-12-08 | manhã | Reels | Infidelidade financeira (43% = traição) | Bankrate 2026 + PsyPost |
+| 2026-12-08 | manhã | Carrossel | Conta conjunta: amor ou armadilha | Serasa + B3 + Olson et al. 2023 |
+| 2026-12-08 | manhã | Estático | Rotativo: o terceiro na relação | DIEESE/BCB + CNC Peic |
+| 2026-12-08 | manhã | Bônus negócios | Técnico, gerente, empreendedor | Gerber, O Mito do Empreendedor |
