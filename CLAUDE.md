@@ -27,3 +27,6 @@ Toda vez que entregar um post, carrossel ou legenda, incluir também o **texto a
 - **Um texto curto por slide** (Slide 2, Slide 3, ...), descrevendo o conteúdo de cada imagem.
 - Lembrete: se a capa for vídeo e o Instagram não mostrar o campo, colocar o texto principal no slide 2.
 - A legenda deve vir com SEO (palavra-chave na 1ª linha, emojis, CTA de comentar/salvar/compartilhar, 8–10 hashtags e o aviso de conteúdo educativo).
+
+## Frases de impacto (toda atualização de pauta)
+Toda rodada de pauta termina com a seção "💬 Frases de impacto": 2 frases curtas, originais e na voz do Marcus, sobre finanças de casal, finanças individuais ou planejamento financeiro, pensadas para viralizar (contraste, gancho emocional, linguagem simples). Pelo menos 1 de casal por dia. Cada frase vem com tema, formato sugerido, legenda curta com CTA de salvar/marcar alguém e 3–5 hashtags. Nada de copiar frases famosas, prometer rentabilidade ou citar ativo; não repetir frases já entregues.
