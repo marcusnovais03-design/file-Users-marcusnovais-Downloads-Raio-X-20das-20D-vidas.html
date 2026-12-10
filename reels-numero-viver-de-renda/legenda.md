@@ -1,4 +1,4 @@
-Qual é o número de vocês? 💰🌴
+Qual é o seu número? 💰🌴
 
 Um casal que gasta R$ 10 mil por mês precisa de cerca de R$ 3 milhões investidos para viver de renda.
 
@@ -20,7 +20,7 @@ Outros exemplos:
 
 É uma referência para começar, não uma regra fixa. Imposto, inflação, previdência, imóveis e a fase da vida de cada casal mudam essa conta. É exatamente isso que um planejamento financeiro ajusta. 🤝
 
-👇 Qual é o número de vocês? Comenta aqui.
+👇 Qual é o seu número? Comenta aqui.
 
 📲 Envie para o seu parceiro e façam a conta juntos.
 
