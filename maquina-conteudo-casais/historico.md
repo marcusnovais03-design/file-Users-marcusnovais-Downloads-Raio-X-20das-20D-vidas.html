@@ -27,3 +27,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-08 | manhã | Carrossel | Conta conjunta: amor ou armadilha | Serasa + B3 + Olson et al. 2023 |
 | 2026-12-08 | manhã | Estático | Rotativo: o terceiro na relação | DIEESE/BCB + CNC Peic |
 | 2026-12-08 | manhã | Bônus negócios | Técnico, gerente, empreendedor | Gerber, O Mito do Empreendedor |
+| 2026-12-10 | manhã | Reels | 5 anos de atraso custam meio milhão | Housel cap. 4 (Buffett) |
+| 2026-12-10 | manhã | Carrossel | Selic mantida em 13,75%: o que muda pro casal | Copom 09/12 |
+| 2026-12-10 | manhã | Estático | Qual é o número de vocês (regra dos 4%) | Housel cap. 3 |
+| 2026-12-10 | manhã | Bônus negócios | Pró-labore x dividendos em 2027 | Lei 15.270 |
