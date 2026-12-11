@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Versículos e finanças</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Inter",sans-serif; color:#fff; background:#000; }
+  .slide { width:1080px; height:1350px; position:relative; overflow:hidden; margin:0 auto 40px; }
+  body.single .slide { display:none; margin:0; } body.single .slide.on { display:block; }
+  .slide > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .dim { position:absolute; inset:0; background:rgba(0,0,0,.66); }
+  .t { position:absolute; left:70px; right:70px; bottom:150px; }
+  .tag { font-weight:900; font-size:28px; letter-spacing:.14em; text-transform:uppercase; color:#f3d46e; }
+  h1 { font-family:"Inter Display","Inter",sans-serif; font-weight:900; text-transform:uppercase; font-size:80px; line-height:1.02; letter-spacing:-.045em; margin-top:14px; }
+  p { font-size:36px; line-height:1.3; font-weight:500; margin-top:22px; }
+  p b { font-weight:800; }
+  .y { color:#f3d46e; background:#000; padding:0 .12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .count { position:absolute; top:56px; right:70px; font-weight:800; font-size:24px; letter-spacing:.08em; opacity:.8; }
+  .foot { position:absolute; left:70px; right:70px; bottom:56px; display:flex; justify-content:space-between; font-weight:700; font-size:23px; opacity:.85; }
+  .foot span { display:inline-block; width:2px; height:20px; background:#fff; margin:0 9px -3px; }
+  .vs { font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:50px; line-height:1.22; margin-top:18px; }
+  .ref { font-weight:900; font-size:28px; letter-spacing:.1em; text-transform:uppercase; color:#f3d46e; margin-top:16px; }
+</style></head>
+<body>
+<script>
+const S=[
+['a','50% 20%',`<div class="tag">Bíblia e finanças</div><h1>5 versículos que <span class="y">transformam suas finanças</span></h1><p>Sabedoria de milhares de anos que continua valendo hoje. 👉</p>`],
+['b','50% 20%',`<div class="tag">1 · Reserva</div><div class="vs">"Na casa do sábio há comida e azeite armazenados, mas o tolo devora tudo o que tem."</div><div class="ref">Provérbios 21:20</div><p><b class="y">Tenha reserva.</b> Não gaste tudo o que entra.</p>`],
+['c','50% 15%',`<div class="tag">2 · Dívidas</div><div class="vs">"O rico domina sobre o pobre; quem toma emprestado é escravo de quem empresta."</div><div class="ref">Provérbios 22:7</div><p><b class="y">Fuja das dívidas caras.</b> Juros alto é trabalhar para o banco.</p>`],
+['d','100% 30%',`<div class="tag">3 · Constância</div><div class="vs">"O dinheiro ganho com desonestidade diminuirá, mas quem o ajunta aos poucos terá cada vez mais."</div><div class="ref">Provérbios 13:11</div><p><b class="y">Aporte todo mês.</b> Pouco a pouco, os juros compostos fazem o resto.</p>`],
+['e','50% 30%',`<div class="tag">4 · Planejamento</div><div class="vs">"Qual de vocês, se quiser construir uma torre, primeiro não se assenta e calcula o preço, para ver se tem dinheiro suficiente para completá-la?"</div><div class="ref">Lucas 14:28</div><p><b class="y">Planeje antes de agir.</b> Todo objetivo começa com uma conta.</p>`],
+['f','50% 20%',`<div class="tag">5 · Diversificação</div><div class="vs">"Reparta o que você tem com sete, até mesmo com oito, pois você não sabe que desgraça poderá cair sobre a terra."</div><div class="ref">Eclesiastes 11:2</div><p><b class="y">Diversifique.</b> Não coloque todo o seu patrimônio num lugar só.</p>`],
+['a','50% 20%',`<div class="tag">Qual deles você precisa aplicar hoje?</div><h1>Sabedoria sem prática <span class="y">não muda o saldo</span></h1><p>Comenta o número do versículo 👇 e, se quiser colocar isso em prática, <b class="y">acesse o link na BIO e me chame.</b></p>`]];
+S.forEach(([img,pos,h],i)=>{ const s=document.createElement('section'); s.className='slide';
+  s.innerHTML=`<img src="img/${img}.jpg" style="object-position:${pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t">${h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
+  document.body.appendChild(s); });
+const all=[...document.querySelectorAll('.slide')];
+window.setT=()=>{};
+window.show=i=>{document.body.classList.add('single');all.forEach((s,j)=>s.classList.toggle('on',j===i));};
+</script>
+</body></html>
