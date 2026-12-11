@@ -41,8 +41,8 @@ html=f'''<!doctype html><meta charset=utf-8><style>
  <div style="font-size:56px;font-weight:800;line-height:1.2;color:#f7932b;margin-top:18px">E não pelo fundamento.</div>
 </div>
 <div style="position:absolute;left:60px;right:60px;top:1170px;text-align:center;font-size:26px;font-weight:700;color:rgba(255,255,255,.7)">Bradesco PN · últimos 6 meses · −40% em 28 dias</div><div style="position:absolute;left:60px;top:1215px">{svg}</div>
-<div style="position:absolute;left:50px;right:50px;top:1690px;text-align:center" class=sh>
- <div style="font-size:40px;font-weight:700">Me manda <span style="color:#f7932b;font-weight:800">AÇÕES</span> no direct 📩</div>
+<div style="position:absolute;left:50px;right:50px;top:1680px;text-align:center" class=sh>
+ <div style="font-size:60px;font-weight:800">Compra ou <span style="color:#f7932b">vende?</span></div>
  <div style="font-size:22px;font-weight:700;color:rgba(255,255,255,.55);margin-top:22px">Fonte: B3 · Conteúdo educativo, não é recomendação</div>
 </div>'''
 open('story.html','w').write(html)
