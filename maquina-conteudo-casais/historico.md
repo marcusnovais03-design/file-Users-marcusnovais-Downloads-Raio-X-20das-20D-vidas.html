@@ -31,3 +31,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-10 | manhã | Carrossel | Selic mantida em 13,75%: o que muda pro casal | Copom 09/12 |
 | 2026-12-10 | manhã | Estático | Qual é o número de vocês (regra dos 4%) | Housel cap. 3 |
 | 2026-12-10 | manhã | Bônus negócios | Pró-labore x dividendos em 2027 | Lei 15.270 |
+| 2026-12-11 | manhã | Reels | Inflação do carrinho x IPCA (alimentos 1,51%) | IBGE IPCA-15 nov + Housel cap. 13 |
+| 2026-12-11 | manhã | Carrossel | Retrospectiva 2026: 8 perguntas | CNDL/SPC + Housel cap. 7 |
+| 2026-12-11 | manhã | Estático | Seguro de vida é carinho | CC art. 794 |
+| 2026-12-11 | manhã | Bônus negócios | Empresa sobrevive 7 dias sem o casal? | Housel cap. 7 |
