@@ -1,4 +1,5 @@
-import json
+import json,sys
+anon=len(sys.argv)>1
 rows=json.load(open('bbdc4-fechamentos.json'))
 W,H=1080,1080
 L,R,T,B=110,1030,300,880   # plot area
@@ -29,8 +30,8 @@ html=f'''<!doctype html><meta charset=utf-8><style>
 .g{{stroke:#2e3238;stroke-width:2}} .ax{{fill:#8a9099;font-size:30px;font-weight:700}}
 </style>
 <div style="position:absolute;left:70px;top:64px">
- <div style="font-size:30px;font-weight:800;color:#f7932b;letter-spacing:2px">BBDC4 · ÚLTIMOS 6 MESES</div>
- <div style="font-size:66px;font-weight:800;margin-top:14px">Bradesco PN</div>
+ <div style="font-size:30px;font-weight:800;color:#f7932b;letter-spacing:2px">{'AÇÃO NA BOLSA · ÚLTIMOS 6 MESES' if anon else 'BBDC4 · ÚLTIMOS 6 MESES'}</div>
+ <div style="font-size:66px;font-weight:800;margin-top:14px">{'Pico ao fundo em 28 dias' if anon else 'Bradesco PN'}</div>
  <div style="font-size:30px;font-weight:700;color:#8a9099;margin-top:10px">Preço de fechamento (R$)</div>
 </div>
 <svg width="{W}" height="{H}" style="position:absolute;inset:0">
@@ -51,5 +52,5 @@ html=f'''<!doctype html><meta charset=utf-8><style>
 <div style="position:absolute;left:70px;right:70px;bottom:40px;display:flex;justify-content:space-between;font-size:22px;font-weight:700;color:#6c727b">
 <span>Fonte: B3 · Não é recomendação de investimento</span><span>Marcus Novais | CFP®</span></div>
 '''
-open('grafico.html','w').write(html)
+open('grafico-sem-nome.html' if anon else 'grafico.html','w').write(html)
 print(rows[ip],rows[im],round(pct,2))
