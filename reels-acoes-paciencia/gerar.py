@@ -1,5 +1,6 @@
 import json,sys
 anon=len(sys.argv)>1
+alpha=True
 rows=json.load(open('bbdc4-fechamentos.json'))
 W,H=1080,1080
 L,R,T,B=110,1030,300,880   # plot area
@@ -26,7 +27,7 @@ midx,midy=(px+mx)/2,(py+my)/2
 html=f'''<!doctype html><meta charset=utf-8><style>
 @font-face{{font-family:M;font-weight:700;src:url(fonts/montserrat-latin-700-normal.woff2)}}
 @font-face{{font-family:M;font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2)}}
-*{{margin:0;padding:0}} body{{width:{W}px;height:{H}px;background:#16181c;font-family:M,sans-serif;color:#fff;overflow:hidden}}
+*{{margin:0;padding:0}} body{{width:{W}px;height:{H}px;background:rgba(22,24,28,.80);border-radius:40px;font-family:M,sans-serif;color:#fff;overflow:hidden}}
 .g{{stroke:#2e3238;stroke-width:2}} .ax{{fill:#8a9099;font-size:30px;font-weight:700}}
 </style>
 <div style="position:absolute;left:70px;top:64px">
