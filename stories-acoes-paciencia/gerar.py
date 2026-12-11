@@ -35,12 +35,12 @@ html=f'''<!doctype html><meta charset=utf-8><style>
 </style>
 <div class=bg></div><div class=dim></div>
 <div style="position:absolute;left:60px;right:60px;top:240px;text-align:center" class=sh>
- <div style="font-size:30px;font-weight:800;color:#f7932b;letter-spacing:3px">AÇÕES · LONGO PRAZO</div></div>
-<div style="position:absolute;left:50px;right:50px;top:890px;text-align:center" class=sh>
- <div style="font-size:64px;font-weight:800;line-height:1.15">Caiu 40% em<br>menos de um mês.</div>
- <div style="font-size:56px;font-weight:800;line-height:1.2;color:#f7932b;margin-top:18px">Vender agora pode<br>ser o maior erro.</div>
+ <div style="font-size:30px;font-weight:800;color:#f7932b;letter-spacing:3px">BRADESCO · BBDC4</div></div>
+<div style="position:absolute;left:50px;right:50px;top:880px;text-align:center" class=sh>
+ <div style="font-size:64px;font-weight:800;line-height:1.15">Muita gente vai vender<br>pelo preço.</div>
+ <div style="font-size:56px;font-weight:800;line-height:1.2;color:#f7932b;margin-top:18px">E não pelo fundamento.</div>
 </div>
-<div style="position:absolute;left:60px;top:1200px">{svg}</div>
+<div style="position:absolute;left:60px;right:60px;top:1170px;text-align:center;font-size:26px;font-weight:700;color:rgba(255,255,255,.7)">Bradesco PN · últimos 6 meses · −40% em 28 dias</div><div style="position:absolute;left:60px;top:1215px">{svg}</div>
 <div style="position:absolute;left:50px;right:50px;top:1690px;text-align:center" class=sh>
  <div style="font-size:40px;font-weight:700">Me manda <span style="color:#f7932b;font-weight:800">AÇÕES</span> no direct 📩</div>
  <div style="font-size:22px;font-weight:700;color:rgba(255,255,255,.55);margin-top:22px">Fonte: B3 · Conteúdo educativo, não é recomendação</div>
