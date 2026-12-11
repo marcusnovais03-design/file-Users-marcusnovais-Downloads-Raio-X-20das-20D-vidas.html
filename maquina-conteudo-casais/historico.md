@@ -35,3 +35,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-11 | manhã | Carrossel | Retrospectiva 2026: 8 perguntas | CNDL/SPC + Housel cap. 7 |
 | 2026-12-11 | manhã | Estático | Seguro de vida é carinho | CC art. 794 |
 | 2026-12-11 | manhã | Bônus negócios | Empresa sobrevive 7 dias sem o casal? | Housel cap. 7 |
+| 2026-12-11 | tarde | Reels | Casal que guarda demais (Morra com Zero) | Perkins + Housel cap. 7 |
+| 2026-12-11 | tarde | Carrossel | Herança do casal e novo ITCMD | LC 227/2026 + STF Tema 1.214 |
+| 2026-12-11 | tarde | Estático | Reserva de casal não é soma (6/9/12 meses) | Housel cap. 13 |
+| 2026-12-11 | tarde | Bônus negócios | Sucessão na empresa do casal | ITCMD + acordo de sócios |
