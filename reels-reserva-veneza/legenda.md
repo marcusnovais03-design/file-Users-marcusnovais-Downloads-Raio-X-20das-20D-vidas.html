@@ -1,26 +1,25 @@
-Reserva de emergência não é dinheiro parado. É a liberdade de poder dizer não. 🚗💨
+Reserva de emergência não é dinheiro parado. É a liberdade de poder dizer não. 🇮🇹
 
-Não a um emprego que não faz mais sentido.
-Não a um empréstimo com juros altos.
-Não a vender um investimento na hora errada.
+E, de quebra, de dizer sim para o que importa, sem culpa e sem fatura atrasada te esperando na volta.
 
-1️⃣ O primeiro passo é TER a reserva.
-Uma referência comum: de 6 a 12 meses do seu custo de vida. Quem é autônomo ou empresário costuma precisar de mais; quem tem renda estável, de menos.
+Quem não tem reserva vive no limite. Qualquer imprevisto vira dívida, empréstimo ou resgate de investimento na hora errada.
 
-2️⃣ O segundo passo é INVESTIR BEM essa reserva.
-E aqui muita gente erra: deixa o dinheiro no cofrinho do app ou num fundo do banco no automático, sem comparar taxa nem rendimento.
+Quem tem reserva escolhe:
+✔️ Dizer não a um trabalho que não faz mais sentido
+✔️ Dizer não aos juros do cartão e do cheque especial
+✔️ Dizer sim a uma viagem planejada, sem mexer no futuro
 
-✅ O que a reserva precisa ter:
-• Segurança
-• Liquidez diária (resgate quando precisar)
-• Rendimento perto de 100% do CDI, ou mais
-• Taxa baixa, ou nenhuma
+📌 Como começar:
+1️⃣ Calcule o seu custo de vida mensal
+2️⃣ Defina a meta: de 6 a 12 meses desse valor
+3️⃣ Invista em algo seguro, com liquidez diária e rendimento perto de 100% do CDI
+4️⃣ Separe a reserva do dinheiro da viagem e dos objetivos de longo prazo
 
-Reserva bem investida protege o seu dinheiro hoje e deixa o resto da carteira livre para crescer. 📈
+⚠️ Reserva não é dinheiro esquecido no cofrinho do app nem num fundo do banco com taxa alta. Compare antes de deixar lá.
 
-👇 Quer saber como construir a sua e quais são os melhores investimentos para a reserva financeira?
+👇 Quer saber como montar a sua e quais são os melhores investimentos para a reserva financeira?
 Comenta "EMERGENCIA" que eu te envio.
 
-📲 Envie para quem ainda deixa a reserva parada no cofrinho.
+📲 Envie para alguém que vive dizendo "um dia eu começo".
 
-#reservadeemergencia #reservafinanceira #educacaofinanceira #planejamentofinanceiro #financaspessoais #investimentos #rendafixa #liquidezdiaria #tesourodireto #cdi #cofrinho #liberdadefinanceira #organizacaofinanceira #planejadorfinanceiro #cfp
+#reservadeemergencia #reservafinanceira #liberdadefinanceira #educacaofinanceira #planejamentofinanceiro #financaspessoais #investimentos #rendafixa #liquidezdiaria #cdi #viagem #veneza #organizacaofinanceira #planejadorfinanceiro #cfp
