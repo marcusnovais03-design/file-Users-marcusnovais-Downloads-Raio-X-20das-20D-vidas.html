@@ -43,3 +43,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-12 | manhã | Carrossel | União estável sem papel: 7 riscos | CC 1.725 + Lei 14.382/2022 |
 | 2026-12-12 | manhã | Estático | Se um ficar doente: procuração e conta | Proteção |
 | 2026-12-12 | manhã | Bônus negócios | Fiança da empresa exige outorga do cônjuge | IRIB + Súmula 332 STJ |
+| 2026-12-12 | tarde | Reels | Meio a meio x proporcional | Serasa + Housel cap. 11 |
+| 2026-12-12 | tarde | Carrossel | Natal do casal sem dívida em janeiro | CNDL/SPC Natal 2026 |
+| 2026-12-12 | tarde | Estático | Dinheiro compra tempo juntos | Housel cap. 7 |
+| 2026-12-12 | tarde | Bônus negócios | Empresa como terceira pessoa da relação | Gottman |
