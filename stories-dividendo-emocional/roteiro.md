@@ -21,4 +21,9 @@ Espaço livre embaixo de cada slide para o sticker.
 - Branco: **Empresa boa paga dividendo do lucro, não do capital.**
 - Laranja: **Com você é igual.**
 - Pequeno: Construa a base primeiro. Depois, separe uma parte para viver.
-- Sem CTA, só o sticker de enquete (espaço livre embaixo): "Você recebeu o seu em 2026?" → Recebi / Ainda não. Foto: pulo no deserto.
+- Sem CTA. Espaço livre embaixo (enquete movida para o slide 4).
+
+## Slide 4 (enquete)
+- Etiqueta: Dividendo emocional
+- Título: Você recebeu o seu **em 2026?**
+- Sticker de enquete do Instagram embaixo. Foto: passeio de camelo.
