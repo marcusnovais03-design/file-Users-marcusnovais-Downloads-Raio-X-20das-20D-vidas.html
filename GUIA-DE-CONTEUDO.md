@@ -34,4 +34,4 @@ Quando encaixa, o conteúdo deixa de ser conteúdo e vira **lente**: não disput
 - [ ] O final mostra o jeito de pensar do Marcus, sem vender?
 - [ ] Alguém que discorda ainda sai pensando diferente?
 
-O padrão visual é o "NOVO PADRÃO VISUAL" do `banco-de-imagens/README.md` (foto escurecida em todos os slides, letra branca, destaque amarelo no preto).
+O padrão visual é o "NOVO PADRÃO VISUAL" do `banco-de-imagens/README.md` (foto escurecida em todos os slides, letra branca, destaque amarelo sem faixa preta). Montserrat branco + laranja só em Reels de frase estática.

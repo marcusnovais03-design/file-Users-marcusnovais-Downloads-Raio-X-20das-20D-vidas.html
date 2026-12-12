@@ -1,6 +1,7 @@
 # Stories: Dividendo emocional (3 slides)
 
-Padrão: 1080x1920, foto de fundo escurecida, Montserrat, branco + laranja, texto centralizado.
+Padrão: carrossel/stories (Inter, branco + amarelo #f3d46e sem faixa preta, fundo rgba(0,0,0,.66)). Arquivo: stories.html.
+Ordem das fotos: 1 pulo no deserto, 2 café na tenda, 3 casal em pé.
 Espaço livre embaixo de cada slide para o sticker.
 
 ## Slide 1 (leitura)

@@ -20,11 +20,13 @@ As fotos 14 (`14-camisa-branca-selfie.jpg`) e 15 (`15-pensativo-camisa-polo.jpg`
 
 ## NOVO PADRÃO VISUAL (a partir de 30/11/2026, vale para carrosséis e stories)
 
+> **Regra de uso (12/12/2026):** o estilo Montserrat branco + laranja centralizado é **só para Reels de frase estática**. Carrosséis e stories seguem sempre este padrão Inter (referência: `carrossel-come-cotas/stories.html`), com o amarelo sem faixa preta. O bloco de texto pode ficar mais perto do centro, mesmo cobrindo parte da foto.
+
 Substitui o modelo de fundos alternados azul-marinho/creme. Referência: `carrossel-come-cotas/stories.html` (story-01 a 03).
 
 - **Fundo:** foto do Marcus em **todos os slides**, escurecida com preto transparente (`rgba(0,0,0,.66)`). Pode repetir as fotos do banco.
 - **Letras:** brancas. Título em Inter Display, peso 900, caixa alta, grande.
-- **Destaques:** amarelo `#f3d46e` sobre faixa preta (no lugar do vermelho).
+- **Destaques:** amarelo `#f3d46e`, **sem faixa preta atrás** (atualizado em 12/12/2026).
 - **Etiqueta acima do título:** texto amarelo pequeno, caixa alta, espaçado, sem fundo.
 - **Distribuição:** bloco de texto alinhado à esquerda na parte de baixo (sobre o corpo), rosto livre em cima.
 - **Sem quadros ou caixas de fundo** no texto. Gráficos e números podem entrar, em branco/amarelo, sem caixas pesadas.

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Stories dividendo emocional</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Inter",sans-serif; color:#fff; background:#000; }
+  .st { width:1080px; height:1920px; position:relative; overflow:hidden; }
+  body.single .st { display:none; } body.single .st.on { display:block; }
+  .st > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .dim { position:absolute; inset:0; background:rgba(0,0,0,.66); }
+  .t { position:absolute; left:70px; right:70px; top:54%; transform:translateY(-50%); }
+  .tag { font-weight:900; font-size:30px; letter-spacing:.14em; text-transform:uppercase; color:#f3d46e; }
+  h1 { font-family:"Inter Display","Inter",sans-serif; font-weight:900; text-transform:uppercase; font-size:92px; line-height:1.02; letter-spacing:-.045em; margin-top:14px; }
+  p { font-size:40px; line-height:1.3; font-weight:500; margin-top:24px; }
+  p b { font-weight:800; }
+  .y { color:#f3d46e; }
+  ul { list-style:none; margin-top:28px; }
+  li { font-family:"Inter Display","Inter",sans-serif; font-weight:800; font-size:50px; line-height:1.2; margin-top:14px; }
+  li::before { content:"• "; color:#f3d46e; }
+</style></head>
+<body>
+<section class="st"><img src="foto3-pulo-deserto.jpg" style="object-position:50% 0%"><div class="dim"></div>
+ <div class="t"><div class="tag">Dividendo emocional</div>
+  <h1>Todo mundo fala de dividendo <span class="y">financeiro</span></h1>
+  <p>Mas quase ninguém recebe o outro: <b class="y">o&nbsp;emocional.</b></p></div>
+</section>
+<section class="st"><img src="foto2-tenda-cafe.jpg" style="object-position:30% 50%"><div class="dim"></div>
+ <div class="t"><div class="tag">Fora do extrato</div>
+  <h1>O que o seu dinheiro <span class="y">vira em memória</span></h1>
+  <ul><li>Viagem em casal</li><li>Ida a um restaurante diferente</li><li>Viagem com filhos</li></ul>
+  <p>E isso também <b class="y">faz parte do patrimônio.</b></p></div>
+</section>
+<section class="st"><img src="foto1-casal-deserto.jpg" style="object-position:50% 0%"><div class="dim"></div>
+ <div class="t"><div class="tag">A regra</div>
+  <h1>Empresa boa paga dividendo <span class="y">do lucro, não do capital</span></h1>
+  <p><b>Com você é igual.</b> Construa a base primeiro. Depois, separe uma parte para <b class="y">viver.</b></p></div>
+</section>
+<script>
+const all=[...document.querySelectorAll('.st')];
+window.show=i=>{document.body.classList.add('single');all.forEach((s,j)=>s.classList.toggle('on',j===i));};
+</script>
+</body></html>
