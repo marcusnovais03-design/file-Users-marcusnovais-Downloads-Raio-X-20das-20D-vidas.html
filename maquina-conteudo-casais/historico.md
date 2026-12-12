@@ -39,3 +39,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-11 | tarde | Carrossel | Herança do casal e novo ITCMD | LC 227/2026 + STF Tema 1.214 |
 | 2026-12-11 | tarde | Estático | Reserva de casal não é soma (6/9/12 meses) | Housel cap. 13 |
 | 2026-12-11 | tarde | Bônus negócios | Sucessão na empresa do casal | ITCMD + acordo de sócios |
+| 2026-12-12 | manhã | Reels | Dívida do par cai no seu colo? (aval, fiança) | Serasa + CC 1.659 |
+| 2026-12-12 | manhã | Carrossel | União estável sem papel: 7 riscos | CC 1.725 + Lei 14.382/2022 |
+| 2026-12-12 | manhã | Estático | Se um ficar doente: procuração e conta | Proteção |
+| 2026-12-12 | manhã | Bônus negócios | Fiança da empresa exige outorga do cônjuge | IRIB + Súmula 332 STJ |
