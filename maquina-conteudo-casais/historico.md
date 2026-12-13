@@ -47,3 +47,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-12 | tarde | Carrossel | Natal do casal sem dívida em janeiro | CNDL/SPC Natal 2026 |
 | 2026-12-12 | tarde | Estático | Dinheiro compra tempo juntos | Housel cap. 7 |
 | 2026-12-12 | tarde | Bônus negócios | Empresa como terceira pessoa da relação | Gottman |
+| 2026-12-13 | manhã | Reels | Casal que sonha junto (exercício 3-1-1) | BYU Archuleta 2013 + PsyPost 2026 |
+| 2026-12-13 | manhã | Carrossel | Metas 2027 numa tarde de domingo | BYU + Housel cap. 10 e 14 |
+| 2026-12-13 | manhã | Estático | Quem cuida do quê (papéis financeiros) | BYU |
+| 2026-12-13 | manhã | Bônus negócios | Meta da empresa x meta da família | Housel cap. 6 |
