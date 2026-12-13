@@ -10,7 +10,7 @@ Simulação: R$ 1.000.000, CDI 14% a.a., resgate em 10 dias corridos (7 dias út
 
 ## 1 · Capa (hook)
 Etiqueta: CAIXA DA EMPRESA
-Título: Empresas que deixam o caixa de curto prazo no CDB **estão pagando para o governo.**
+Título: Empresas que aplicam o caixa no CDB sem olhar o prazo **estão pagando para o governo.**
 
 ## 2 · Leitura
 Etiqueta: O ERRO COMUM
