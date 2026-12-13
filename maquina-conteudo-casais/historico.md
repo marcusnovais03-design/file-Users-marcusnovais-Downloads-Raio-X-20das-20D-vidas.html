@@ -51,3 +51,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-13 | manhã | Carrossel | Metas 2027 numa tarde de domingo | BYU + Housel cap. 10 e 14 |
 | 2026-12-13 | manhã | Estático | Quem cuida do quê (papéis financeiros) | BYU |
 | 2026-12-13 | manhã | Bônus negócios | Meta da empresa x meta da família | Housel cap. 6 |
+| 2026-12-13 | tarde | Reels | O aumento que sumiu (inflação de estilo de vida) | Anbima Raio X 9ª ed. + Housel |
+| 2026-12-13 | tarde | Carrossel | 5 armadilhas da mente (vieses) | Kahneman, Thaler, Hershfield, Senado 2026 |
+| 2026-12-13 | tarde | Estático | O eu do futuro é um estranho | Hershfield 2011 |
+| 2026-12-13 | tarde | Bônus negócios | Faturamento subiu, lucro não | Custo fixo |
