@@ -10,7 +10,7 @@ Simulação: R$ 1.000.000, CDI 14% a.a., resgate em 10 dias corridos (7 dias út
 
 ## 1 · Capa (hook)
 Etiqueta: CAIXA DA EMPRESA
-Título: Sua empresa rendeu R$ 3.646 em 10 dias. **O IOF levou R$ 2.407.**
+Título: Empresas que deixam o caixa de curto prazo no CDB **estão pagando para o governo.**
 
 ## 2 · Leitura
 Etiqueta: O ERRO COMUM
