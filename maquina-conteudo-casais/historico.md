@@ -59,3 +59,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-14 | manhã | Carrossel | Golpe do amor (romance scam) | gov.br/investidor + GASA + Housel cap. 18 |
 | 2026-12-14 | manhã | Estático | A sedução do pessimismo | Housel cap. 17 |
 | 2026-12-14 | manhã | Bônus negócios | Golpes contra a empresa do casal: dupla aprovação | Processos |
+| 2026-12-14 | tarde | Reels | Open Finance: o casal que soma extrato na mão | Open Finance out/2026 |
+| 2026-12-14 | tarde | Carrossel | Calendário financeiro 2027 (contas anuais ÷ 12) | Focus + Housel cap. 13 |
+| 2026-12-14 | tarde | Estático | Orçamento 2027 não é cópia de 2026 | Focus IPCA 2027 5,32% |
+| 2026-12-14 | tarde | Bônus negócios | Conciliação na mão x automação PJ | Open Finance PJ |
