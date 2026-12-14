@@ -2,11 +2,10 @@
 
 Padrão: carrossel Inter (foto escurecida, branco + amarelo #f3d46e sem faixa preta, etiqueta amarela, rodapé "Marcus Novais | Planejador Financeiro, CFP®" + numeração).
 
-Simulação: R$ 1.000.000, CDI 14% a.a., resgate em 10 dias corridos (7 dias úteis), 100% do CDI nos dois, valores antes do IR.
-- Rendimento: R$ 3.646
-- CDB: IOF de 66% no 10º dia = R$ 2.407 → sobra R$ 1.239
-- Compromissada isenta: IOF R$ 0 → R$ 3.646 (2,9x)
-- (15 dias: IOF de 50%, R$ 2.868 de R$ 5.736)
+Simulação: R$ 1.000.000, CDI 14% a.a., resgate em 10 dias corridos (7 dias úteis), valores antes do IR.
+- CDB a 100% do CDI: rende R$ 3.646 · IOF de 66% no 10º dia = −R$ 2.407 → sobra **R$ 1.240**
+- Compromissada a 75% do CDI, sem IOF: **R$ 2.734** (2,2x)
+- Ponto de virada: a compromissada vence até ~o 22º dia; a partir do ~23º dia o CDB a 100% do CDI passa na frente (IOF de 23% ou menos).
 
 ## 1 · Capa (hook)
 Etiqueta: CAIXA DA EMPRESA
@@ -24,10 +23,10 @@ Texto: Resgatou no 10º dia, **66% do rendimento** vai para o IOF. No 15º dia, 
 
 ## 4 · A conta
 Etiqueta: NA PRÁTICA · R$ 1 MILHÃO POR 10 DIAS
-- CDB: rende R$ 3.646 · IOF −R$ 2.407 · **sobra R$ 1.239**
-- Compromissada: rende R$ 3.646 · IOF R$ 0 · **fica R$ 3.646**
-Destaque: **Quase 3x mais** no mesmo prazo.
-Nota: Simulação com CDI de 14% a.a., 100% do CDI, antes do IR.
+- CDB (100% do CDI): rende R$ 3.646 · IOF −R$ 2.407 · **sobra R$ 1.240**
+- Compromissada (75% do CDI): rende R$ 2.734 · IOF R$ 0 · **fica R$ 2.734**
+Destaque: Mesmo pagando menos, a compromissada rendeu **mais que o dobro.**
+Nota: Simulação com CDI de 14% a.a., resgate em 10 dias corridos, valores antes do IR.
 
 ## 5 · Tensão
 Etiqueta: NÃO É SOBRE O CDB
@@ -37,8 +36,8 @@ Texto: Para o caixa de médio e longo prazo, CDB competitivo faz muito sentido. 
 ## 6 · Âncora
 Etiqueta: CAIXA EFICIENTE
 Título: Cada prazo pede **um produto**
-- Até 30 dias: compromissada DI, sem IOF
-- Acima de 30 dias: CDBs competitivos
+- Caixa de poucos dias (até ~3 semanas): compromissada DI, sem IOF
+- Caixa de semanas a meses: CDBs competitivos
 - Longo prazo: estratégia alinhada ao planejamento da empresa
 
 ## 7 · CTA
@@ -49,6 +48,6 @@ CTA: Comenta **CAIXA** ou me chama no direct 👇
 
 ## Pontos de atenção
 - A isenção de IOF da compromissada depende do lastro da operação (algumas têm IOF regressivo como o CDB). Confirmar que a compromissada DI da XP oferecida é isenta antes de publicar.
-- Compromissadas podem pagar % do CDI diferente do CDB; se a taxa for menor, ajustar a conta (ainda costuma vencer abaixo de 30 dias por causa do IOF).
+- Compromissada da XP: 75% do CDI (informado pelo Marcus). Com CDB a 100% do CDI, a compromissada vence até ~22 dias.
 - Valores antes do IR para não entrar na regra de IR da PJ (no lucro real o IR retido é antecipação).
 - Passar no compliance da XP.
