@@ -39,37 +39,37 @@ const S=[
   <h1>Empresas que aplicam o caixa no CDB sem olhar o prazo <span class="y">estão pagando para o governo.</span></h1></div>`},
  {img:'restaurante-pensativo',pos:'50% 20%',h:`<div class="t"><div class="tag">O erro comum</div>
   <h1>Caixa parado vai para o CDB <span class="y">no automático</span></h1>
-  <p>Muito empresário aplica todo o caixa em CDB, inclusive o dinheiro que sai em poucos dias: <b>folha, fornecedor, imposto.</b></p></div>`},
+  <p>Muitas empresas aplicam todo o caixa em CDB, inclusive o dinheiro que sai em poucos dias: <b>folha, fornecedor, imposto.</b></p></div>`},
  {img:'podcast-maos',pos:'62% 30%',h:`<div class="t"><div class="tag">O que pouca gente vê</div>
   <h1>Antes de 30 dias, <span class="y">o IOF come o rendimento</span></h1>
   <p>Resgatou no 10º dia, <b class="y">66% do rendimento</b> vai para o IOF. No 15º dia, 50%. Só zera no 30º dia.</p></div>`},
- {img:'tablet-pensativo',pos:'50% 25%',h:`<div class="t"><div class="tag">Na prática · R$ 1 milhão por 10 dias</div>
+ {img:'tablet-pensativo',pos:'50% 25%',h:`<div class="t" style="top:50%;bottom:auto;transform:translateY(-50%)"><div class="tag">Na prática · R$ 1 milhão por 10 dias</div>
   <div class="cmp">
    <div class="row"><div class="nm">CDB <small>100% do CDI</small></div>
-    <div class="ln"><span>Rendimento</span><span>R$ 3.646</span></div>
-    <div class="ln"><span>IOF (66%)</span><span class="neg">−R$ 2.407</span></div>
-    <div class="tot"><span>Fica</span><strong>R$ 1.240</strong></div></div>
+    <div class="ln"><span>Rendimento</span><span>R$ 3.561</span></div>
+    <div class="ln"><span>IOF (66%)</span><span class="neg">−R$ 2.350</span></div>
+    <div class="tot"><span>Fica</span><strong>R$ 1.211</strong></div></div>
    <div class="row g"><div class="nm">Compromissada <small>75% do CDI</small></div>
-    <div class="ln"><span>Rendimento</span><span>R$ 2.734</span></div>
+    <div class="ln"><span>Rendimento</span><span>R$ 2.669</span></div>
     <div class="ln"><span>IOF</span><span>R$ 0</span></div>
-    <div class="tot"><span>Fica</span><strong>R$ 2.734</strong></div></div>
+    <div class="tot"><span>Fica</span><strong>R$ 2.669</strong></div></div>
   </div>
   <p>Mesmo pagando menos, a compromissada rendeu <b class="y">mais que o dobro.</b></p>
-  <div class="note">Simulação: CDI de 14% a.a., resgate em 10 dias corridos, valores antes do IR.</div></div>`},
+  <div class="note">Simulação: CDI de 13,65% a.a., resgate em 10 dias corridos, valores antes do IR.</div></div>`},
  {img:'podcast-apontando',pos:'62% 30%',h:`<div class="t"><div class="tag">Não é sobre o CDB</div>
   <h1>O CDB não é ruim. <span class="y">Só está no lugar errado.</span></h1>
   <p>Para o caixa de médio e longo prazo, <b>CDB competitivo faz muito sentido.</b> O problema é usar o mesmo produto para todo prazo.</p></div>`},
  {img:'restaurante-pensativo',pos:'50% 20%',h:`<div class="t"><div class="tag">Caixa eficiente</div>
   <h1>Cada prazo pede <span class="y">um produto</span></h1>
   <div class="lst">
-   <div><b>Poucos dias (até ~3 semanas)</b>Compromissada DI, sem IOF</div>
+   <div><b>Poucos dias (até ~3 semanas)</b>Compromissada, sem IOF</div>
    <div><b>Semanas a meses</b>CDBs competitivos</div>
    <div><b>Longo prazo</b>Estratégia alinhada ao planejamento da empresa</div>
   </div></div>`},
  {img:'podcast-maos',pos:'62% 30%',h:`<div class="t"><div class="tag">Tem caixa na empresa?</div>
   <h1>O caixa da sua empresa <span class="y">também precisa render</span></h1>
-  <p>Tenho alternativas de <b>compromissada DI</b> para o caixa de curto prazo e <b>CDBs competitivos</b> para o médio e longo prazo.</p>
-  <div class="cta">Comenta <span class="y">CAIXA</span> ou me chama no direct 👇</div></div>`},
+  <p>Tenho alternativas de <b>compromissada</b> para o caixa de curto prazo e <b>CDBs competitivos</b> para o médio e longo prazo.</p>
+  <div class="cta">Acesse o <span class="y">link na bio</span> e vamos agendar uma conversa para entender como o caixa da sua empresa pode rentabilizar melhor.</div></div>`},
 ];
 S.forEach((o,i)=>{const s=document.createElement('section');s.className='slide';
   s.innerHTML=`<img src="img/${o.img}.jpg" style="object-position:${o.pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div>${o.h}<div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
