@@ -43,8 +43,8 @@ Título: Cada prazo pede **um produto**
 ## 7 · CTA
 Etiqueta: TEM CAIXA NA EMPRESA?
 Título: O caixa da sua empresa **também precisa render**
-Texto: Tenho alternativas de **compromissada** para o caixa de curto prazo e **CDBs competitivos** para o médio e longo prazo.
-CTA: Acesse o link na bio e vamos agendar uma conversa para entender como o caixa da sua empresa pode rentabilizar melhor.
+Texto: **Compromissada** para o curto prazo. **CDBs competitivos** para o médio e longo.
+CTA: Agende uma conversa pelo link na bio.
 
 ## Pontos de atenção
 - A isenção de IOF da compromissada depende do lastro da operação (algumas têm IOF regressivo como o CDB). Confirmar que a compromissada da XP oferecida é isenta antes de publicar.

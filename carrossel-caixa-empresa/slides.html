@@ -68,8 +68,8 @@ const S=[
   </div></div>`},
  {img:'podcast-maos',pos:'62% 30%',h:`<div class="t"><div class="tag">Tem caixa na empresa?</div>
   <h1>O caixa da sua empresa <span class="y">também precisa render</span></h1>
-  <p>Tenho alternativas de <b>compromissada</b> para o caixa de curto prazo e <b>CDBs competitivos</b> para o médio e longo prazo.</p>
-  <div class="cta">Acesse o <span class="y">link na bio</span> e vamos agendar uma conversa para entender como o caixa da sua empresa pode rentabilizar melhor.</div></div>`},
+  <p><b>Compromissada</b> para o curto prazo. <b>CDBs competitivos</b> para o médio e longo.</p>
+  <div class="cta">Agende uma conversa pelo <span class="y">link na bio.</span></div></div>`},
 ];
 S.forEach((o,i)=>{const s=document.createElement('section');s.className='slide';
   s.innerHTML=`<img src="img/${o.img}.jpg" style="object-position:${o.pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div>${o.h}<div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
