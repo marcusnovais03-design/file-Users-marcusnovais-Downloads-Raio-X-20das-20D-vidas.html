@@ -8,7 +8,7 @@ Fotos para usar nos carrosséis, stories e Reels.
 
 As demais fotos (02 a 13) são de trabalhos anteriores e podem ser usadas para variar.
 
-**Logo:** `logo-private-xp.png` (Private Investimentos | XP, fundo transparente).
+**Logo:** `logo-private-xp.png` (Private Investimentos | XP, fundo transparente). Versão para fundo escuro: `logo-private-xp-branco.png`.
 
 **Rodapé padrão:** Marcus Novais | Planejador Financeiro, CFP®
 
