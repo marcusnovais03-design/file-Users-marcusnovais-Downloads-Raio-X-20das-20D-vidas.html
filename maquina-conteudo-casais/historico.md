@@ -55,3 +55,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-13 | tarde | Carrossel | 5 armadilhas da mente (vieses) | Kahneman, Thaler, Hershfield, Senado 2026 |
 | 2026-12-13 | tarde | Estático | O eu do futuro é um estranho | Hershfield 2011 |
 | 2026-12-13 | tarde | Bônus negócios | Faturamento subiu, lucro não | Custo fixo |
+| 2026-12-14 | manhã | Reels | Otimista + cauteloso: ficar rico x continuar rico | Housel cap. 5 |
+| 2026-12-14 | manhã | Carrossel | Golpe do amor (romance scam) | gov.br/investidor + GASA + Housel cap. 18 |
+| 2026-12-14 | manhã | Estático | A sedução do pessimismo | Housel cap. 17 |
+| 2026-12-14 | manhã | Bônus negócios | Golpes contra a empresa do casal: dupla aprovação | Processos |
