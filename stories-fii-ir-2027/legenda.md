@@ -2,7 +2,7 @@
 
 Seu fundo imobiliário pode pagar menos a partir de 2027. 🚨
 
-O Congresso aprovou 5% de IR sobre os rendimentos de LCI, LCA, CRI, CRA e LIG. A regra também vale para FIIs e Fiagros que investem nesses títulos. Falta a sanção presidencial.
+O Congresso aprovou 5% de IR sobre os rendimentos de LCI, LCA, CRI, CRA e LIG. A regra também vale para FIIs e Fiagros que investem nesses títulos.
 
 O imposto é retido dentro do fundo: não aparece no seu informe, mas sobra menos para distribuir.
 
