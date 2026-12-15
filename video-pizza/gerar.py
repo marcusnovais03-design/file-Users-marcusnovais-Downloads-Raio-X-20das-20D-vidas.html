@@ -5,14 +5,14 @@ F="modelo-legendas/fonts/Montserrat-SemiBold.ttf"
 ov=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov)
 # cartão claro
 cx0,cy0,cx1,cy1=100,470,980,1500
-d.rounded_rectangle([cx0,cy0,cx1,cy1],40,fill=(250,248,246,235))
+d.rounded_rectangle([cx0,cy0,cx1,cy1],40,fill=(250,248,246,110))
 # pizza
 R=300; cx,cy=W/2+20,990
 box=[cx-R,cy-R,cx+R,cy+R]
-d.pieslice(box,120,290,fill=(52,87,94,255))
-d.pieslice(box,290,298,fill=(200,128,96,255))
-d.pieslice(box,298,480,fill=(166,196,199,255))
-f=ImageFont.truetype(F,46); ink=(40,32,30,255)
+d.pieslice(box,120,290,fill=(52,87,94,175))
+d.pieslice(box,290,298,fill=(200,128,96,215))
+d.pieslice(box,298,480,fill=(166,196,199,160))
+f=ImageFont.truetype(F,46); ink=(25,20,18,255)
 def pt(a,r): return (cx+r*math.cos(math.radians(a)), cy+r*math.sin(math.radians(a)))
 def arrow(p0,p1):
     d.line([p0,p1],fill=ink,width=6)
@@ -30,5 +30,5 @@ d.text((cx-40,1360),"Gastar\nmenos",font=f,fill=ink,spacing=6,anchor="la")
 arrow((cx+10,1352),(cx+10,cy+R+10))
 fm=ImageFont.truetype("modelo-legendas/fonts/Montserrat-Bold.ttf",38)
 d.text((W/2,1560),"Siga @mnovais",font=fm,fill=(255,255,255,150),anchor="mt")
-base=Image.new("RGBA",(W,H),(0,0,0,int(255*0.3))); base.alpha_composite(ov)
+base=Image.new("RGBA",(W,H),(0,0,0,int(255*0.15))); base.alpha_composite(ov)
 base.save(sys.argv[1])
