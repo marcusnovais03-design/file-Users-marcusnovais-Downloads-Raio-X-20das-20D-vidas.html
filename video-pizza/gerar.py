@@ -9,9 +9,9 @@ d.rounded_rectangle([cx0,cy0,cx1,cy1],40,fill=(250,248,246,110))
 # pizza
 R=300; cx,cy=W/2+20,990
 box=[cx-R,cy-R,cx+R,cy+R]
-d.pieslice(box,120,290,fill=(52,87,94,175))
-d.pieslice(box,290,298,fill=(200,128,96,215))
-d.pieslice(box,298,480,fill=(166,196,199,160))
+d.pieslice(box,120,290,fill=(20,45,110,215))
+d.pieslice(box,290,298,fill=(255,70,30,250))
+d.pieslice(box,298,480,fill=(255,205,30,205))
 f=ImageFont.truetype(F,46); ink=(25,20,18,255)
 def pt(a,r): return (cx+r*math.cos(math.radians(a)), cy+r*math.sin(math.radians(a)))
 def arrow(p0,p1):
@@ -30,5 +30,11 @@ d.text((cx-40,1360),"Gastar\nmenos",font=f,fill=ink,spacing=6,anchor="la")
 arrow((cx+10,1352),(cx+10,cy+R+10))
 fm=ImageFont.truetype("modelo-legendas/fonts/Montserrat-Bold.ttf",38)
 d.text((W/2,1560),"Siga @mnovais",font=fm,fill=(255,255,255,150),anchor="mt")
-base=Image.new("RGBA",(W,H),(0,0,0,int(255*0.15))); base.alpha_composite(ov)
+base=Image.new("RGBA",(W,H),(0,0,0,int(255*0.15)))
+from PIL import ImageFilter
+ft=ImageFont.truetype("modelo-legendas/fonts/Montserrat-ExtraBold.ttf",92)
+sh=Image.new("RGBA",(W,H),(0,0,0,0)); ImageDraw.Draw(sh).text((W/2+3,330+5),"Como ficar rico",font=ft,fill=(0,0,0,210),anchor="mt")
+base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
+ImageDraw.Draw(ov).text((W/2,330),"Como ficar rico",font=ft,fill=(255,210,31,255),anchor="mt")
+base.alpha_composite(ov)
 base.save(sys.argv[1])
