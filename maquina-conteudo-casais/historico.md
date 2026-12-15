@@ -67,3 +67,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-15 | manhã | Carrossel | 7 documentos do IR 2027 do casal | Receita / Lei 15.270 |
 | 2026-12-15 | manhã | Estático | Juros altos por mais tempo: devedor ou investidor | Ata/comunicado Copom dez |
 | 2026-12-15 | manhã | Bônus negócios | Capital de giro com Selic 13,75% | Copom |
+| 2026-12-15 | tarde | Reels | Ele faz/ela faz: a dica do grupo (efeito manada) | Housel cap. 16 |
+| 2026-12-15 | tarde | Carrossel | Viagem internacional 2027 com dólar a R$ 5,70 | Ata Copom 15/12 |
+| 2026-12-15 | tarde | Estático | Ele esperou a Selic cair, ela começou | Ata Copom 15/12 |
+| 2026-12-15 | tarde | Bônus negócios | Dólar R$ 5,70 e margem da empresa | Ata Copom |
