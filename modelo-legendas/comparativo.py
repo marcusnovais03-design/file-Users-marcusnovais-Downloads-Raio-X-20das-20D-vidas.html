@@ -18,13 +18,13 @@ XBOLD = os.path.join(HERE, "fonts/Montserrat-ExtraBold.ttf")
 YELLOW, ORANGE = "#FFD21F", "#FF9A1F"
 
 
-def draw_line(dt, ds, txt, cx, y, line, f, base="white"):
+def draw_line(dt, ds, txt, cx, y, line, f, base="white", left=None):
     line, emo = split_emoji(line)
     parts = [(p, YELLOW if j % 2 else base) for j, p in enumerate(re.split(r"\*", line)) if p]
     tw = sum(f.getlength(p) for p, _ in parts)
     em = emoji_img(emo, f.size * 0.95) if emo else None
     total = tw + (f.size * 0.25 + em.width if em else 0)
-    x = cx - total / 2
+    x = cx - total / 2 if left is None else left
     for p, c in parts:
         ds.text((x + 2, y + 3), p, font=f, fill=(0, 0, 0, 200))
         dt.text((x, y), p, font=f, fill=c)
@@ -47,25 +47,31 @@ def main(cfg, src, out):
     ncol = max(len(c["esquerda"]["linhas"]), len(c["direita"]["linhas"]))
     h = len(c["titulo"]) * pt + ft.size * 0.9 + fh.size * 1.6 + ncol * pb + fb.size * 1.2 + len(c["rodape"]) * pt
     y = c.get("y", (H - h) / 2)
+    if "titulo_y" in c:
+        y = c["titulo_y"] * H
     for line in c["titulo"]:
         draw_line(dt, ds, txt, W / 2, y, line, ft)
         y += pt
     y += ft.size * 0.9
+    if "colunas_y" in c:
+        y = c["colunas_y"] * H
     top = y
     for side, cx in (("esquerda", W * 0.25 + 10), ("direita", W * 0.75 - 10)):
         s = c[side]
         yy = top
         draw_line(dt, ds, txt, cx, yy, s["cabecalho"], fh, base=ORANGE)
         yy += fh.size * 1.6
+        left = s.get("x") if c.get("colunas_esquerda") else None
         for line in s["linhas"]:
-            draw_line(dt, ds, txt, cx, yy, line, fb)
+            draw_line(dt, ds, txt, cx, yy, line, fb, left=left)
             yy += pb
     bottom = top + fh.size * 1.6 + ncol * pb - fb.size * 0.3
     dt.line([(W / 2, top - 10), (W / 2, bottom)], fill=(255, 255, 255, 200), width=4)
     y = bottom + fb.size * 1.5
+    fr = ImageFont.truetype(XBOLD, c.get("tamanho_rodape", ft.size))
     for line in c["rodape"]:
-        draw_line(dt, ds, txt, W / 2, y, line, ft)
-        y += pt
+        draw_line(dt, ds, txt, W / 2, y, line, fr)
+        y += fr.size * 1.32
     if c.get("marca"):
         fm = ImageFont.truetype(BOLD, c.get("marca_tamanho", 40))
         dt.text((W / 2, y + 40), c["marca"], font=fm, fill=(255, 255, 255, int(255 * 0.5)), anchor="mt")
