@@ -1,4 +1,4 @@
-# Legenda — Story/post "Seu FII pode pagar menos a partir de 2027"
+# Legenda — Stories (2 slides) "Seu FII pode pagar menos a partir de 2027"
 
 Seu fundo imobiliário pode pagar menos a partir de 2027. 🚨
 

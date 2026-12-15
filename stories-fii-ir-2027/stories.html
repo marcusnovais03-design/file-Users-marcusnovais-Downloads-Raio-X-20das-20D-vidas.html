@@ -19,8 +19,13 @@
   .cta { font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:50px; line-height:1.15; margin-top:46px; }
   .note { font-size:22px; opacity:.65; margin-top:24px; }
   .logo { position:absolute; right:70px; bottom:90px; width:210px; opacity:.9; }
+  .s { position:absolute; inset:0; display:none; } .s.on { display:block; }
+  .s > img.bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:55% 30%; }
+  .chk { display:flex; gap:22px; margin-top:20px; font-size:38px; font-weight:500; line-height:1.25; }
+  .chk span:first-child { color:#f3d46e; font-weight:900; }
+  .t { transform:translateY(-50%); }
 </style></head><body>
-<img class="bg" src="img/foto.jpg"><div class="dim"></div>
+<div class="s"><img class="bg" src="img/foto.jpg"><div class="dim"></div>
 <div class="t"><div class="tag">Fundos imobiliários · IR 2027</div>
  <h1>Seu FII pode pagar menos <span class="y">a partir de 2027.</span></h1>
  <p>O Congresso aprovou <b class="y">5% de IR</b> sobre os rendimentos de LCI, LCA, CRI, CRA e LIG. Vale também para FIIs e Fiagros que investem nesses títulos.</p>
@@ -29,8 +34,18 @@
  <div class="row"><i style="background:#e5484d"></i><span><b>FIIs de papel:</b> os mais afetados</span></div>
  <div class="row"><i style="background:#f3d46e"></i><span><b>Fiagros:</b> efeito menor</span></div>
  <div class="row"><i style="background:#3fb950"></i><span><b>FIIs de tijolo:</b> impacto pequeno</span></div>
- <p>Só títulos novos: o que foi emitido até <b>31/12/2026</b> fica na regra antiga. O efeito vem aos poucos.</p>
+</div></div>
+<div class="s"><img class="bg" src="img/foto2.jpg"><div class="dim"></div>
+<div class="t"><div class="tag">Quando pesa no bolso</div>
+ <h1>O efeito vem <span class="y">aos poucos.</span></h1>
+ <p>Títulos emitidos até <b class="y">31/12/2026</b> ficam na regra antiga. O impacto cresce conforme o fundo renova a carteira.</p>
+ <div class="lbl">O que olhar no seu fundo</div>
+ <div class="chk"><span>✓</span><span>Quanto da carteira está em CRI e CRA</span></div>
+ <div class="chk"><span>✓</span><span>O prazo médio dos títulos</span></div>
+ <div class="chk"><span>✓</span><span>Se o gestor está assumindo mais risco para manter o dividendo</span></div>
  <div class="cta">Não é motivo para vender. <span class="y">É motivo para saber o que tem dentro do fundo.</span></div>
  <p style="margin-top:18px">Tem FII ou Fiagro na carteira? <b>Me chama.</b></p>
- <div class="note">Aguarda sanção presidencial. Não é recomendação.</div>
-</div><img class="logo" src="img/logo-private-xp-branco.png"></body></html>
+ <div class="note">Não é recomendação.</div>
+</div><img class="logo" src="img/logo-private-xp-branco.png"></div>
+<script>window.show=i=>document.querySelectorAll('.s').forEach((e,k)=>e.classList.toggle('on',k==i));show(0);</script>
+</body></html>
