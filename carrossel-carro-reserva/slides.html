@@ -39,6 +39,15 @@
   .vs i { display:block; font-style:normal; font-size:24px; font-weight:600; opacity:.75; margin-top:4px; }
   .vs strong { display:block; font-family:"Inter Display","Inter",sans-serif; font-size:76px; font-weight:900; letter-spacing:-.03em; margin-top:10px; }
   .vs .g strong { color:#f3d46e; }
+  .bars { margin-top:30px; display:flex; flex-direction:column; gap:20px; }
+  .bar .lb { display:flex; justify-content:space-between; font-size:30px; font-weight:700; margin-bottom:8px; }
+  .bar .lb b { font-weight:900; }
+  .bar .track { height:34px; background:rgba(255,255,255,.12); }
+  .bar .track i { display:block; height:100%; background:#fff; }
+  .bar.g .lb { color:#f3d46e; } .bar.g .track i { background:#f3d46e; }
+  .chart { display:block; margin-top:30px; overflow:visible; }
+  .leg { display:flex; gap:36px; font-size:26px; font-weight:800; margin-top:6px; }
+  .leg i { display:inline-block; width:26px; height:8px; margin-right:10px; vertical-align:middle; }
   .share { font-size:34px; font-weight:800; margin-top:30px; }
 </style></head>
 <body>
@@ -56,14 +65,23 @@ const S=[
   <div class="note">Sem contar combustível.</div>`},
 {img:'marcus-carro',pos:'50% 30%',cls:'top',h:`<div class="tag">Custo de oportunidade</div>
   <h1>O custo que ninguém vê: <span class="y">R$ 1.700 por mês</span></h1>
-  <p>Os R$ 150 mil parados no carro poderiam estar investidos a <b>13,75% ao ano.</b> É o que você deixa de ganhar.</p>
+  <p>Os R$ 150 mil parados no carro poderiam render <b>13,75% ao ano.</b></p>
+  <div class="bars"><div class="bar"><div class="lb"><span>IPVA</span><b>R$ 500</b></div><div class="track"><i style="width:29%"></i></div></div><div class="bar"><div class="lb"><span>Seguro</span><b>R$ 500</b></div><div class="track"><i style="width:29%"></i></div></div><div class="bar"><div class="lb"><span>Desvalorização</span><b>R$ 1.000</b></div><div class="track"><i style="width:58%"></i></div></div><div class="bar g"><div class="lb"><span>Custo de oportunidade</span><b>R$ 1.719</b></div><div class="track"><i style="width:100%"></i></div></div></div>
   <p>Custo real do carro: <b class="y">perto de R$ 3.700 por mês.</b></p>`},
 {img:'carro-preto',pos:'50% 40%',cls:'',h:`<div class="tag">Em 5 anos</div>
   <h1>Dois caminhos, <span class="y">R$ 180 mil de diferença</span></h1>
-  <div class="vs">
-   <div><small>No carro</small><i>R$ 150 mil viram</i><strong>R$ 99 mil</strong></div>
-   <div class="g"><small>Investido</small><i>R$ 150 mil viram</i><strong>R$ 286 mil</strong></div>
-  </div>
+  <svg class="chart" width="940" height="380" viewBox="0 0 940 380">
+   <line x1="10" x2="720" y1="290" y2="290" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
+   <text x="10" y="328" fill="rgba(255,255,255,.7)" font-size="24" font-weight="700" text-anchor="middle">Hoje</text><text x="152" y="328" fill="rgba(255,255,255,.7)" font-size="24" font-weight="700" text-anchor="middle">1º ano</text><text x="294" y="328" fill="rgba(255,255,255,.7)" font-size="24" font-weight="700" text-anchor="middle">2º ano</text><text x="436" y="328" fill="rgba(255,255,255,.7)" font-size="24" font-weight="700" text-anchor="middle">3º ano</text><text x="578" y="328" fill="rgba(255,255,255,.7)" font-size="24" font-weight="700" text-anchor="middle">4º ano</text><text x="720" y="328" fill="rgba(255,255,255,.7)" font-size="24" font-weight="700" text-anchor="middle">5º ano</text>
+   <polyline points="10,204 152,179 294,150 436,117 578,80 720,38" fill="none" stroke="#f3d46e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+   <polyline points="10,204 152,219 294,232 436,245 578,256 720,267" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+   <circle cx="10" cy="204" r="10" fill="#fff"/>
+   <circle cx="720" cy="38" r="10" fill="#f3d46e"/><circle cx="720" cy="267" r="10" fill="#fff"/>
+   <text x="742" y="50" fill="#f3d46e" font-size="38" font-weight="900">R$ 286 mil</text>
+   <text x="742" y="279" fill="#fff" font-size="38" font-weight="900">R$ 99 mil</text>
+   <text x="10" y="174" fill="rgba(255,255,255,.85)" font-size="28" font-weight="800">R$ 150 mil</text>
+  </svg>
+  <div class="leg"><span><i style="background:#f3d46e"></i>Investido</span><span><i style="background:#fff"></i>No carro</span></div>
   <div class="note">Desvalorização de 8% a.a.; investimento a 13,75% a.a., valores brutos.</div>`},
 {img:'marcus-carro',pos:'50% 30%',cls:'top',h:`<div class="tag">O problema não é o carro</div>
   <h1>O problema não é ter carro. <span class="y">É a ordem.</span></h1>
@@ -77,11 +95,10 @@ const S=[
   <p>Fora isso, <b class="y">primeiro a reserva, depois o carro.</b></p>`},
 {img:'marcus-carro',pos:'50% 30%',cls:'top',h:`<div class="tag">Não é sobre abrir mão</div>
   <h1>É sobre fazer escolhas <span class="y">na ordem certa</span></h1>
-  <p>Ter um bom carro é legítimo. O que não faz sentido é seguir um padrão cultural que coloca o carro <b class="y">antes da segurança da família.</b></p>
-  <div class="share">📲 Manda para quem tem o carro maior que a reserva.</div>`},
+  <p>Ter um bom carro é legítimo. O que não faz sentido é seguir um padrão cultural que coloca o carro <b class="y">antes da segurança da família.</b></p>`},
 {img:'carro-preto',pos:'50% 40%',cls:'',h:`<div class="tag">Reserva de emergência</div>
-  <h1>Quer construir <span class="y">uma boa reserva?</span></h1>
-  <div class="cta">Acesse o <span class="y">link na bio</span> e entre em contato comigo. Vamos conversar.</div>`}];
+  <h1>Quer construir uma <span class="y">reserva de emergência?</span></h1>
+  <div class="cta">Acesse o <span class="y">link na bio</span> e vamos agendar uma conversa.</div>`}];
 S.forEach((o,i)=>{const s=document.createElement('section');s.className='slide';
   s.innerHTML=`<img src="img/${o.img}.jpg" style="object-position:${o.pos}"><div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t ${o.cls}">${o.h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
   document.body.appendChild(s);});

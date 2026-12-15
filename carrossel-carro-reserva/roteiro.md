@@ -21,13 +21,13 @@ Lista (sem contar combustível):
 - Seguro: R$ 500/mês
 - Desvalorização (8% ao ano): R$ 1.000/mês
 
-## 3 · Tradução: o custo que ninguém vê
+## 3 · Tradução: o custo que ninguém vê (gráfico de barras: IPVA, seguro, desvalorização, oportunidade)
 Etiqueta: CUSTO DE OPORTUNIDADE
 Título: O custo que ninguém vê: **R$ 1.700 por mês**
 Texto: Os R$ 150 mil parados no carro poderiam estar investidos a 13,75% ao ano. É o que você deixa de ganhar.
 Destaque: Custo real do carro: **perto de R$ 3.700 por mês.**
 
-## 4 · Tradução: 5 anos depois
+## 4 · Tradução: 5 anos depois (gráfico de linhas: carro x investido, ano a ano)
 Etiqueta: EM 5 ANOS
 Título: Dois caminhos, **R$ 180 mil de diferença**
 Comparação:
@@ -52,9 +52,8 @@ Texto: Fora isso, **primeiro a reserva, depois o carro.**
 Etiqueta: NÃO É SOBRE ABRIR MÃO
 Título: É sobre fazer escolhas **na ordem certa**
 Texto: Ter um bom carro é legítimo. O que não faz sentido é seguir um padrão cultural que coloca o carro **antes da segurança da família.**
-Chamada: 📲 Manda para quem tem o carro maior que a reserva.
 
 ## 8 · CTA
 Etiqueta: RESERVA DE EMERGÊNCIA
-Título: Quer construir **uma boa reserva?**
-Texto: Acesse o **link na bio** e entre em contato comigo. Vamos conversar.
+Título: Quer construir uma **reserva de emergência?**
+Texto: Acesse o **link na bio** e vamos agendar uma conversa.
