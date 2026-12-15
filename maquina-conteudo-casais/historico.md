@@ -63,3 +63,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-14 | tarde | Carrossel | Calendário financeiro 2027 (contas anuais ÷ 12) | Focus + Housel cap. 13 |
 | 2026-12-14 | tarde | Estático | Orçamento 2027 não é cópia de 2026 | Focus IPCA 2027 5,32% |
 | 2026-12-14 | tarde | Bônus negócios | Conciliação na mão x automação PJ | Open Finance PJ |
+| 2026-12-15 | manhã | Reels | Ele faz/ela faz: "cabe no mês" (parcelas) | Desconto hiperbólico + Housel |
+| 2026-12-15 | manhã | Carrossel | 7 documentos do IR 2027 do casal | Receita / Lei 15.270 |
+| 2026-12-15 | manhã | Estático | Juros altos por mais tempo: devedor ou investidor | Ata/comunicado Copom dez |
+| 2026-12-15 | manhã | Bônus negócios | Capital de giro com Selic 13,75% | Copom |
