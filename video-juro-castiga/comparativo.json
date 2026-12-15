@@ -1,0 +1,37 @@
+{
+  "titulo": [
+    "*Juro alto castiga quem deve*",
+    "*e paga quem se planejou.* ⚖️"
+  ],
+  "esquerda": {
+    "cabecalho": "Como o juro castiga:",
+    "linhas": [
+      "R$ 10 mil no",
+      "cheque especial",
+      "(8% ao mês)",
+      "",
+      "→ vira R$ 25 mil",
+      "de dívida em 1 ano"
+    ]
+  },
+  "direita": {
+    "cabecalho": "Como o juro paga:",
+    "linhas": [
+      "R$ 10 mil",
+      "investidos a",
+      "13,75% ao ano",
+      "",
+      "→ rendem R$ 1.375",
+      "em 1 ano"
+    ]
+  },
+  "rodape": [
+    "*De que lado você vai*",
+    "*começar 2027?* 👇"
+  ],
+  "tamanho_titulo": 54,
+  "tamanho_cabecalho": 38,
+  "tamanho": 38,
+  "escurecer": 0.5,
+  "marca": "Siga @mnovais"
+}
