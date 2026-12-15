@@ -38,12 +38,21 @@ def main(spec_path, src, out):
         line, emo = split_emoji(line)
         x = x0
         if sp.get("alinhar") == "centro" and (i < sp.get("centro_ate", 10**6) or i in sp.get("centro_extra", [])):  # centraliza linha na horizontal
-            tw = f.getlength(line.replace("*", "")) + (s * 1.2 if emo else 0)
+            tw = f.getlength(re.sub(r"[*^~]", "", line)) + (s * 1.2 if emo else 0)
             x = (W - tw) / 2
-        for j, part in enumerate(re.split(r"\*", line)):
-            if not part:
-                continue
-            color = YELLOW if j % 2 else "white"
+        # *amarelo*  ^vermelho^  ~verde~
+        cores = {"*": YELLOW, "^": "#FF4D4D", "~": "#3DDC84"}
+        partes, atual, buf = [], "white", ""
+        for ch in line:
+            if ch in cores:
+                if buf:
+                    partes.append((buf, atual)); buf = ""
+                atual = cores[ch] if atual == "white" else "white"
+            else:
+                buf += ch
+        if buf:
+            partes.append((buf, atual))
+        for part, color in partes:
             ds.text((x + 2, y + 3), part, font=f, fill=(0, 0, 0, 200))
             dt.text((x, y), part, font=f, fill=color)
             x += f.getlength(part)
