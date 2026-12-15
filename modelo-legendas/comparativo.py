@@ -59,13 +59,19 @@ def main(cfg, src, out):
     for side, cx in (("esquerda", W * 0.25 + 10), ("direita", W * 0.75 - 10)):
         s = c[side]
         yy = top
-        draw_line(dt, ds, txt, cx, yy, s["cabecalho"], fh, base=ORANGE)
+        hl = s.get("x") if c.get("cabecalho_esquerda") else None
+        draw_line(dt, ds, txt, cx, yy, s["cabecalho"], fh, base=ORANGE, left=hl)
         yy += fh.size * 1.6
         left = s.get("x") if c.get("colunas_esquerda") else None
         for line in s["linhas"]:
             draw_line(dt, ds, txt, cx, yy, line, fb, left=left)
             yy += pb
     bottom = top + fh.size * 1.6 + ncol * pb - fb.size * 0.3
+    if c.get("fundo_comparacao"):  # painel atrás das colunas
+        r, g, b, a = c["fundo_comparacao"]
+        panel = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(panel).rounded_rectangle([30, top - 40, W - 30, bottom + 30], 36, fill=(r, g, b, int(255 * a)))
+        img.alpha_composite(panel)
     dt.line([(W / 2, top - 10), (W / 2, bottom)], fill=(255, 255, 255, 200), width=4)
     y = bottom + fb.size * 1.5
     fr = ImageFont.truetype(XBOLD, c.get("tamanho_rodape", ft.size))

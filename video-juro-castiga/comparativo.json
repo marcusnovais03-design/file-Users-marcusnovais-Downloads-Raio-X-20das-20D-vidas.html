@@ -40,5 +40,12 @@
   "titulo_y": 0.1,
   "colunas_y": 0.39,
   "colunas_esquerda": true,
-  "tamanho_rodape": 54
+  "tamanho_rodape": 54,
+  "cabecalho_esquerda": true,
+  "fundo_comparacao": [
+    20,
+    20,
+    30,
+    0.6
+  ]
 }
