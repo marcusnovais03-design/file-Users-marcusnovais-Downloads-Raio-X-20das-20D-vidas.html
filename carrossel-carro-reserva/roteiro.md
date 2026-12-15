@@ -49,9 +49,9 @@ Exceções:
 Texto: Fora isso, **primeiro a reserva, depois o carro.**
 
 ## 7 · Fechamento
-Etiqueta: NÃO É SOBRE SER MISERÁVEL
-Título: É sobre ser **prevenido e inteligente**
-Texto: Em vez de seguir uma linha cultural que não faz sentido.
+Etiqueta: NÃO É SOBRE ABRIR MÃO
+Título: É sobre fazer escolhas **na ordem certa**
+Texto: Ter um bom carro é legítimo. O que não faz sentido é seguir um padrão cultural que coloca o carro **antes da segurança da família.**
 Chamada: 📲 Manda para quem tem o carro maior que a reserva.
 
 ## 8 · CTA
