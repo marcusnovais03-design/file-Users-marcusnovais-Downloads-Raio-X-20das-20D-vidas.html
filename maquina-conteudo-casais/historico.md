@@ -75,3 +75,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-16 | manhã | Carrossel | Reforma Tributária 2027 e a empresa do casal | Sebrae + InvestNews |
 | 2026-12-16 | manhã | Estático | Quem decide o quê no casal sócio | Housel cap. 16 |
 | 2026-12-16 | manhã | Bônus | Aposentadoria de quem empreende | INSS/pró-labore |
+| 2026-12-16 | tarde | Reels | Ele faz/ela faz: quando o dinheiro aperta (silêncio x conversa) | JCP 2024 Yale/Cornell + Housel |
+| 2026-12-16 | tarde | Carrossel | Por que briga por dinheiro nunca acaba | Papp et al. 2009 + Peetz 2023 |
+| 2026-12-16 | tarde | Estático | 13º gasto antes de cair é parcela | datatudo/meutudo 2026 + Serasa |
+| 2026-12-16 | tarde | Bônus negócios | Fechar o ano antes de distribuir lucro | DRE/provisões |
