@@ -1,0 +1,21 @@
+{
+  "linhas": [
+    "Investimento que rende",
+    "menos que a dívida",
+    "não é riqueza.",
+    "",
+    "*É uma conta que*",
+    "*ainda não chegou.* 🧾"
+  ],
+  "alinhar": "centro",
+  "tamanho_titulo": 58,
+  "tamanho": 58,
+  "passo": 1.3,
+  "paragrafo": 1.0,
+  "escurecer": 0.4,
+  "marca": "Siga @mnovais",
+  "marca_tamanho": 42,
+  "marca_opacidade": 0.5,
+  "y": 0.391,
+  "marca_y": 0.649
+}
