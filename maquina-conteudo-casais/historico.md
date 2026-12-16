@@ -71,3 +71,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-15 | tarde | Carrossel | Viagem internacional 2027 com dólar a R$ 5,70 | Ata Copom 15/12 |
 | 2026-12-15 | tarde | Estático | Ele esperou a Selic cair, ela começou | Ata Copom 15/12 |
 | 2026-12-15 | tarde | Bônus negócios | Dólar R$ 5,70 e margem da empresa | Ata Copom |
+| 2026-12-16 | manhã | Reels | Ele faz/ela faz: caixa da empresa x pró-labore | Contabilidade mental + Housel |
+| 2026-12-16 | manhã | Carrossel | Reforma Tributária 2027 e a empresa do casal | Sebrae + InvestNews |
+| 2026-12-16 | manhã | Estático | Quem decide o quê no casal sócio | Housel cap. 16 |
+| 2026-12-16 | manhã | Bônus | Aposentadoria de quem empreende | INSS/pró-labore |
