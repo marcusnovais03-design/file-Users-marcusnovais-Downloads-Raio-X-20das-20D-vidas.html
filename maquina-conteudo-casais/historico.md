@@ -79,3 +79,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-16 | tarde | Carrossel | Por que briga por dinheiro nunca acaba | Papp et al. 2009 + Peetz 2023 |
 | 2026-12-16 | tarde | Estático | 13º gasto antes de cair é parcela | datatudo/meutudo 2026 + Serasa |
 | 2026-12-16 | tarde | Bônus negócios | Fechar o ano antes de distribuir lucro | DRE/provisões |
+| 2026-12-17 | manhã | Reels | Ele faz/ela faz: quem olha a carteira todo dia | Benartzi & Thaler 1995 + Housel |
+| 2026-12-17 | manhã | Carrossel | Título público também oscila (marcação a mercado e prazo) | InvestNews/Tesouro 03/12 + Housel |
+| 2026-12-17 | manhã | Estático | Investimento que não se resgata no susto | Thaler + Housel |
+| 2026-12-17 | manhã | Bônus negócios | Caixa parado na conta da empresa | Selic 13,75% |
