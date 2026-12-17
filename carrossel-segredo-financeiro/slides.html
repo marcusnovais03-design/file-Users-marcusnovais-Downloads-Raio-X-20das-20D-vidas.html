@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Segredo financeiro do casal</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { background:transparent; }
+  body { font-family:"Inter",sans-serif; color:#fff; }
+  .slide { width:1080px; height:1350px; position:relative; overflow:hidden; margin:0 auto 40px; }
+  body.single .slide { display:none; margin:0; } body.single .slide.on { display:block; }
+  .dim { position:absolute; inset:0; background:rgba(0,0,0,.66); }
+  .t { position:absolute; left:70px; right:70px; bottom:150px; }
+  .tag { font-weight:900; font-size:28px; letter-spacing:.14em; text-transform:uppercase; color:#f3d46e; }
+  h1 { font-family:"Inter Display","Inter",sans-serif; font-weight:900; text-transform:uppercase; font-size:80px; line-height:1.02; letter-spacing:-.045em; margin-top:14px; }
+  p { font-size:36px; line-height:1.3; font-weight:500; margin-top:22px; }
+  p b { font-weight:800; }
+  .y { color:#f3d46e; background:#000; padding:0 .12em; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .count { position:absolute; top:56px; right:70px; font-weight:800; font-size:24px; letter-spacing:.08em; opacity:.8; }
+  .foot { position:absolute; left:70px; right:70px; bottom:56px; display:flex; justify-content:space-between; font-weight:700; font-size:23px; opacity:.85; }
+  .foot span { display:inline-block; width:2px; height:20px; background:#fff; margin:0 9px -3px; }
+  .big { font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:150px; letter-spacing:-.05em; line-height:1; color:#f3d46e; margin-top:10px; }
+</style></head>
+<body>
+<script>
+const S=[
+`<div class="tag">Dinheiro e relacionamento</div><h1>Ele achou a fatura escondida. <span class="y">Para 43%, isso é tão grave quanto uma traição.</span></h1><p>Segredo financeiro já pesa como infidelidade. 👉</p>`,
+`<div class="tag">A pesquisa</div><div class="big">43%</div><h1 style="font-size:64px">acham que esconder dinheiro do parceiro <span class="y">é tão grave quanto trair</span></h1><p>E <b>45% dos casais</b> admitem que não sabem tudo sobre as finanças um do outro. <span style="opacity:.75">(Bankrate, EUA, jan/2026)</span></p>`,
+`<div class="tag">O custo do segredo</div><h1>Quando um esconde,<br><span class="y">o casal fica mais pobre</span></h1><p>Um estudo divulgado pelo PsyPost mostrou: quando um parceiro esconde contas e o outro não, o casal tem <b>menos patrimônio</b> e <b>menos satisfação</b> na relação.</p>`,
+`<div class="tag">E no Brasil?</div><div class="big">85%</div><h1 style="font-size:64px">dos casais <span class="y">não têm conta conjunta</span></h1><p>Segundo a Serasa. E tudo bem: conta separada funciona. <b>O problema é quando separado vira escondido.</b></p>`,
+`<div class="tag">Onde o segredo costuma estar</div><h1>No cartão.<br><span class="y">A&nbsp;446%&nbsp;ao&nbsp;ano.</span></h1><p><b>81,6% das famílias</b> estavam endividadas em outubro (CNC). O cartão é a principal dívida, e o rotativo custou, em média, <b>446% ao ano</b> (Banco Central).</p>`,
+`<div class="tag">Como eu olho para isso</div><h1>O problema não é conta separada.<br><span class="y">É conta secreta.</span></h1><p>Casal que coloca os números na mesa decide melhor, briga menos e <b>constrói mais patrimônio junto.</b></p>`,
+`<div class="tag">E você?</div><h1>Esconder dinheiro do parceiro <span class="y">é traição?</span></h1><p>Qual a sua opinião sobre isso? <b class="y">Comenta aqui 👇</b></p>`];
+S.forEach((h,i)=>{ const s=document.createElement('section'); s.className='slide';
+  s.innerHTML=`<div class="dim"></div><div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div><div class="t">${h}</div><div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
+  document.body.appendChild(s); });
+const all=[...document.querySelectorAll('.slide')];
+window.show=i=>{document.body.classList.add('single');all.forEach((s,j)=>s.classList.toggle('on',j===i));};
+</script>
+</body></html>
