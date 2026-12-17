@@ -1,6 +1,6 @@
 # Legenda — Reels A recessão que derruba os juros
 
-Juros só caem depois que a economia esfria. 📉
+Para os juros caírem, a recessão vai ter que vir. 📉
 
 Todo mundo quer a Selic mais baixa. Mas o Banco Central não corta juros porque o mercado pediu: ele corta quando a inflação cede. E a inflação só cede quando a economia perde força.
 
@@ -10,9 +10,9 @@ A engrenagem:
 🔹 O consumo cai
 🔹 Com menos demanda, a inflação cai
 🔹 A atividade econômica desacelera
-🔹 E o Banco Central ganha espaço para cortar os juros
+🔹 E o Banco Central é forçado a cortar os juros
 
-Ou seja: a queda dos juros vem depois da desaceleração, não antes. Na maioria dos ciclos, o preço do juro mais baixo é uma economia mais fraca, às vezes uma recessão.
+Ou seja: a recessão não é o oposto da queda dos juros. É o caminho até ela. Primeiro a economia desacelera, depois o juro cede.
 
 Quem espera o juro cair para se organizar, se organiza no pior momento. Planejamento financeiro se faz antes da virada do ciclo, não depois da manchete.
 

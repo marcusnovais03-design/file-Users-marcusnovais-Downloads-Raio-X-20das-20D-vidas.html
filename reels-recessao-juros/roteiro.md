@@ -1,13 +1,9 @@
 # Reels — A recessão que derruba os juros (~60s)
 
-**Texto na tela (início):** branco "Todo mundo quer juros menores." / laranja "Quase ninguém quer o caminho até lá."
+**Texto na tela (início):** branco "Para os juros caírem," / laranja "a recessão vai ter que vir."
 
 ## 0–4s · Gancho
-Quem torce para os juros caírem está, sem perceber, torcendo para a economia esfriar primeiro.
-
-Alternativas:
-- Os juros não caem porque a gente quer. Caem porque a economia cansa.
-- Antes de os juros caírem, alguém precisa parar de comprar.
+Para ver os juros caindo de verdade, a economia vai ter que passar por uma recessão.
 
 ## 4–14s · Leitura
 O Banco Central não corta juros porque o país pediu. Ele corta quando a inflação cede.
@@ -19,21 +15,21 @@ Juros altos encarecem o crédito.
 Crédito caro, a família adia a compra e a empresa adia o investimento.
 O consumo cai.
 Com menos gente comprando, fica difícil subir preço. A inflação cai.
-A atividade desacelera, o emprego perde força.
-E aí, com inflação controlada e economia fraca, o Banco Central tem espaço — e é pressionado — para cortar.
+A atividade econômica cai, o emprego perde força.
+E aí, com inflação controlada e economia fraca, o Banco Central é forçado a cortar.
 
 ## 32–44s · Tensão
-Ou seja: a queda dos juros não vem antes da desaceleração. Vem depois dela.
-Na maioria dos ciclos, o preço do juro mais baixo é uma economia mais fraca, às vezes uma recessão.
-Quem espera o juro cair para se organizar vai se organizar no pior momento.
+Ou seja: a recessão não é o oposto da queda dos juros. É o caminho até ela.
+Primeiro a economia desacelera. Depois o juro cede.
+Quem espera o juro cair para se organizar vai se organizar no meio da recessão.
 
 ## 44–55s · Âncora
 Por isso o planejamento não espera o ciclo virar.
-Juro alto é hora de aproveitar a renda fixa e reforçar a reserva. A virada do ciclo é quando os preços dos ativos se movem rápido.
+Juro alto é hora de aproveitar a renda fixa e reforçar a reserva. Quando o ciclo vira, os preços dos ativos se movem rápido.
 A carteira se monta antes. Não depois da manchete.
 
 ## 55–60s · CTA
 Quer entender como posicionar o seu patrimônio para a virada dos juros? Acesse o link na bio e vamos conversar.
 
 ---
-Nota técnica: nem todo ciclo de corte exige recessão técnica (dois trimestres de PIB negativo); às vezes basta uma desaceleração forte ("pouso suave"). Por isso o roteiro usa "na maioria dos ciclos" e "às vezes uma recessão". Sem recomendação de produto específico (compliance).
+Observação: a tese "a recessão vai ter que vir" é uma leitura de cenário (opinião), não um fato. Se o compliance pedir, trocar o gancho por "Na minha leitura, para ver os juros caindo de verdade, a economia vai ter que passar por uma recessão."
