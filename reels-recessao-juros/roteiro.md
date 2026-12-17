@@ -1,9 +1,9 @@
 # Reels — Sem recessão, sem queda de juros (~45s, fala do Marcus)
 
-**Texto na tela (início):** branco "Os juros só caem" / laranja "depois que a recessão chega."
+**Texto na tela (início):** branco "O juro só vai cair" / laranja "quando o shopping estiver vazio."
 
 ## 0–4s · Gancho
-Quando o seu restaurante favorito começar a ficar vazio, os juros vão começar a cair.
+O juro só vai cair quando o shopping estiver vazio.
 
 ## 4–12s · Leitura
 Muita gente acha que dá para ter juros caindo com a economia a todo vapor. Não dá.
