@@ -3,7 +3,11 @@
 **Texto na tela (início):** branco "Todo mundo quer juros menores." / laranja "Quase ninguém quer o caminho até lá."
 
 ## 0–4s · Gancho
-Tem empresário torcendo para os juros caírem sem perceber que está torcendo para as vendas dele caírem primeiro.
+Quem torce para os juros caírem está, sem perceber, torcendo para a economia esfriar primeiro.
+
+Alternativas:
+- Os juros não caem porque a gente quer. Caem porque a economia cansa.
+- Antes de os juros caírem, alguém precisa parar de comprar.
 
 ## 4–14s · Leitura
 O Banco Central não corta juros porque o país pediu. Ele corta quando a inflação cede.
