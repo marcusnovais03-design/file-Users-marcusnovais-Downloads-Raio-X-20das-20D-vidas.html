@@ -83,3 +83,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-17 | manhã | Carrossel | Título público também oscila (marcação a mercado e prazo) | InvestNews/Tesouro 03/12 + Housel |
 | 2026-12-17 | manhã | Estático | Investimento que não se resgata no susto | Thaler + Housel |
 | 2026-12-17 | manhã | Bônus negócios | Caixa parado na conta da empresa | Selic 13,75% |
+| 2026-12-17 | tarde | Reels | Ele faz/ela faz: presente para a família de quem? | Peetz 2023 (justiça) + Housel |
+| 2026-12-17 | tarde | Carrossel | Por que metas de Ano-Novo falham (efeito recomeço) | Dai, Milkman & Riis 2014 + Housel |
+| 2026-12-17 | tarde | Estático | 1º de janeiro não muda o casal; o combinado sim | Fresh start effect |
+| 2026-12-17 | tarde | Bônus negócios | Janeiro, o mês mais caro (sazonalidade) | Fluxo de caixa |
