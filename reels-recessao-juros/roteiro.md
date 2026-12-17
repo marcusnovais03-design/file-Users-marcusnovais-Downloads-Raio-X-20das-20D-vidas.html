@@ -1,9 +1,13 @@
 # Reels — A recessão que derruba os juros (~60s)
 
-**Texto na tela (início):** branco "Para os juros caírem," / laranja "a recessão vai ter que vir."
+**Texto na tela (início):** branco "A Selic só cai" / laranja "depois da recessão."
 
 ## 0–4s · Gancho
-Para ver os juros caindo de verdade, a economia vai ter que passar por uma recessão.
+Quem está esperando a Selic cair para comprar o apartamento vai ver uma recessão chegar primeiro.
+
+Alternativas (mesmo teste de 4 perguntas):
+- Quem quer juros baixos está, na prática, torcendo por uma recessão.
+- Antes de ver os juros caindo, você vai ver as lojas mais vazias.
 
 ## 4–14s · Leitura
 O Banco Central não corta juros porque o país pediu. Ele corta quando a inflação cede.
@@ -32,4 +36,4 @@ A carteira se monta antes. Não depois da manchete.
 Quer entender como posicionar o seu patrimônio para a virada dos juros? Acesse o link na bio e vamos conversar.
 
 ---
-Observação: a tese "a recessão vai ter que vir" é uma leitura de cenário (opinião), não um fato. Se o compliance pedir, trocar o gancho por "Na minha leitura, para ver os juros caindo de verdade, a economia vai ter que passar por uma recessão."
+Observação: a tese "a recessão vai ter que vir" é uma leitura de cenário (opinião), não um fato. Se o compliance pedir, começar o gancho com "Na minha leitura, …".
