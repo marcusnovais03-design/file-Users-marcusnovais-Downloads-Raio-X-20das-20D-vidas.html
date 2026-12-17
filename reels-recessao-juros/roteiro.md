@@ -3,7 +3,7 @@
 **Texto na tela (início):** branco "Os juros só caem" / laranja "depois que a recessão chega."
 
 ## 0–4s · Gancho
-Tem gente comemorando cada reunião do Copom esperando o juro cair, sem perceber que antes vem a recessão.
+Quando o seu restaurante favorito começar a ficar vazio, os juros vão começar a cair.
 
 ## 4–12s · Leitura
 Muita gente acha que dá para ter juros caindo com a economia a todo vapor. Não dá.
