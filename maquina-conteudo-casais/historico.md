@@ -91,3 +91,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-18 | manhã | Carrossel | O que o BC espera de 2027 e o que o casal faz | RPM 4T26 (17/12) |
 | 2026-12-18 | manhã | Estático | 2027: maior margem > maior rentabilidade | RPM 4T26 + Housel |
 | 2026-12-18 | manhã | Bônus negócios | PIB fraco e concentração de clientes | RPM 4T26 |
+| 2026-12-18 | tarde | Reels | Ele faz/ela faz: a promoção de última hora | Febraban + Cialdini (urgência) |
+| 2026-12-18 | tarde | Carrossel | Natal sem golpe: alertas nas compras | Febraban (alertas recorrentes) |
+| 2026-12-18 | tarde | Estático | Promoção só no Pix e com pressa é armadilha | Febraban |
+| 2026-12-18 | tarde | Bônus negócios | Comprovante falso de Pix na loja | Processos de recebimento |
