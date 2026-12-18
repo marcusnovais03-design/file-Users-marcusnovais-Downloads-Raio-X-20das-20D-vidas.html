@@ -87,3 +87,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-17 | tarde | Carrossel | Por que metas de Ano-Novo falham (efeito recomeço) | Dai, Milkman & Riis 2014 + Housel |
 | 2026-12-17 | tarde | Estático | 1º de janeiro não muda o casal; o combinado sim | Fresh start effect |
 | 2026-12-17 | tarde | Bônus negócios | Janeiro, o mês mais caro (sazonalidade) | Fluxo de caixa |
+| 2026-12-18 | manhã | Reels | Ele faz/ela faz: contando com o aumento de 2027 | RPM 4T26 + Housel (margem de segurança) |
+| 2026-12-18 | manhã | Carrossel | O que o BC espera de 2027 e o que o casal faz | RPM 4T26 (17/12) |
+| 2026-12-18 | manhã | Estático | 2027: maior margem > maior rentabilidade | RPM 4T26 + Housel |
+| 2026-12-18 | manhã | Bônus negócios | PIB fraco e concentração de clientes | RPM 4T26 |
