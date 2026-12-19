@@ -95,3 +95,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-18 | tarde | Carrossel | Natal sem golpe: alertas nas compras | Febraban (alertas recorrentes) |
 | 2026-12-18 | tarde | Estático | Promoção só no Pix e com pressa é armadilha | Febraban |
 | 2026-12-18 | tarde | Bônus negócios | Comprovante falso de Pix na loja | Processos de recebimento |
+| 2026-12-19 | manhã | Reels | Ele faz/ela faz: onde está o dinheiro do casal (mapa do patrimônio) | PL 4/2025 + Housel |
+| 2026-12-19 | manhã | Carrossel | Herança digital: o patrimônio invisível | PL 4/2025 (Senado) |
+| 2026-12-19 | manhã | Estático | Patrimônio do casal, acesso de um só | Proteção |
+| 2026-12-19 | manhã | Bônus negócios | Quem tem a chave (acessos) da empresa | Continuidade |
