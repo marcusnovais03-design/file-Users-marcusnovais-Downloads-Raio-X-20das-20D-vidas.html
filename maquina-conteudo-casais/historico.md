@@ -99,3 +99,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-19 | manhã | Carrossel | Herança digital: o patrimônio invisível | PL 4/2025 (Senado) |
 | 2026-12-19 | manhã | Estático | Patrimônio do casal, acesso de um só | Proteção |
 | 2026-12-19 | manhã | Bônus negócios | Quem tem a chave (acessos) da empresa | Continuidade |
+| 2026-12-19 | tarde | Reels | Ela faz/ele faz: obrigado por ter pagado a conta (gratidão) | Illinois (Barton) + Emotion 2026 |
+| 2026-12-19 | tarde | Carrossel | Casal materialista briga mais por dinheiro? | BYU Carroll (1.734 casais) + Housel (homem no carro) |
+| 2026-12-19 | tarde | Estático | Gratidão protege mais que planilha | Illinois |
+| 2026-12-19 | tarde | Bônus negócios | Agradecer os clientes de 2026 | Relacionamento |
