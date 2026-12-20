@@ -103,3 +103,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-19 | tarde | Carrossel | Casal materialista briga mais por dinheiro? | BYU Carroll (1.734 casais) + Housel (homem no carro) |
 | 2026-12-19 | tarde | Estático | Gratidão protege mais que planilha | Illinois |
 | 2026-12-19 | tarde | Bônus negócios | Agradecer os clientes de 2026 | Relacionamento |
+| 2026-12-20 | manhã | Reels | Ele faz/ela faz: a ceia mais cara do ano | Procon Campinas + InfoPrice + Housel |
+| 2026-12-20 | manhã | Carrossel | Ceia 2026: o que subiu e como economizar | Fecomercio, InfoPrice, CNDL, Procon |
+| 2026-12-20 | manhã | Estático | Ninguém lembra do preço do bacalhau | InfoPrice + Housel |
+| 2026-12-20 | manhã | Bônus negócios | Cotação de fornecedores | Analogia Procon |
