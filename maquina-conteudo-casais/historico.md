@@ -107,3 +107,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-20 | manhã | Carrossel | Ceia 2026: o que subiu e como economizar | Fecomercio, InfoPrice, CNDL, Procon |
 | 2026-12-20 | manhã | Estático | Ninguém lembra do preço do bacalhau | InfoPrice + Housel |
 | 2026-12-20 | manhã | Bônus negócios | Cotação de fornecedores | Analogia Procon |
+| 2026-12-20 | tarde | Reels | Ela faz/ele faz: quem perde o sono pelas contas | Serasa ago/2026 + Housel (razoável > racional) |
+| 2026-12-20 | tarde | Carrossel | Dinheiro tirando o sono do casal | Serasa, Anbima/Datafolha, Onze/Icatu |
+| 2026-12-20 | tarde | Estático | A dívida que vocês evitam olhar | Serasa |
+| 2026-12-20 | tarde | Bônus negócios | Previsão de caixa de 13 semanas | Fluxo de caixa |
