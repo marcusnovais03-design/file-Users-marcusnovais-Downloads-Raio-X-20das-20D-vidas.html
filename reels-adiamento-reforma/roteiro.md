@@ -13,7 +13,7 @@ Segundo estimativa do próprio governo, esse adiamento pode custar até R$ 11,3 
 ## 16–30s · Tradução (a rua sem saída)
 E o governo estava numa rua sem saída.
 Se começasse em janeiro, ia começar com empresa que ainda não sabe emitir a nota nova, sistema sendo testado e risco de travar faturamento e arrecadação ao mesmo tempo.
-Se adiasse, como adiou, paga a conta em arrecadação, num orçamento que já está apertado.
+Se adiasse, como adiou, pagaria a conta em arrecadação, num orçamento que já está apertado.
 Não existia opção sem custo. Existia escolher qual custo pagar.
 
 ## 30–44s · Tensão
