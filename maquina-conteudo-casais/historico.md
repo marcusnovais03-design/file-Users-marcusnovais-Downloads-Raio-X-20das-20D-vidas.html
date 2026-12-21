@@ -115,3 +115,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-21 | manhã | Carrossel | Viés do status quo e piloto automático | Madrian & Shea 2001 + Thaler & Benartzi 2004 + Housel |
 | 2026-12-21 | manhã | Estático | Inércia cara x inércia poderosa | Status quo |
 | 2026-12-21 | manhã | Bônus negócios | Custos fixos pagos por inércia | Revisão de recorrentes |
+| 2026-12-21 | tarde | Reels | Ele faz/ela faz: IPVA à vista ou parcelado | Sefaz-SP IPVA 2027 + Housel |
+| 2026-12-21 | tarde | Carrossel | Contas de janeiro: desconto à vista x parcelar (taxa implícita) | IPVA SP 2027 + Selic |
+| 2026-12-21 | tarde | Estático | Desconto à vista é rentabilidade disfarçada | IPVA SP 2027 |
+| 2026-12-21 | tarde | Bônus negócios | Desconto de fornecedor por antecipação | Taxa implícita |
