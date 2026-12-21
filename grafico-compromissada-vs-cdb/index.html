@@ -17,12 +17,12 @@ text{font-family:'Red Hat Text',system-ui,sans-serif}
 </style>
 </head>
 <body>
-<svg id="v" viewBox="0 0 1080 1920" role="img" aria-label="Gráfico animado: R$ 1 milhão por 10 dias rende R$ 3.253 líquidos na compromissada contra R$ 1.164 no CDB, por causa do IOF."></svg>
+<svg id="v" viewBox="0 0 1080 1920" role="img" aria-label="Gráfico animado: R$ 1 milhão por 10 dias rende R$ 2.996 líquidos na compromissada contra R$ 1.073 no CDB, por causa do IOF."></svg>
 <script>
 {
 // ---------- premissas (ajuste aqui) ----------
 const P = 1e6;            // valor aplicado
-const CDI = 0.149;        // CDI ao ano
+const CDI = 0.1365;       // CDI ao ano
 const CDB_PCT = 1.00;     // CDB: % do CDI
 const COMP_PCT = 0.95;    // compromissada: % do CDI
 const IR = 0.225;         // IR até 180 dias
@@ -145,7 +145,7 @@ el('text',{x:540,y:1804,'text-anchor':'middle','font-size':30,'font-weight':500,
 // rodapé
 const foot = el('g');
 el('text',{x:540,y:1868,'text-anchor':'middle','font-size':22,fill:MUTE},foot,
-  `Simulação: CDI ${pct(CDI)} a.a., 10 dias corridos (8 úteis), IR 22,5% e IOF regressivo (66% no D10).`);
+  `Simulação: Selic 13,75% · CDI ${pct(CDI)} a.a. · 10 dias corridos (8 úteis) · IR 22,5% · IOF 66% no D10.`);
 el('text',{x:540,y:1898,'text-anchor':'middle','font-size':22,fill:MUTE},foot,
   'Compromissada sem IOF para PJ. Rentabilidades ilustrativas. Não é recomendação de investimento.');
 
