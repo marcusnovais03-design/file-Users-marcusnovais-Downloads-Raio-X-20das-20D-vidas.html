@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compromissada x CDB em 10 dias</title>
+<meta name="claude:search" content="Gráfico animado em formato vertical para Reels comparando R$ 1 milhão aplicado por 10 dias numa operação compromissada e num CDB. Mostra dia a dia o rendimento líquido, o efeito do IOF regressivo no CDB e o resultado final em barras. Visual de pôster azul-marinho com destaque magenta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#070f26}
+body{display:grid;place-items:center;overflow:hidden;font-family:'Red Hat Text',system-ui,sans-serif}
+svg{height:100vh;max-width:100vw;aspect-ratio:1080/1920;display:block;cursor:pointer}
+text{font-family:'Red Hat Text',system-ui,sans-serif}
+.d{font-family:'Red Hat Display',system-ui,sans-serif}
+</style>
+</head>
+<body>
+<svg id="v" viewBox="0 0 1080 1920" role="img" aria-label="Gráfico animado: R$ 1 milhão por 10 dias rende R$ 3.253 líquidos na compromissada contra R$ 1.164 no CDB, por causa do IOF."></svg>
+<script>
+{
+// ---------- premissas (ajuste aqui) ----------
+const P = 1e6;            // valor aplicado
+const CDI = 0.149;        // CDI ao ano
+const CDB_PCT = 1.00;     // CDB: % do CDI
+const COMP_PCT = 0.95;    // compromissada: % do CDI
+const IR = 0.225;         // IR até 180 dias
+// aplicação na segunda, resgate na quinta da semana seguinte: 10 dias corridos, 8 úteis
+const BD = [0,1,2,3,4,4,4,5,6,7,8];
+const IOF = [0,96,93,90,86,83,80,76,73,70,66];
+const WEEKEND = [5,6];
+
+const r = (1+CDI)**(1/252)-1;
+const calc = (pct, iof) => BD.map((b,d) => {
+  const g = P*((1+r*pct)**b-1), i = iof ? g*IOF[d]/100 : 0, ir = (g-i)*IR;
+  return {g, i, ir, n: g-i-ir};
+});
+const CDB = calc(CDB_PCT, true), COMP = calc(COMP_PCT, false);
+const fin = d => [CDB[d], COMP[d]];
+const brl = x => 'R$ ' + Math.round(x).toLocaleString('pt-BR');
+const pct = x => (x*100).toLocaleString('pt-BR',{maximumFractionDigits:2}) + '%';
+const D10 = 10, GAP = COMP[D10].n - CDB[D10].n, MULT = COMP[D10].n / CDB[D10].n;
+
+// ---------- cores ----------
+const NAVY='#0b1f4b', MAG='#e0115f', WHITE='#ffffff', CDBC='#5d74b0', MUTE='#9fb0d6', GRID='#e3e8f3';
+
+// ---------- helpers ----------
+const svg = document.getElementById('v'), NS='http://www.w3.org/2000/svg';
+const el = (tag, a={}, parent=svg, txt) => {
+  const e = document.createElementNS(NS, tag);
+  for (const k in a) e.setAttribute(k, a[k]);
+  if (txt != null) e.textContent = txt;
+  parent.appendChild(e); return e;
+};
+const cl = (x,a=0,b=1) => Math.max(a, Math.min(b, x));
+const prog = (t, s, d) => cl((t-s)/d);
+const eo = x => 1-(1-cl(x))**3;
+const eio = x => (x=cl(x), x<.5 ? 4*x*x*x : 1-(-2*x+2)**3/2);
+
+// ---------- cena ----------
+el('rect',{width:1080,height:1920,fill:NAVY});
+
+// título (começa grande no centro, sobe)
+const head = el('g');
+const h1 = el('text',{x:540,y:140,'text-anchor':'middle',class:'d','font-size':62,'font-weight':700,fill:WHITE},head,'R$ 1 milhão da empresa');
+const h2 = el('text',{x:540,y:218,'text-anchor':'middle',class:'d','font-size':62,'font-weight':700,fill:WHITE},head,'parado 10 dias no caixa.');
+const h3 = el('text',{x:540,y:310,'text-anchor':'middle',class:'d','font-size':70,'font-weight':900,fill:MAG},head,'Compromissada ou CDB?');
+
+// painel do gráfico
+const panel = el('g');
+el('rect',{x:40,y:370,width:1000,height:860,rx:28,fill:WHITE},panel);
+el('text',{x:90,y:432,class:'d','font-size':34,'font-weight':700,fill:NAVY},panel,'Rendimento líquido se resgatar no dia');
+const lg = [[MAG,`Compromissada ${pct(COMP_PCT)} do CDI · sem IOF (PJ)`],[CDBC,`CDB ${pct(CDB_PCT)} do CDI · com IOF regressivo`]];
+lg.forEach(([c,t],k)=>{
+  el('rect',{x:90,y:458+k*40,width:30,height:12,rx:6,fill:c},panel);
+  el('text',{x:134,y:471+k*40,'font-size':26,fill:'#33415f'},panel,t);
+});
+
+// eixos
+const X0=150, X1=990, Y0=580, Y1=1110, YMAX=3500;
+const xd = d => X0 + (X1-X0)*d/10, yv = v => Y1 - (Y1-Y0)*v/YMAX;
+const axes = el('g',{},panel);
+el('rect',{x:xd(4.5),y:Y0-20,width:xd(6.5)-xd(4.5),height:Y1-Y0+20,fill:'#f1f3f9'},axes);
+el('text',{x:(xd(4.5)+xd(6.5))/2,y:Y0+34,'text-anchor':'middle','font-size':22,fill:'#7a86a3'},axes,'fim de');
+el('text',{x:(xd(4.5)+xd(6.5))/2,y:Y0+58,'text-anchor':'middle','font-size':22,fill:'#7a86a3'},axes,'semana');
+for (let v=0; v<=YMAX; v+=500) {
+  el('line',{x1:X0,x2:X1,y1:yv(v),y2:yv(v),stroke:v?GRID:'#b9c3da','stroke-width':v?2:3},axes);
+  if (v%1000===0) el('text',{x:X0-14,y:yv(v)+8,'text-anchor':'end','font-size':24,fill:'#5b6684'},axes, v ? (v/1000)+' mil' : '0');
+}
+for (let d=0; d<=10; d++) el('text',{x:xd(d),y:Y1+42,'text-anchor':'middle','font-size':24,fill:'#5b6684','font-weight':d===10?700:400},axes, d===0?'Aplica':'D'+d);
+const iofTxt = el('text',{x:X1,y:Y1+90,'text-anchor':'end','font-size':26,fill:'#33415f'},panel,'');
+const dayTxt = el('text',{x:X0-40,y:Y1+90,'font-size':26,'font-weight':700,fill:NAVY},panel,'');
+
+// linhas
+const areaGap = el('polygon',{fill:MAG,'fill-opacity':.09},panel);
+const lCDB = el('polyline',{fill:'none',stroke:CDBC,'stroke-width':7,'stroke-linejoin':'round','stroke-linecap':'round'},panel);
+const lCOMP = el('polyline',{fill:'none',stroke:MAG,'stroke-width':8,'stroke-linejoin':'round','stroke-linecap':'round'},panel);
+const dCDB = el('circle',{r:11,fill:CDBC,stroke:WHITE,'stroke-width':4},panel);
+const dCOMP = el('circle',{r:12,fill:MAG,stroke:WHITE,'stroke-width':4},panel);
+const vCDB = el('text',{'font-size':30,'font-weight':700,fill:CDBC,class:'d'},panel,'');
+const vCOMP = el('text',{'font-size':32,'font-weight':900,fill:MAG,class:'d'},panel,'');
+
+// colchete da diferença
+const gapG = el('g',{},panel);
+const gx = X1-26, gy = yv(CDB[D10].n)-34;
+el('path',{d:`M${gx+12} ${yv(COMP[D10].n)+22} H${gx} V${yv(CDB[D10].n)-22} H${gx+12}`,fill:'none',stroke:NAVY,'stroke-width':3},gapG);
+el('text',{x:gx-14,y:gy-36,'text-anchor':'end',class:'d','font-size':38,'font-weight':900,fill:NAVY},gapG,'+'+brl(GAP));
+el('text',{x:gx-14,y:gy-4,'text-anchor':'end','font-size':24,fill:'#33415f'},gapG,'de diferença');
+
+// barras do resgate
+const brk = el('g');
+el('text',{x:60,y:1300,class:'d','font-size':34,'font-weight':700,fill:WHITE},brk,'Para onde vai o rendimento no D10');
+const BX=60, BW=960, GMAX=Math.max(CDB[D10].g, COMP[D10].g);
+const rows = [
+  {name:`CDB ${pct(CDB_PCT)} do CDI`, f:CDB[D10], c:'#8fa3dc', y:1340},
+  {name:`Compromissada ${pct(COMP_PCT)} do CDI`, f:COMP[D10], c:MAG, y:1500},
+].map(R => {
+  const g = el('g',{},brk);
+  el('text',{x:BX,y:R.y+30,'font-size':28,'font-weight':700,fill:WHITE},g,R.name);
+  el('text',{x:BX+BW,y:R.y+30,'text-anchor':'end','font-size':26,fill:MUTE},g,'bruto '+brl(R.f.g));
+  const segs = [['Líquido',R.f.n,R.c,WHITE],['IR',R.f.ir,'#4a5f93',WHITE],['IOF',R.f.i,'#2a3c6b',WHITE]].filter(s=>s[1]>0);
+  let x = BX;
+  const parts = segs.map(([lab,v,c,tc]) => {
+    const w = BW*v/GMAX, s = {x, w, v, lab};
+    s.r = el('rect',{x,y:R.y+48,height:64,width:0,fill:c},g);
+    if (lab==='IOF') s.h = el('rect',{x,y:R.y+48,height:64,width:0,fill:'url(#hatch)'},g);
+    s.t = el('text',{x:x+16,y:R.y+90,'font-size':w>230?26:22,'font-weight':700,fill:tc,opacity:0},g,(w>230?lab+' ':'')+brl(v));
+    if (w<=230) { s.t.setAttribute('y',R.y+145); s.t.setAttribute('font-weight',500); s.t.setAttribute('fill',MUTE); s.t.textContent = lab+' '+brl(v); s.t.setAttribute('x', x+w-4); s.t.setAttribute('text-anchor','end'); }
+    x += w; return s;
+  });
+  return {g, parts};
+});
+const defs = el('defs');
+const pat = el('pattern',{id:'hatch',width:14,height:14,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'},defs);
+el('rect',{width:5,height:14,fill:'#ffffff','fill-opacity':.14},pat);
+
+// veredito
+const ver = el('g');
+el('rect',{x:0,y:1680,width:1080,height:150,fill:MAG},ver);
+const verN = el('text',{x:540,y:1758,'text-anchor':'middle',class:'d','font-size':62,'font-weight':900,fill:WHITE},ver,'');
+el('text',{x:540,y:1804,'text-anchor':'middle','font-size':30,'font-weight':500,fill:WHITE},ver,
+  `a mais na compromissada · ${MULT.toLocaleString('pt-BR',{maximumFractionDigits:1})}x o líquido do CDB`);
+
+// rodapé
+const foot = el('g');
+el('text',{x:540,y:1868,'text-anchor':'middle','font-size':22,fill:MUTE},foot,
+  `Simulação: CDI ${pct(CDI)} a.a., 10 dias corridos (8 úteis), IR 22,5% e IOF regressivo (66% no D10).`);
+el('text',{x:540,y:1898,'text-anchor':'middle','font-size':22,fill:MUTE},foot,
+  'Compromissada sem IOF para PJ. Rentabilidades ilustrativas. Não é recomendação de investimento.');
+
+// ---------- linha do tempo ----------
+const TOTAL = 26;
+const DRAW0 = 5.0, PER = 0.9;
+function pts(series, p) {
+  const out = [];
+  const n = Math.floor(p);
+  for (let d=0; d<=n; d++) out.push([xd(d), yv(series[d].n)]);
+  if (n<10 && p>n) {
+    const f = p-n, a = series[n].n, b = series[n+1].n;
+    out.push([xd(n+f), yv(a+(b-a)*f)]);
+  }
+  return out;
+}
+const S = a => a.map(p=>p.join(',')).join(' ');
+const valAt = (series, p) => { const n=Math.floor(p); if(n>=10) return series[10].n; const f=p-n; return series[n].n+(series[n+1].n-series[n].n)*f; };
+
+function render(t) {
+  // título: entra no centro, depois sobe
+  [h1,h2,h3].forEach((h,k)=>{ const a = eo(prog(t, .2+k*.7, .6)); h.setAttribute('opacity',a); });
+  const m = eio(prog(t, 3.2, 1.0));
+  const s = 1.22 + (1-1.22)*m, cy = 225, ty = 960 + (cy-960)*m;
+  head.setAttribute('transform', `translate(540 ${ty}) scale(${s}) translate(-540 ${-cy})`);
+
+  // painel
+  const pa = eo(prog(t, 4.0, .8));
+  panel.setAttribute('opacity', pa);
+  panel.setAttribute('transform', `translate(0 ${(1-pa)*60})`);
+
+  // linhas
+  const p = cl((t-DRAW0)/PER, 0, 10);
+  const pc = pts(CDB, p), pm = pts(COMP, p);
+  lCDB.setAttribute('points', S(pc)); lCOMP.setAttribute('points', S(pm));
+  areaGap.setAttribute('points', S(pm.concat(pc.slice().reverse())));
+  const on = t >= DRAW0 ? 1 : 0;
+  const hc = pc[pc.length-1], hm = pm[pm.length-1];
+  dCDB.setAttribute('cx',hc[0]); dCDB.setAttribute('cy',hc[1]); dCDB.setAttribute('opacity',on);
+  dCOMP.setAttribute('cx',hm[0]); dCOMP.setAttribute('cy',hm[1]); dCOMP.setAttribute('opacity',on);
+  const lblX = Math.min(Math.max(hc[0], X0+60), X1-10);
+  const anc = hc[0] > X1-160 ? 'end' : 'middle';
+  [[vCDB,hc,CDB,anc==='end'?84:46],[vCOMP,hm,COMP,-26]].forEach(([e,h,ser,dy])=>{
+    e.setAttribute('x', anc==='end' ? h[0]+10 : lblX); e.setAttribute('y', h[1]+dy);
+    e.setAttribute('text-anchor', anc); e.setAttribute('opacity', p>.3 ? 1 : 0);
+    e.textContent = brl(valAt(ser,p));
+  });
+  const day = Math.min(10, Math.floor(p + 1e-6));
+  dayTxt.textContent = t>=DRAW0 ? (day ? `Dia ${day}` : 'Dia 0') : '';
+  iofTxt.textContent = t>=DRAW0 ? (day ? `IOF no CDB: ${IOF[day]}% do rendimento` : 'IOF no CDB: —') : '';
+  iofTxt.setAttribute('fill', day ? '#33415f' : '#7a86a3');
+
+  // diferença
+  const ga = eo(prog(t, 14.2, .8));
+  gapG.setAttribute('opacity', ga);
+  gapG.setAttribute('transform', `translate(${(1-ga)*30} 0)`);
+
+  // barras
+  brk.setAttribute('opacity', eo(prog(t, 15.4, .5)));
+  rows.forEach((R, k) => {
+    const st = 15.8 + k*1.7;
+    R.g.setAttribute('opacity', eo(prog(t, st-.2, .4)));
+    R.parts.forEach((s, j) => {
+      const q = eio(prog(t, st + j*.45, .55));
+      s.r.setAttribute('width', s.w*q);
+      if (s.h) s.h.setAttribute('width', s.w*q);
+      s.t.setAttribute('opacity', eo(prog(t, st + j*.45 + .4, .3)));
+    });
+  });
+
+  // veredito
+  const va = eo(prog(t, 19.6, .6));
+  ver.setAttribute('opacity', va);
+  ver.setAttribute('transform', `translate(0 ${(1-va)*40})`);
+  verN.textContent = '+' + brl(GAP*eio(prog(t, 19.8, 1.4)));
+  foot.setAttribute('opacity', eo(prog(t, 20.8, .6)));
+}
+window.render = render; window.TOTAL = TOTAL;
+
+const rec = new URLSearchParams(location.search).has('rec');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (rec || still) render(TOTAL);
+else {
+  let t0 = performance.now();
+  svg.addEventListener('click', () => t0 = performance.now());
+  const loop = now => { render(((now-t0)/1000) % (TOTAL+1)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+}
+}
+</script>
+</body>
+</html>
