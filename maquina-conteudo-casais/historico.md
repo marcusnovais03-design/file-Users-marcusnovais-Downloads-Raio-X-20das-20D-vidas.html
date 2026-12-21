@@ -111,3 +111,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-20 | tarde | Carrossel | Dinheiro tirando o sono do casal | Serasa, Anbima/Datafolha, Onze/Icatu |
 | 2026-12-20 | tarde | Estático | A dívida que vocês evitam olhar | Serasa |
 | 2026-12-20 | tarde | Bônus negócios | Previsão de caixa de 13 semanas | Fluxo de caixa |
+| 2026-12-21 | manhã | Reels | Ele faz/ela faz: "sempre foi assim" (status quo, assinaturas) | Vindi/Opinion Box 2026 + Samuelson & Zeckhauser |
+| 2026-12-21 | manhã | Carrossel | Viés do status quo e piloto automático | Madrian & Shea 2001 + Thaler & Benartzi 2004 + Housel |
+| 2026-12-21 | manhã | Estático | Inércia cara x inércia poderosa | Status quo |
+| 2026-12-21 | manhã | Bônus negócios | Custos fixos pagos por inércia | Revisão de recorrentes |
