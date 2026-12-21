@@ -17,14 +17,14 @@ text{font-family:'Red Hat Text',system-ui,sans-serif}
 </style>
 </head>
 <body>
-<svg id="v" viewBox="0 0 1080 1920" role="img" aria-label="Gráfico animado: R$ 1 milhão por 10 dias rende R$ 2.996 líquidos na compromissada contra R$ 1.073 no CDB, por causa do IOF."></svg>
+<svg id="v" viewBox="0 0 1080 1920" role="img" aria-label="Gráfico animado: R$ 1 milhão por 10 dias rende R$ 2.207 líquidos na compromissada contra R$ 1.019 no CDB, por causa do IOF."></svg>
 <script>
 {
 // ---------- premissas (ajuste aqui) ----------
 const P = 1e6;            // valor aplicado
 const CDI = 0.1365;       // CDI ao ano
-const CDB_PCT = 1.00;     // CDB: % do CDI
-const COMP_PCT = 0.95;    // compromissada: % do CDI
+const CDB_PCT = 0.95;     // CDB: % do CDI
+const COMP_PCT = 0.70;    // compromissada: % do CDI
 const IR = 0.225;         // IR até 180 dias
 // aplicação na segunda, resgate na quinta da semana seguinte: 10 dias corridos, 8 úteis
 const BD = [0,1,2,3,4,4,4,5,6,7,8];
@@ -83,12 +83,12 @@ lg.forEach(([c,t],k)=>{
 });
 
 // eixos
-const X0=185, X1=955, Y0=650, Y1=935, YMAX=3200;
+const X0=185, X1=955, Y0=650, Y1=935, YMAX=2400;
 const xd = d => X0 + (X1-X0)*d/10, yv = v => Y1 - (Y1-Y0)*v/YMAX;
 const axes = el('g',{},panel);
 el('rect',{x:xd(4.5),y:Y0-10,width:xd(6.5)-xd(4.5),height:Y1-Y0+10,fill:'#f2f3f7'},axes);
 el('text',{x:(xd(4.5)+xd(6.5))/2,y:Y0+46,'text-anchor':'middle','font-size':18,fill:'#7a86a3'},axes,'fim de semana');
-for (let v=0; v<=3000; v+=500) {
+for (let v=0; v<=2000; v+=500) {
   el('line',{x1:X0,x2:X1,y1:yv(v),y2:yv(v),stroke:v?GRID:'#b9c3da','stroke-width':v?2:3},axes);
   if (v%1000===0) el('text',{x:X0-12,y:yv(v)+7,'text-anchor':'end','font-size':20,fill:'#5b6684'},axes, v ? (v/1000)+' mil' : '0');
 }
@@ -107,10 +107,10 @@ const vCOMP = el('text',{'font-size':28,'font-weight':900,fill:GOLDD,class:'d'},
 
 // colchete da diferença
 const gapG = el('g',{},panel);
-const gx = X1-24, gy = yv(CDB[D10].n)-30;
+const gx = X1-24, gy = (yv(COMP[D10].n)+yv(CDB[D10].n))/2 + 74;
 el('path',{d:`M${gx+10} ${yv(COMP[D10].n)+20} H${gx} V${yv(CDB[D10].n)-20} H${gx+10}`,fill:'none',stroke:NAVY,'stroke-width':3},gapG);
-el('text',{x:gx-12,y:gy-30,'text-anchor':'end',class:'d','font-size':32,'font-weight':900,fill:NAVY},gapG,'+'+brl(GAP));
-el('text',{x:gx-12,y:gy-4,'text-anchor':'end','font-size':20,fill:'#33415f'},gapG,'de diferença');
+el('text',{x:gx-12,y:gy-30,'text-anchor':'end',class:'d','font-size':32,'font-weight':900,fill:NAVY,stroke:WHITE,'stroke-width':10,'paint-order':'stroke','stroke-linejoin':'round'},gapG,'+'+brl(GAP));
+el('text',{x:gx-12,y:gy-4,'text-anchor':'end','font-size':20,fill:'#33415f',stroke:WHITE,'stroke-width':8,'paint-order':'stroke','stroke-linejoin':'round'},gapG,'de diferença');
 
 // barras do resgate
 const brk = el('g');
