@@ -1,6 +1,6 @@
 # Legenda — Reels adiamento da reforma tributária
 
-R$ 11 bilhões para ganhar dois meses. ⏳
+Seu contador ganhou dois meses de prazo. O governo pagou R$ 11 bilhões por esse presente. 🎁⏳
 
 O STF homologou o acordo que adia para 1º de março de 2027 o início da cobrança da CBS, do novo IBS e do Imposto Seletivo. Janeiro e fevereiro seguem no regime atual. Segundo estimativa do próprio governo, o adiamento pode custar até R$ 11,3 bilhões em arrecadação em 2027.
 

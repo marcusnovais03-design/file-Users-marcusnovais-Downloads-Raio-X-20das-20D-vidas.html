@@ -1,13 +1,9 @@
 # Reels — A rua sem saída do adiamento da reforma (~60s)
 
-**Texto na tela (início):** branco "R$ 11 bilhões" / laranja "para o seu contador ganhar dois meses."
+**Texto na tela (início):** branco "Seu contador ganhou dois meses." / laranja "O governo pagou R$ 11 bilhões."
 
 ## 0–4s · Gancho
-O governo abriu mão de até R$ 11 bilhões para o seu contador ganhar dois meses.
-
-Alternativas:
-- Tem empresa comemorando o adiamento da reforma que vai chegar em março sem ter emitido uma nota de teste.
-- Seu contador ganhou dois meses de prazo. O governo pagou R$ 11 bilhões por esse presente.
+Seu contador ganhou dois meses de prazo. O governo pagou R$ 11 bilhões por esse presente.
 
 ## 4–16s · Leitura
 O STF homologou o acordo: a cobrança da CBS, do novo IBS e do Imposto Seletivo saiu de 1º de janeiro e foi para 1º de março de 2027.
