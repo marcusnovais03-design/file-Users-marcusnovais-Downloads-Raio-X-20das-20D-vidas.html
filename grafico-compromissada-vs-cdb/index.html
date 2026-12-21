@@ -62,6 +62,9 @@ const eio = x => (x=cl(x), x<.5 ? 4*x*x*x : 1-(-2*x+2)**3/2);
 const ML = 100, MR = 980, CX = 540;
 el('rect',{width:1080,height:1920,fill:NAVY});
 
+// marca d'água
+el('text',{x:CX,y:222,'text-anchor':'middle',class:'d','font-size':26,'font-weight':700,'letter-spacing':1,fill:GOLD,'fill-opacity':.75},svg,'@mnovais');
+
 // título (começa grande no centro, sobe)
 const HEAD_CY = 365;
 const head = el('g');
