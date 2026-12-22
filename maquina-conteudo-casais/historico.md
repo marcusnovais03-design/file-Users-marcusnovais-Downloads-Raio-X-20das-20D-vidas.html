@@ -123,3 +123,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-22 | manhã | Carrossel | Férias de janeiro: orçamento da viagem do casal | Decolar + Kayak + Housel |
 | 2026-12-22 | manhã | Estático | Viagem paga antes = lembrança; parcelada = boleto | Prelec & Loewenstein |
 | 2026-12-22 | manhã | Bônus negócios | A empresa aguenta 7 dias sem os donos? | Processos |
+| 2026-12-22 | tarde | Reels | Ele faz/ela faz: o preço que não sobe há 2 anos | Salário mínimo 2027 + Focus 21/12 + Housel |
+| 2026-12-22 | tarde | Carrossel | Salário mínimo R$ 1.743: o que muda na empresa do casal | Mobills/ACidadeON ⚠️ decreto |
+| 2026-12-22 | tarde | Estático | Preço que não acompanha custo = lucro de presente | Precificação |
+| 2026-12-22 | tarde | Bônus | Casal empregador doméstico e o novo mínimo | eSocial doméstico |
