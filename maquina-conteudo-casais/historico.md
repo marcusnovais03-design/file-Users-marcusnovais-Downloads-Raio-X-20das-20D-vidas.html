@@ -119,3 +119,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-21 | tarde | Carrossel | Contas de janeiro: desconto à vista x parcelar (taxa implícita) | IPVA SP 2027 + Selic |
 | 2026-12-21 | tarde | Estático | Desconto à vista é rentabilidade disfarçada | IPVA SP 2027 |
 | 2026-12-21 | tarde | Bônus negócios | Desconto de fornecedor por antecipação | Taxa implícita |
+| 2026-12-22 | manhã | Reels | Ele faz/ela faz: a viagem que acaba em fevereiro (pagar antes x depois) | Prelec & Loewenstein 1998 |
+| 2026-12-22 | manhã | Carrossel | Férias de janeiro: orçamento da viagem do casal | Decolar + Kayak + Housel |
+| 2026-12-22 | manhã | Estático | Viagem paga antes = lembrança; parcelada = boleto | Prelec & Loewenstein |
+| 2026-12-22 | manhã | Bônus negócios | A empresa aguenta 7 dias sem os donos? | Processos |
