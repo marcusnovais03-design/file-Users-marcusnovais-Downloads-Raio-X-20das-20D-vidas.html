@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Consórcio</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Inter",sans-serif; color:#fff; background:#000; }
+  .slide { width:1080px; height:1350px; position:relative; overflow:hidden; background:#0e0e0e; }
+  body.single .slide { display:none; } body.single .slide.on { display:block; }
+  .slide > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .dim { position:absolute; inset:0; background:rgba(0,0,0,.66); }
+  .t { position:absolute; left:70px; right:70px; bottom:150px; }
+  .tag { font-weight:900; font-size:28px; letter-spacing:.14em; text-transform:uppercase; color:#f3d46e; }
+  h1 { font-family:"Inter Display","Inter",sans-serif; font-weight:900; text-transform:uppercase; font-size:80px; line-height:1.02; letter-spacing:-.045em; margin-top:14px; }
+  p { font-size:36px; line-height:1.3; font-weight:500; margin-top:22px; }
+  p b { font-weight:800; }
+  .y { color:#f3d46e; }
+  .count { position:absolute; top:56px; right:70px; font-weight:800; font-size:24px; letter-spacing:.08em; opacity:.8; }
+  .foot { position:absolute; left:70px; right:70px; bottom:56px; display:flex; justify-content:space-between; font-weight:700; font-size:23px; opacity:.85; }
+  .foot span { display:inline-block; width:2px; height:20px; background:currentColor; margin:0 9px -3px; }
+  .note { font-size:22px; opacity:.7; margin-top:24px; font-weight:500; }
+  .cmp { margin-top:34px; display:flex; flex-direction:column; gap:26px; }
+  .row { border-top:4px solid #fff; padding-top:18px; }
+  .row.g { border-color:#f3d46e; }
+  .row .nm { display:flex; justify-content:space-between; align-items:baseline; font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:40px; text-transform:uppercase; letter-spacing:-.02em; }
+  .row .nm small { font-family:"Inter",sans-serif; font-size:24px; font-weight:700; opacity:.75; text-transform:none; letter-spacing:0; }
+  .row .ln { display:flex; justify-content:space-between; font-size:30px; font-weight:600; margin-top:10px; opacity:.9; }
+  .row .tot { display:flex; justify-content:space-between; align-items:baseline; margin-top:10px; font-size:30px; font-weight:800; }
+  .row .tot strong { font-family:"Inter Display","Inter",sans-serif; font-size:76px; font-weight:900; letter-spacing:-.03em; }
+  .row.g .tot strong { color:#f3d46e; }
+  .neg { color:#ff8a7a; }
+  .lst { margin-top:34px; display:flex; flex-direction:column; gap:26px; }
+  .lst div { font-size:36px; line-height:1.25; font-weight:600; padding-left:30px; border-left:6px solid #f3d46e; }
+  .lst b { display:block; font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:30px; letter-spacing:.06em; text-transform:uppercase; color:#f3d46e; margin-bottom:4px; }
+  .cta { font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:46px; line-height:1.2; margin-top:34px; }
+  .big { margin-top:34px; display:flex; flex-direction:column; gap:26px; }
+  .big .row .tot strong { font-size:96px; }
+  .slide.plain { background:radial-gradient(120% 80% at 80% 0%, #24262b 0%, #111214 60%, #0b0b0c 100%); }
+  .card { position:absolute; left:130px; right:130px; top:110px; border-radius:22px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.6); }
+  .card img { display:block; width:100%; position:static; }
+  .bars { margin-top:44px; display:flex; flex-direction:column; gap:30px; }
+  .bar .lb { display:flex; justify-content:space-between; align-items:baseline; font-size:30px; font-weight:700; margin-bottom:10px; }
+  .bar .lb strong { font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:54px; letter-spacing:-.02em; }
+  .bar .tr { height:46px; background:rgba(255,255,255,.08); border-radius:8px; overflow:hidden; }
+  .bar .fi { height:100%; background:rgba(255,255,255,.85); border-radius:8px; }
+  .bar.g .fi { background:#f3d46e; } .bar.g strong { color:#f3d46e; }
+  .bar.r .fi { background:#ff8a7a; } .bar.r strong { color:#ff8a7a; }
+  .t.mid { top:50%; bottom:auto; transform:translateY(-50%); }
+</style></head>
+<body>
+<script>
+const S=[
+ {h:`<div class="card"><img src="img/grafico.jpg"></div>
+  <div class="t" style="bottom:130px"><div class="tag">Consórcio</div>
+  <h1 style="font-size:62px">Tem gente assinando consórcio na mesa do banco hoje <span class="y">que vai desistir antes da metade do grupo.</span></h1></div>`},
+ {h:`<div class="t mid"><div class="tag">O consórcio nunca vendeu tanto</div>
+  <h1>R$ 454 bilhões <span class="y">em 9 meses</span></h1>
+  <div class="bars">
+   <div class="bar"><div class="lb"><span>2024 · ano todo</span><strong>R$ 378 bi</strong></div><div class="tr"><div class="fi" style="width:75.6%"></div></div></div>
+   <div class="bar"><div class="lb"><span>2025 · ano todo</span><strong>R$ 500 bi</strong></div><div class="tr"><div class="fi" style="width:100%"></div></div></div>
+   <div class="bar g"><div class="lb"><span>2026 · jan a set</span><strong>R$ 454 bi</strong></div><div class="tr"><div class="fi" style="width:90.8%"></div></div></div>
+  </div>
+  <p>Em nove meses, quase o ano inteiro de 2025. <b>4,37 milhões de cotas vendidas.</b></p>
+  <div class="note">Créditos comercializados. Fonte: ABAC. 2025: mais de R$ 500 bi.</div></div>`},
+ {h:`<div class="t mid"><div class="tag">O outro lado do número</div>
+  <h1>Mais da metade <span class="y">ficou pelo caminho</span></h1>
+  <div class="bars">
+   <div class="bar"><div class="lb"><span>Cotas de imóveis em grupos ativos</span><strong>100%</strong></div><div class="tr"><div class="fi" style="width:100%"></div></div></div>
+   <div class="bar r"><div class="lb"><span>Cotas excluídas</span><strong>56,9%</strong></div><div class="tr"><div class="fi" style="width:56.9%"></div></div></div>
+  </div>
+  <p>Desistência ou parcela que parou de ser paga: <b>2,85 milhões de cotas</b> no consórcio de imóveis.</p>
+  <div class="note">Banco Central, Panorama do Sistema de Consórcios, dez/2024.</div></div>`},
+ {h:`<div class="t mid"><div class="tag">Quem desiste perde</div>
+  <h1>Desistir de um consórcio <span class="y">custa caro</span></h1>
+  <div class="lst">
+   <div><b>Taxa de administração</b>O que foi pago não volta</div>
+   <div><b>Multa contratual</b>Prevista em muitos contratos</div>
+   <div><b>Tempo</b>O dinheiro só volta se a cota for sorteada ou no fim do grupo, às vezes anos depois</div>
+  </div></div>`},
+ {h:`<div class="t mid"><div class="tag">O erro comum</div>
+  <h1>Consórcio feito <span class="y">na cadeira do banco</span></h1>
+  <div class="lst">
+   <div>Parcela que não cabe no orçamento por 10, 15 anos</div>
+   <div>Prazo que não conversa com o objetivo</div>
+   <div>Carta maior que o projeto</div>
+   <div>Lance sem estratégia</div>
+  </div></div>`},
+ {h:`<div class="t mid"><div class="tag">Usado do jeito certo</div>
+  <h1>Consórcio é um <span class="y">financiamento eficiente</span></h1>
+  <p>Sem juros, para quem tem objetivo, prazo e parcela dentro do orçamento.</p>
+  <div class="cta">Racional e estruturado, ele constrói patrimônio. <span class="y">Feito no impulso, ele vira prejuízo.</span></div></div>`},
+ {img:'marcus',pos:'50% 25%',h:`<div class="t"><div class="tag">Consórcio estruturado</div>
+  <h1>Trabalhamos com <span class="y">as maiores administradoras de consórcio do país</span></h1>
+  <div class="cta">Quer estruturar o seu de forma eficiente? Acesse o <span class="y">link na bio</span> e me chama.</div></div>`},
+];
+S.forEach((o,i)=>{const s=document.createElement('section');s.className='slide'+(o.img?'':' plain');
+  s.innerHTML=`${o.img?`<img src="img/${o.img}.jpg" style="object-position:${o.pos}"><div class="dim"></div>`:''}<div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div>${o.h}<div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
+  document.body.appendChild(s);});
+const all=[...document.querySelectorAll('.slide')];
+window.show=i=>{document.body.classList.add('single');all.forEach((s,j)=>s.classList.toggle('on',j===i));};
+</script>
+</body></html>
