@@ -44,11 +44,25 @@
   .bar.g .fi { background:#f3d46e; } .bar.g strong { color:#f3d46e; }
   .bar.r .fi { background:#ff8a7a; } .bar.r strong { color:#ff8a7a; }
   .t.mid { top:50%; bottom:auto; transform:translateY(-50%); }
+  .rank { position:absolute; left:70px; right:70px; top:170px; }
+  .rank .hd { display:flex; justify-content:space-between; align-items:baseline; font-weight:800; font-size:24px; letter-spacing:.1em; text-transform:uppercase; opacity:.75; margin-bottom:18px; }
+  .rank .rw { display:grid; grid-template-columns:290px 1fr 150px; align-items:center; gap:18px; height:58px; }
+  .rank .nm { white-space:nowrap; font-size:25px; font-weight:700; text-align:right; opacity:.9; }
+  .rank .tr { height:30px; }
+  .rank .fi { height:100%; background:rgba(255,255,255,.8); border-radius:0 6px 6px 0; }
+  .rank .rw.top .fi { background:#f3d46e; } .rank .rw.top .v { color:#f3d46e; }
+  .rank .v { font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:32px; letter-spacing:-.01em; }
+  .rank .v small { font-family:"Inter",sans-serif; font-size:18px; font-weight:600; opacity:.7; margin-left:4px; }
+  .rank .ft { font-size:20px; opacity:.6; margin-top:14px; }
+  .donut { display:flex; align-items:center; gap:46px; margin-top:44px; }
+  .donut svg { flex:0 0 380px; }
+  .donut .leg { display:flex; flex-direction:column; gap:26px; font-size:30px; font-weight:600; }
+  .donut .leg i { display:inline-block; width:24px; height:24px; border-radius:50%; margin-right:14px; vertical-align:-3px; }
 </style></head>
 <body>
 <script>
 const S=[
- {h:`<div class="card"><img src="img/grafico.jpg"></div>
+ {h:`<div class="rank"><div class="hd"><span>Créditos vendidos em consórcio</span><span>R$ bilhões</span></div><div class="rw top"><div class="nm">Ademicon</div><div class="tr"><div class="fi" style="width:100.0%"></div></div><div class="v">75,1</div></div><div class="rw"><div class="nm">Itaú Consórcios</div><div class="tr"><div class="fi" style="width:49.3%"></div></div><div class="v">37,0<small>2025</small></div></div><div class="rw"><div class="nm">Bradesco Consórcios</div><div class="tr"><div class="fi" style="width:47.9%"></div></div><div class="v">36,0</div></div><div class="rw"><div class="nm">BB Consórcios</div><div class="tr"><div class="fi" style="width:35.7%"></div></div><div class="v">26,8</div></div><div class="rw"><div class="nm">Embracon</div><div class="tr"><div class="fi" style="width:30.0%"></div></div><div class="v">22,5</div></div><div class="rw"><div class="nm">Caixa Consórcio</div><div class="tr"><div class="fi" style="width:21.3%"></div></div><div class="v">16,0</div></div><div class="rw"><div class="nm">Rodobens</div><div class="tr"><div class="fi" style="width:11.5%"></div></div><div class="v">8,6</div></div><div class="rw"><div class="nm">Consórcio Magalu</div><div class="tr"><div class="fi" style="width:8.1%"></div></div><div class="v">6,1</div></div><div class="rw"><div class="nm">Disal Consórcio</div><div class="tr"><div class="fi" style="width:6.5%"></div></div><div class="v">4,9</div></div><div class="ft">Divulgações públicas, datas de corte diferentes. Itaú: dado de 2025.</div></div>
   <div class="t" style="bottom:130px"><div class="tag">Consórcio</div>
   <h1 style="font-size:62px">Tem gente assinando consórcio na mesa do banco hoje <span class="y">que vai desistir antes da metade do grupo.</span></h1></div>`},
  {h:`<div class="t mid"><div class="tag">O consórcio nunca vendeu tanto</div>
@@ -62,11 +76,9 @@ const S=[
   <div class="note">Créditos comercializados. Fonte: ABAC. 2025: mais de R$ 500 bi.</div></div>`},
  {h:`<div class="t mid"><div class="tag">O outro lado do número</div>
   <h1>Mais da metade <span class="y">ficou pelo caminho</span></h1>
-  <div class="bars">
-   <div class="bar"><div class="lb"><span>Cotas de imóveis em grupos ativos</span><strong>100%</strong></div><div class="tr"><div class="fi" style="width:100%"></div></div></div>
-   <div class="bar r"><div class="lb"><span>Cotas excluídas</span><strong>56,9%</strong></div><div class="tr"><div class="fi" style="width:56.9%"></div></div></div>
-  </div>
-  <p>Desistência ou parcela que parou de ser paga: <b>2,85 milhões de cotas</b> no consórcio de imóveis.</p>
+  <div class="donut"><svg viewBox="0 0 380 380" width="380" height="380"><circle cx="190" cy="190" r="150" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="56"/><circle cx="190" cy="190" r="150" fill="none" stroke="#ff8a7a" stroke-width="56" stroke-dasharray="536.3 942.5" transform="rotate(-90 190 190)"/><text x="190" y="205" text-anchor="middle" fill="#ff8a7a" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-size="60" letter-spacing="-2">56,9%</text><text x="190" y="248" text-anchor="middle" fill="#fff" fill-opacity=".75" font-family="Inter, sans-serif" font-weight="700" font-size="24">excluídas</text></svg>
+   <div class="leg"><div><i style="background:#ff8a7a"></i>Cotas excluídas<br><b style="font-size:40px;color:#ff8a7a">2,85 milhões</b></div><div><i style="background:rgba(255,255,255,.3)"></i>Base: total de cotas<br>de grupos ativos</div></div></div>
+  <p>No <b>consórcio de imóveis</b>, por desistência ou parcela que parou de ser paga.</p>
   <div class="note">Banco Central, Panorama do Sistema de Consórcios, dez/2024.</div></div>`},
  {h:`<div class="t mid"><div class="tag">Quem desiste perde</div>
   <h1>Desistir de um consórcio <span class="y">custa caro</span></h1>
