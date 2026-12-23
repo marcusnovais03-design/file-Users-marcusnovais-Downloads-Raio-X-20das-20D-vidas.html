@@ -4,7 +4,7 @@ O consórcio nunca vendeu tanto. E 56,9% das cotas de consórcio de imóveis fic
 
 Consórcio é um financiamento eficiente quando é estruturado: parcela que cabe no orçamento, prazo ligado ao objetivo e lance com estratégia. 🏡
 
-🤝 Trabalhamos com as maiores administradoras de consórcio do país. Me chama no link da bio.
+🤝 Quer estruturar seu patrimônio de forma eficiente? Me chame no link da bio.
 
 #consorcio #consorcioimobiliario #cartadecredito #planejamentofinanceiro #patrimonio
 
