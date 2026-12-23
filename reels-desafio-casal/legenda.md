@@ -16,7 +16,7 @@ E repare: nos primeiros 10 anos o patrimônio chega a R$ 280 mil. Nos 10 seguint
 
 O mais difícil não é a conta. É o casal manter a disciplina junto, com objetivo claro e um plano que cabe no orçamento dos dois.
 
-👇 Topam o desafio? Marque aqui quem vai investir com você.
+👇 Envia para o seu parceiro ou parceira e comecem juntos.
 
 📲 Quer montar o plano de vocês? Acesse o link na bio e me chama.
 
