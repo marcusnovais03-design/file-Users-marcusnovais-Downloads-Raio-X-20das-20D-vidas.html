@@ -127,3 +127,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-22 | tarde | Carrossel | Salário mínimo R$ 1.743: o que muda na empresa do casal | Mobills/ACidadeON ⚠️ decreto |
 | 2026-12-22 | tarde | Estático | Preço que não acompanha custo = lucro de presente | Precificação |
 | 2026-12-22 | tarde | Bônus | Casal empregador doméstico e o novo mínimo | eSocial doméstico |
+| 2026-12-23 | manhã | Reels | Ela faz/ele faz: Natal sem falar da empresa | Lee 2023 (Purdue) + Housel (liberdade) |
+| 2026-12-23 | manhã | Carrossel | Casal sócio: separar trabalho e família | Lee 2023 + Dreyer & Busch |
+| 2026-12-23 | manhã | Estático | Duas agendas: empresa e amor | Lee 2023 |
+| 2026-12-23 | manhã | Bônus negócios | Reunião de planejamento entre Natal e Ano-Novo | Planejamento |
