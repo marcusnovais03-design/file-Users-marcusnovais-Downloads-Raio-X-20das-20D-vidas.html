@@ -64,6 +64,7 @@ Todo carrossel novo segue este modelo. Base pronta para copiar: `carrossel-conso
 Quando o Marcus pedir um vídeo com legenda/texto por cima (base: `reels-desafio-casal/`):
 - Monte o texto no mesmo modelo visual do carrossel (creme, itálico Instrument Serif, amarelo `#ebc254`, tópicos numerados), em PNG transparente 1080x1920 (`overlay.html` + `shot.cjs`), com camada escura suave por trás para garantir leitura.
 - Título bem grande e chamativo (ex.: chamada em amarelo ~54px e título ~170px).
+- Margem lateral de segurança: texto a pelo menos 130px da borda esquerda e 120px da direita (o Reels corta as bordas).
 - Aplique sobre o vídeo dele com ffmpeg, em 1080x1920, mantendo o áudio original. O MP4 deve ter só uma trilha de vídeo e uma de áudio (`-map "[o]" -map 0:a`); confira com ffprobe antes de enviar.
 - Entregue sempre o vídeo MP4 final como anexo (nome legível, ex.: `Reels-tema.mp4`), mais a capa e a legenda com SEO. Não entregue só a imagem.
 - Não colocar nota de "simulação" no vídeo se ele não pedir.
