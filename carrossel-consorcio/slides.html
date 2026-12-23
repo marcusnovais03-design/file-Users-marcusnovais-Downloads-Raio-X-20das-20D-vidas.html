@@ -33,7 +33,6 @@
   .cta { font-family:"Inter Display","Inter",sans-serif; font-weight:900; font-size:46px; line-height:1.2; margin-top:34px; }
   .big { margin-top:34px; display:flex; flex-direction:column; gap:26px; }
   .big .row .tot strong { font-size:96px; }
-  .slide.plain { background:radial-gradient(120% 80% at 80% 0%, #24262b 0%, #111214 60%, #0b0b0c 100%); }
   .card { position:absolute; left:130px; right:130px; top:110px; border-radius:22px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.6); }
   .card img { display:block; width:100%; position:static; }
   .bars { margin-top:44px; display:flex; flex-direction:column; gap:30px; }
@@ -58,6 +57,18 @@
   .donut svg { flex:0 0 380px; }
   .donut .leg { display:flex; flex-direction:column; gap:26px; font-size:30px; font-weight:600; }
   .donut .leg i { display:inline-block; width:24px; height:24px; border-radius:50%; margin-right:14px; vertical-align:-3px; }
+  .slide.plain { background:radial-gradient(90% 70% at 85% 5%, #2a2c33 0%, #15161a 55%, #0c0c0e 100%); }
+  .slide.plain::before { content:""; position:absolute; inset:0; background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); opacity:.10; pointer-events:none; }
+  .slide.plain::after { content:""; position:absolute; left:70px; top:66px; width:90px; height:4px; background:#f3d46e; }
+  .slide.light { background:radial-gradient(90% 70% at 85% 5%, #ffffff 0%, #f5f1e8 55%, #ebe5d8 100%); color:#15161a; }
+  .slide.light::before { opacity:.07; }
+  .slide.light::after { background:#b8892a; }
+  .slide.light .tag, .slide.light .y { color:#a87a1f; }
+  .slide.light .lst div { border-color:#b8892a; } .slide.light .lst b { color:#a87a1f; }
+  .slide.light .bar .tr { background:rgba(0,0,0,.07); } .slide.light .bar .fi { background:#2a2c33; }
+  .slide.light .bar.g .fi { background:#c9982e; } .slide.light .bar.g strong { color:#a87a1f; }
+  .slide.light .bar.r .fi { background:#d9573f; } .slide.light .bar.r strong { color:#c4472f; }
+  .slide.light .note { opacity:.6; }
 </style></head>
 <body>
 <script>
@@ -103,7 +114,7 @@ const S=[
   <h1>Trabalhamos com <span class="y">as maiores administradoras de consórcio do país</span></h1>
   <div class="cta">Quer estruturar o seu de forma eficiente? Acesse o <span class="y">link na bio</span> e me chama.</div></div>`},
 ];
-S.forEach((o,i)=>{const s=document.createElement('section');s.className='slide'+(o.img?'':' plain');
+S.forEach((o,i)=>{const s=document.createElement('section');s.className='slide'+(o.img?'':' plain'+(i%2?' light':''));
   s.innerHTML=`${o.img?`<img src="img/${o.img}.jpg" style="object-position:${o.pos}"><div class="dim"></div>`:''}<div class="count">${String(i+1).padStart(2,'0')}/${String(S.length).padStart(2,'0')}</div>${o.h}<div class="foot"><div>Marcus Novais<span></span>Planejador Financeiro, CFP®</div>${i<S.length-1?'<div>deslize →</div>':''}</div>`;
   document.body.appendChild(s);});
 const all=[...document.querySelectorAll('.slide')];
