@@ -131,3 +131,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-23 | manhã | Carrossel | Casal sócio: separar trabalho e família | Lee 2023 + Dreyer & Busch |
 | 2026-12-23 | manhã | Estático | Duas agendas: empresa e amor | Lee 2023 |
 | 2026-12-23 | manhã | Bônus negócios | Reunião de planejamento entre Natal e Ano-Novo | Planejamento |
+| 2026-12-23 | tarde | Reels | Ele faz/ela faz: o desconto do IR que vence em dezembro (PGBL) | Regras PGBL + Housel |
+| 2026-12-23 | tarde | Carrossel | PGBL até o fim do ano: dedução de 12% | InfoMoney, InvestNews, BB |
+| 2026-12-23 | tarde | Estático | IPCA-15 fechou 2026 em 5,08%: rentabilidade real | IPCA-15 dez/2026 ⚠️ |
+| 2026-12-23 | tarde | Bônus negócios | Sócio só com lucro perde o PGBL | Pró-labore x lucro |
