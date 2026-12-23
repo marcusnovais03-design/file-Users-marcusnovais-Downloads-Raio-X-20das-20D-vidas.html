@@ -37,3 +37,24 @@ Quando encaixa, o conteúdo deixa de ser conteúdo e vira **lente**: não disput
 O padrão visual é o "NOVO PADRÃO VISUAL" do `banco-de-imagens/README.md` (foto escurecida em todos os slides, letra branca, destaque amarelo sem faixa preta). Montserrat branco + laranja só em Reels de frase estática.
 
 **Regra fixa (15/12/2026):** todo carrossel, Reels ou stories entregue vem **sempre com legenda com SEO** (`legenda.md` na pasta), sem precisar pedir.
+
+## Modelo visual padrão de carrossel (fixo desde 23/12/2026)
+
+Todo carrossel novo segue este modelo. Base pronta para copiar: `carrossel-consorcio-v2/` (slides.html, fonts/, shot.cjs).
+
+- **Formato:** 1080x1350.
+- **Fundo:** foto do Marcus em todos os slides, com tratamento de filme: sépia leve, saturação baixa, contraste suave, escurecida, com grão por cima.
+  - Slides com foto nítida: texto embaixo, sem cobrir o rosto, com degradê escuro na base. Varie o enquadramento entre os slides.
+  - Slides com gráfico ou texto longo: a mesma foto desfocada (blur forte) como fundo.
+- **Tipografia:**
+  - Título: Inter Display, negrito (700), letras juntas (letter-spacing -0,045em), cor creme `#efe6d7`.
+  - Frase de destaque: Instrument Serif itálico (arquivos em `fonts/`).
+  - Texto de apoio: Inter normal, creme.
+- **Cor de destaque:** amarelo dourado `#ebc254`, o mesmo tom em tudo (texto, números, gráficos). Nada de vermelho, laranja ou terracota.
+- **Alinhamento:** capa e último slide (CTA) alinhados à esquerda, embaixo. Slides com tópicos também à esquerda. Os demais podem ser centralizados.
+- **Tópicos:** sempre numerados (01, 02, 03) em Instrument Serif itálico amarelo, texto em Inter 500 creme, com linhas finas separando os itens, como num índice de revista.
+- **Gráficos:** sempre que houver número. Barras verticais em creme translúcido, com a barra de destaque em amarelo sólido. Rosca (donut) para percentuais, com o arco em amarelo.
+- **Elementos fixos:** numeração em pílula no canto superior direito (1/7) e assinatura pequena centralizada embaixo: "Marcus Novais · Planejador Financeiro, CFP®".
+- **Capa:** título em negrito creme e, embaixo, a frase de impacto em itálico amarelo.
+- **CTA:** a última linha em itálico, com a parte final em amarelo.
+- Fonte dos dados só em nota pequena, nunca em destaque.
