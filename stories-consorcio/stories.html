@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Stories consórcio</title>
+<style>
+  @font-face { font-family:"IS"; font-style:italic; src:url(fonts/InstrumentSerif-Italic.woff2) format("woff2"); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  :root { --cream:#efe6d7; --y:#ebc254; }
+  body { font-family:"Inter",sans-serif; color:var(--cream); background:#000; }
+  .slide { width:1080px; height:1920px; position:relative; overflow:hidden; background:#1a1612; }
+  body.single .slide { display:none; } body.single .slide.on { display:block; }
+  .bg { position:absolute; inset:0; background:url(img/marcus.jpg) center/cover no-repeat; filter:sepia(.35) saturate(.75) contrast(.92) brightness(.78); }
+  .bg.blur { filter:sepia(.35) saturate(.7) contrast(.9) brightness(.62) blur(26px); transform:scale(1.15); }
+  .tone { position:absolute; inset:0; background:linear-gradient(180deg, rgba(38,28,20,.5) 0%, rgba(38,28,20,.1) 30%, rgba(20,15,11,.65) 55%, rgba(15,11,8,.92) 100%); mix-blend-mode:multiply; }
+  .tone.full { background:rgba(24,18,13,.45); }
+  .grain { position:absolute; inset:0; opacity:.13; background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+  .c { position:absolute; left:90px; right:90px; text-shadow:0 2px 24px rgba(0,0,0,.35); }
+  .c.mid { top:50%; transform:translateY(-50%); text-align:center; }
+  .c.bot { bottom:300px; text-align:left; left:80px; right:80px; }
+  h1 { font-family:"Inter Display","Inter",sans-serif; font-weight:700; font-size:96px; line-height:.98; letter-spacing:-.045em; }
+  .it { font-family:"IS",serif; font-style:italic; font-size:104px; line-height:.95; margin-top:18px; }
+  .y { color:var(--y); }
+  .sm { font-size:38px; line-height:1.3; opacity:.92; margin-top:30px; }
+  .note { font-size:22px; opacity:.55; margin-top:30px; }
+  .sig { position:absolute; left:0; right:0; bottom:180px; text-align:center; font-size:24px; font-weight:500; letter-spacing:.04em; opacity:.6; }
+  .tp { list-style:none; margin-top:40px; border-top:1px solid rgba(239,230,215,.28); }
+  .tp li { display:grid; grid-template-columns:100px 1fr; align-items:baseline; padding:26px 0; border-bottom:1px solid rgba(239,230,215,.28); }
+  .tp .n { font-family:"IS",serif; font-style:italic; font-size:56px; line-height:1; color:var(--y); }
+  .tp .x { font-size:40px; font-weight:500; letter-spacing:-.015em; }
+</style></head><body>
+
+<section class="slide"><div class="bg blur" style="background-position:50% 30%"></div><div class="tone full"></div><div class="grain"></div>
+ <div class="c mid"><h1>O consórcio nunca vendeu tanto.</h1>
+  <div class="it y">E mais da metade fica pelo caminho.</div>
+  <div style="display:flex;justify-content:center;margin-top:70px"><svg width="520" height="520" viewBox="0 0 420 420">
+   <circle cx="210" cy="210" r="165" fill="none" stroke="rgba(239,230,215,.22)" stroke-width="38"/>
+   <circle cx="210" cy="210" r="165" fill="none" stroke="#ebc254" stroke-width="38" stroke-dasharray="589.9 1036.7" transform="rotate(-90 210 210)"/>
+   <text x="210" y="222" text-anchor="middle" fill="#efe6d7" font-family="IS" font-style="italic" font-size="110">56,9%</text>
+   <text x="210" y="272" text-anchor="middle" fill="#efe6d7" fill-opacity=".8" font-family="Inter" font-size="26">das cotas excluídas</text></svg></div>
+  <div class="sm">No consórcio de imóveis: desistência<br>ou parcela que parou de ser paga.</div>
+  <div class="note">Banco Central, dez/2024.</div></div>
+ <div class="sig">Marcus Novais · Planejador Financeiro, CFP®</div></section>
+
+<section class="slide"><div class="bg" style="background-position:50% 10%"></div><div class="tone"></div><div class="grain"></div>
+ <div class="c bot"><h1>Consórcio é um financiamento eficiente.</h1>
+  <div class="it y">Quando é estruturado.</div>
+  <ul class="tp">
+   <li><span class="n">01</span><span class="x">Parcela que cabe no orçamento</span></li>
+   <li><span class="n">02</span><span class="x">Prazo ligado ao objetivo</span></li>
+   <li><span class="n">03</span><span class="x">Lance com estratégia</span></li></ul>
+  <div class="sm">Quer estruturar seu patrimônio<br>de forma eficiente? <b>Me chame.</b></div></div>
+ <div class="sig">Marcus Novais · Planejador Financeiro, CFP®</div></section>
+
+<script>
+const all=[...document.querySelectorAll('.slide')];
+window.show=i=>{document.body.classList.add('single');all.forEach((s,j)=>s.classList.toggle('on',j===i));};
+</script></body></html>

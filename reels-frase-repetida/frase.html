@@ -1,0 +1,16 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Frase repetida</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:url(papel.png);font-family:"Inter",sans-serif;overflow:hidden;position:relative}
+.b{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center}
+.l{font-size:50px;font-weight:500;letter-spacing:-.01em;line-height:1.5;color:#1d1f24;opacity:0;white-space:nowrap}
+.s{position:absolute;left:0;right:0;bottom:240px;text-align:center;font-size:32px;font-weight:600;color:rgba(29,31,36,.45);opacity:0}
+</style></head><body><div class="b" id="b"></div><div class="s" id="s">Siga @mnovais</div>
+<script>
+const F='investir até os juros pagarem as contas.';
+const N=9,b=document.getElementById('b');
+for(let i=0;i<N;i++){const d=document.createElement('div');d.className='l';d.textContent=F;b.appendChild(d);}
+const L=[...document.querySelectorAll('.l')];
+window.at=t=>{L.forEach((d,i)=>{const st=0.4+i*0.55,a=Math.max(0,Math.min(1,(t-st)/0.5));const tgt=1-i*0.105;d.style.opacity=(a*tgt).toFixed(3);d.style.filter=`blur(${(i*0.18).toFixed(2)}px)`;});
+document.getElementById('s').style.opacity=Math.max(0,Math.min(1,(t-6)/0.6));};
+at(0);
+</script></body></html>
