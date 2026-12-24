@@ -139,3 +139,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-24 | manhã | Carrossel | Melhor presente para os filhos não cabe na árvore | Tesouro Educa+ (exemplo) + Housel |
 | 2026-12-24 | manhã | Estático | Tempo de juros compostos não se compra depois | Housel |
 | 2026-12-24 | manhã | Bônus negócios | Reserva da empresa a partir de janeiro | Caixa |
+| 2026-12-24 | tarde | Reels | Ela faz/ele faz: o presente que não serviu (trocas) | CDC art. 49 + Procons/Idec |
+| 2026-12-24 | tarde | Carrossel | Resumo da semana: 5 números para 2027 | IPCA-15, Focus 21/12, salário mínimo, RPM |
+| 2026-12-24 | tarde | Estático | Presente na gaveta é dinheiro parado | CDC |
+| 2026-12-24 | tarde | Bônus negócios | Política de trocas pós-Natal na loja do casal | CDC |
