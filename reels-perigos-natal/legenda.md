@@ -1,15 +1,15 @@
 # Legenda SEO — Reels 3 perigos da noite de Natal
 
-3 perigos da noite de Natal para o seu dinheiro (e não é o pavê) 🎄
+3 perigos da noite de NATAL para o seu dinheiro (e não é o pavê) 🎄
 
 01 · A recomendação
-Seu tio não sabe seu perfil, seus objetivos nem quanto você tem. Mas sabe exatamente onde você deveria investir.
+Seu TIO não sabe seu perfil, seus objetivos nem quanto você tem. Mas sabe exatamente onde você deveria investir.
 
 02 · A rentabilidade
-Seu primo te contou que ganhou 300%. Ele só esqueceu de contar as vezes em que perdeu.
+Seu PRIMO te contou que ganhou 300%. Ele só esqueceu de contar as vezes em que perdeu.
 
 03 · A promessa
-"Rende 5% ao mês, garantido." Se é tão bom, por que ele está oferecendo na mesa da ceia?
+"RENDE 5% ao mês, garantido." Se é tão bom, por que ele está oferecendo na mesa da ceia?
 
 Investimento não se escolhe pela conversa mais animada da noite. Se escolhe pelo seu perfil, pelo seu objetivo e pelo seu prazo. E promessa de retorno alto e garantido é o primeiro sinal de alerta. 🚩
 
