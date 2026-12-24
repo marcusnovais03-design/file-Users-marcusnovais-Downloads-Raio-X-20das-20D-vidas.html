@@ -135,3 +135,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-23 | tarde | Carrossel | PGBL até o fim do ano: dedução de 12% | InfoMoney, InvestNews, BB |
 | 2026-12-23 | tarde | Estático | IPCA-15 fechou 2026 em 5,08%: rentabilidade real | IPCA-15 dez/2026 ⚠️ |
 | 2026-12-23 | tarde | Bônus negócios | Sócio só com lucro perde o PGBL | Pró-labore x lucro |
+| 2026-12-24 | manhã | Reels | Ele faz/ela faz: o presente que cresce junto (filhos) | Simulação própria + Housel |
+| 2026-12-24 | manhã | Carrossel | Melhor presente para os filhos não cabe na árvore | Tesouro Educa+ (exemplo) + Housel |
+| 2026-12-24 | manhã | Estático | Tempo de juros compostos não se compra depois | Housel |
+| 2026-12-24 | manhã | Bônus negócios | Reserva da empresa a partir de janeiro | Caixa |
