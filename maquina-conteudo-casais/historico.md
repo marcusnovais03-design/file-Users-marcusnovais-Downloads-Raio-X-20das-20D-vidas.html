@@ -143,3 +143,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-24 | tarde | Carrossel | Resumo da semana: 5 números para 2027 | IPCA-15, Focus 21/12, salário mínimo, RPM |
 | 2026-12-24 | tarde | Estático | Presente na gaveta é dinheiro parado | CDC |
 | 2026-12-24 | tarde | Bônus negócios | Política de trocas pós-Natal na loja do casal | CDC |
+| 2026-12-25 | manhã | Reels | Ele faz/ela faz: o brilho do presente dura quanto? | Adaptação hedônica + O'Brien & Kassirer 2019 + Housel |
+| 2026-12-25 | manhã | Carrossel | Por que a alegria do presente passa rápido | Brickman 1978 ⚠️ + UChicago 2019 + Housel |
+| 2026-12-25 | manhã | Estático | Alegria de dar dura mais que a de receber | UChicago 2019 |
+| 2026-12-25 | manhã | Bônus negócios | Adaptação hedônica do cliente | Analogia |
