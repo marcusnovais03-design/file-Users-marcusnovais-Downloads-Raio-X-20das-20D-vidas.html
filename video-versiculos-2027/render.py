@@ -25,12 +25,12 @@ def alpha(im,a):
 ease=lambda x: 1-(1-min(1,max(0,x)))**3
 # camada do gancho
 txt=Image.new('RGBA',(W,H)); d=ImageDraw.Draw(txt)
-center(d,372,'O versículo que você pausar é',F('Montserrat-Regular',52),'white')
-center(d,440,'para as suas finanças em 2027',F('Montserrat-Bold',56),'white')
+center(d,926,'O versículo que você pausar é',F('Montserrat-Regular',52),'white')
+center(d,994,'para as suas finanças em 2027',F('Montserrat-Bold',56),'white')
 sh=Image.new('RGBA',(W,H)); sh.putalpha(txt.getchannel('A').filter(ImageFilter.GaussianBlur(9)).point(lambda v:int(v*.55)))
 hooklayer=Image.alpha_composite(sh,txt)
 yy=np.arange(H)[:,None,None]/H
-dark=(.80-.30*np.clip(1-yy/.42,0,1)**.7)   # escurece o céu para o texto ler bem
+dark=.66-.14*np.exp(-((yy-.5)/.09)**2)   # escurece o quadro, um pouco mais atrás da frase
 def wrap(t,f,mw):
     L=[];c=''
     for w in t.split():
