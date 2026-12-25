@@ -69,5 +69,12 @@ e = np.clip(smooth(abs(v), 9600)/.03, 0, 1); duck = 1-.5*smooth(e, 14400)
 tt = np.arange(N)/SR; fade = np.minimum(1, tt/1.2)*np.minimum(1, (TOTAL-tt)/2.5)
 out = mus*(duck*fade)[:, None]*.75 + v[:, None]
 sf.write(f'{O}/mix.wav', out*.93/abs(out).max(), SR); sf.write(f'{O}/voz.wav', v, SR)
+# versão sem música: voz + som ambiente da própria gravação, para as pausas não ficarem mudas
+amb = np.zeros(N)
+if GRAV:
+    w = int(.8*SR); c = min((G[i:i+w] for i in range(int(.2*SR), len(G)-w, SR//20)), key=lambda x: abs(x).max()); h = w//2
+    win = np.sin(np.pi*np.arange(w)/w)
+    for i in range(0, N-w, h): amb[i:i+w] += c*win
+sem = (v*.93/abs(v).max() + amb)*np.minimum(1, (TOTAL-tt)/1.5); sf.write(f'{O}/mix_sem.wav', sem/max(1, abs(sem).max()/.95), SR)
 json.dump(dict(total=TOTAL, fim=round(end, 3), falas=ev), open(f'{O}/tempos.json', 'w'), ensure_ascii=False, indent=1)
 print(TOTAL, end, [(e['t'], e['d']) for e in ev])
