@@ -147,3 +147,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-25 | manhã | Carrossel | Por que a alegria do presente passa rápido | Brickman 1978 ⚠️ + UChicago 2019 + Housel |
 | 2026-12-25 | manhã | Estático | Alegria de dar dura mais que a de receber | UChicago 2019 |
 | 2026-12-25 | manhã | Bônus negócios | Adaptação hedônica do cliente | Analogia |
+| 2026-12-25 | tarde | Reels | Ele faz/ela faz: a casa fica sozinha no Réveillon | CNseg ~17% ⚠️ + Housel |
+| 2026-12-25 | tarde | Carrossel | Seguro residencial: 8 em cada 10 casas sem | CNseg + Revista Apólice |
+| 2026-12-25 | tarde | Estático | Seguram o carro, mas não a casa | CNseg |
+| 2026-12-25 | tarde | Bônus negócios | Seguro empresarial e lucros cessantes | Proteção PJ |
