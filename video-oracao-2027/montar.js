@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'),fs=require('fs'),{spawn,execFileSync:ex,execFile}=require('child_process');
 const [O,U,out]=process.argv.slice(2),T=JSON.parse(fs.readFileSync(O+'/tempos.json')),FPS=30,X=.4,K=4,N=Math.round(T.total*FPS);
 // por fala: [vídeo, início, velocidade, altura do texto]
-const C=[['IMG_5771',4.4,1,480],['IMG_3356',29.6,1,600],['IMG_5771',0,.93,490],['IMG_3356',0,1,400],['IMG_3356',36,1,600],['IMG_1561',5.6,1,1270],['IMG_7810',0,1,1330],['IMG_2196',1,1,480],['IMG_3356',9.6,1,1260],['IMG_3356',47.7,1,600],['IMG_0330',.2,.53,480],[0,0,0,480]];
+const C=[['IMG_5771',4.4,1,480],['IMG_3356',29.6,1,600],['IMG_5771',0,.93,490],['IMG_3356',0,1,400],['IMG_3356',36,1,600],['IMG_1561',5.6,1,1270],['IMG_7810',0,1,1330],['IMG_2196',1,1,480],['IMG_3356',9.6,1,1260],['IMG_3356',47.7,1,600],['IMG_0330',.1,.5,480],[0,0,0,480]];
 const src=n=>U+'/'+fs.readdirSync(U).find(f=>f.includes(n)),HLG=['IMG_5771','IMG_7810','IMG_2196'];
 const cut=k=>k==0?0:k>=11?T.total:Math.round(Math.max(T.falas[k].t-.45,T.falas[k-1].t+T.falas[k-1].d+.1)*FPS)/FPS;
 const run=a=>new Promise((r,j)=>execFile('ffmpeg',['-y','-loglevel','error',...a],(e,_,s)=>e?j(s||e):r()));

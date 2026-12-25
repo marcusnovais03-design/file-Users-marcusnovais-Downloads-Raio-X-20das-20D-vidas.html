@@ -1,12 +1,18 @@
-"""Narração (Kokoro) + trilha sintetizada. Uso: python3 audio.py <pasta com modelos> <pasta de saída>"""
+"""Narração + trilha sintetizada. Uso: python3 audio.py <gravação tratada.wav | pasta com modelos Kokoro> <pasta de saída>"""
 import sys, json, numpy as np, soundfile as sf
-from kokoro_onnx import Kokoro
 M, O = sys.argv[1:3]; SR = 48000
-k = Kokoro(f'{M}/kokoro-v1.0.onnx', f'{M}/voices-v1.0.bin')
+GRAV = M.endswith('.wav')
+if GRAV: G, _ = sf.read(M)
+else:
+    from kokoro_onnx import Kokoro
+    k = Kokoro(f'{M}/kokoro-v1.0.onnx', f'{M}/voices-v1.0.bin')
+# início e fim de cada fala na gravação
+TR = [(3.93, 5.98), (6.5, 9.98), (10.5, 13.5), (14.05, 16.65), (17.2, 19.92), (20.38, 23.27), (24.33, 28.35), (28.36, 29.95), (30.82, 34.42), (34.44, 36.22), (36.7, 39.72), (39.98, 43.07)]
+def rms(x): b = x[:len(x)//960*960].reshape(-1, 960); e = np.sqrt((b**2).mean(1)); return np.sqrt((e[e > .15*e.max()]**2).mean())
 # (fala, texto na tela, pausa depois). *palavra* = destaque dourado, | = quebra de linha
 L = [("O que eu espero de dois mil e vinte e sete?", "O que eu espero|de *2027*?", .9),
  ("Minha oração está em Provérbios trinta, versículos sete a nove.", "Minha oração está em|*Provérbios 30:7-9*", .9),
- ("Senhor, só te peço duas coisas nesta vida.", "Senhor, só te peço|*duas coisas*|nesta vida:", .9),
+ ("Senhor, só te peço duas coisas nesta vida.", "Senhor, só te peço|*duas coisas*|nessa vida:", .9),
  ("Que eu viva longe da mentira e da falsidade.", "Que eu viva longe|da *mentira*|e da *falsidade*,", .7),
  ("E que eu não tenha nem de menos, nem de mais.", "e que eu não tenha|nem de *menos*,|nem de *mais*.", .7),
  ("Dá-me apenas o necessário para cada dia.", "Dá-me apenas|o *necessário*|para cada dia.", 1.3),
@@ -17,10 +23,17 @@ L = [("O que eu espero de dois mil e vinte e sete?", "O que eu espero|de *2027*?
  ("Que em dois mil e vinte e sete não me falte o pão.", "Que em *2027*|não me falte|o *pão*.", .6),
  ("E que eu nunca me esqueça de Deus.", "E que eu nunca|me esqueça|de *Deus*.", 1.0)]
 t = 1.0; ev = []; parts = []
-for fala, tela, pausa in L:
-    a, sr = k.create(fala, voice='pm_alex', speed=.88, lang='pt-br')
-    i = np.where(abs(a) > .01 * abs(a).max())[0]; a = a[max(i[0]-400, 0):i[-1]+2000]
-    a = np.interp(np.arange(len(a)*2)/2, np.arange(len(a)), a)
+if GRAV: alvo = np.median([rms(G[int(s*SR):int(e*SR)]) for s, e in TR])
+for n, (fala, tela, pausa) in enumerate(L):
+    if GRAV:
+        s, e = TR[n]; a = G[int(s*SR):int(e*SR)].copy(); f = int(.025*SR)
+        a[:f] *= np.linspace(0, 1, f); a[-f:] *= np.linspace(1, 0, f)
+        a *= np.clip(alvo/rms(a), .7, 1.5)
+        if n in (6, 8): pausa = .12  # frase contínua na gravação
+    else:
+        a, sr = k.create(fala, voice='pm_alex', speed=.88, lang='pt-br')
+        i = np.where(abs(a) > .01 * abs(a).max())[0]; a = a[max(i[0]-400, 0):i[-1]+2000]
+        a = np.interp(np.arange(len(a)*2)/2, np.arange(len(a)), a)
     d = len(a)/SR; parts.append((t, a)); ev.append(dict(t=round(t, 3), d=round(d, 3), pausa=pausa, txt=tela, fala=fala)); t += d + pausa
 end = t; TOTAL = round(t + 5.0, 1); N = int(TOTAL*SR)
 v = np.zeros(N)
