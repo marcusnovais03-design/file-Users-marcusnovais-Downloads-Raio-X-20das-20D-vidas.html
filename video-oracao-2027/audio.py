@@ -5,6 +5,7 @@ M, O = sys.argv[1:3]; SR = 48000
 k = Kokoro(f'{M}/kokoro-v1.0.onnx', f'{M}/voices-v1.0.bin')
 # (fala, texto na tela, pausa depois). *palavra* = destaque dourado, | = quebra de linha
 L = [("O que eu espero de dois mil e vinte e sete?", "O que eu espero|de *2027*?", .9),
+ ("Minha oração está em Provérbios trinta, versículos sete a nove.", "Minha oração está em|*Provérbios 30:7-9*", .9),
  ("Senhor, só te peço duas coisas nesta vida.", "Senhor, só te peço|*duas coisas*|nesta vida:", .9),
  ("Que eu viva longe da mentira e da falsidade.", "Que eu viva longe|da *mentira*|e da *falsidade*,", .7),
  ("E que eu não tenha nem de menos, nem de mais.", "e que eu não tenha|nem de *menos*,|nem de *mais*.", .7),
