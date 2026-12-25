@@ -13,6 +13,6 @@ function text(f,t,out,yc,tag){const lines=f.txt.split('|').map(l=>{let on=false;
  if(tag){g.save();g.globalAlpha=o*ss((t-f.t)/.5)*.95;g.textAlign='center';g.font='600 44px C';sh(14);g.fillStyle='#fffaf0';g.fillText('Provérbios 30:7-9',540,y0+lh*(lines.length-1)+lh*.5+62);g.restore()}}
 window.init=async(x,y)=>{T=x;Y=y;await document.fonts.load('600 90px C');await document.fonts.load('italic 600 90px C')};
 window.frame=t=>{g.clearRect(0,0,W,H);T.falas.forEach((f,k)=>{const nx=T.falas[k+1],out=nx?Math.max(nx.t-.6,f.t+f.d-.05):T.fim-.5;if(t>f.t-.3&&t<out+.4)text(f,t,out,Y[k],k>1&&k<10)});
- const e=ss((t-T.fim)/.7);if(e>0){scrim(480,620,e);g.save();g.globalAlpha=e;g.textAlign='center';g.textBaseline='middle';sh(26);const d=(1-e)*22;g.fillStyle='#fffaf0';g.font='600 104px C';g.fillText('E você, o que',540,315+d);g.fillText('espera de',540,422+d);g.font='italic 600 170px C';g.fillStyle='#ffd98c';g.fillText('2027?',540,550+d);sh(14);g.font='600 44px C';g.fillStyle='#fffaf0';g.fillText('Paráfrase de Provérbios 30:7-9',540,695+d);g.restore()}
+ const e=ss((t-T.fim)/.7);if(e>0){scrim(480,620,e);g.save();g.globalAlpha=e;g.textAlign='center';g.textBaseline='middle';sh(26);const d=(1-e)*22;g.fillStyle='#fffaf0';g.font='600 104px C';g.fillText('E você, o que',540,315+d);g.fillText('espera de',540,422+d);g.font='italic 600 170px C';g.fillStyle='#ffd98c';g.fillText('2027?',540,550+d);sh(14);g.font='600 44px C';g.fillStyle='#fffaf0';g.fillText('Provérbios 30:7-9',540,695+d);g.restore()}
  return c.toDataURL('image/png')};
 </script>
