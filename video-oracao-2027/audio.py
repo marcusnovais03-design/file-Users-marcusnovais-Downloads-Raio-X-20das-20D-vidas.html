@@ -12,7 +12,7 @@ L = [("O que eu espero de dois mil e vinte e sete?", "O que eu espero|de *2027*?
  ("Dá-me apenas o necessário para cada dia.", "Dá-me apenas|o *necessário*|para cada dia.", 1.3),
  ("Porque, com dinheiro sobrando, posso achar que não preciso de ti,", "Porque, com|dinheiro sobrando,|posso achar que|*não preciso de ti*", .3),
  ("e esquecer quem tu és.", "e esquecer|*quem tu és*.", .9),
- ("E na falta dele, posso acabar roubando,", "E, na falta dele,|posso acabar|*roubando*", .3),
+ ("E na falta dele, posso acabar me desviando do caminho,", "E, na falta dele,|posso acabar|*me desviando*|do caminho,", .3),
  ("e envergonhando o teu nome.", "e envergonhando|o *teu nome*.", 1.5),
  ("Que em dois mil e vinte e sete não me falte o pão.", "Que em *2027*|não me falte|o *pão*.", .6),
  ("E que eu nunca me esqueça de Deus.", "E que eu nunca|me esqueça|de *Deus*.", 1.0)]
