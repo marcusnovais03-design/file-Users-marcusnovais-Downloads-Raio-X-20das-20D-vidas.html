@@ -151,3 +151,7 @@ Use para não repetir temas. Formato: data | turno | formato | tema | fonte prin
 | 2026-12-25 | tarde | Carrossel | Seguro residencial: 8 em cada 10 casas sem | CNseg + Revista Apólice |
 | 2026-12-25 | tarde | Estático | Seguram o carro, mas não a casa | CNseg |
 | 2026-12-25 | tarde | Bônus negócios | Seguro empresarial e lucros cessantes | Proteção PJ |
+| 2026-12-26 | manhã | Reels | Ele faz/ela faz: a carta do reajuste do plano de saúde | ANS 5,11% + pools coletivos |
+| 2026-12-26 | manhã | Carrossel | Plano de saúde do casal: como reajusta | ANS + Folha PE + Band |
+| 2026-12-26 | manhã | Estático | Proteção que não se paga não protege | ANS |
+| 2026-12-26 | manhã | Bônus negócios | Plano de saúde pelo CNPJ (pool até 29 vidas) | ANS |
