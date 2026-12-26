@@ -1,4 +1,4 @@
-# Reels — Casio de 20 dólares x Rolex (~45s, fala do Marcus)
+# Reels — Casio de 20 dólares x Rolex (~50s, fala do Marcus)
 
 **Texto na tela (início):** creme "Um relógio de 20 dólares" / amarelo itálico "marca a hora melhor que um Rolex."
 
@@ -10,18 +10,21 @@ Tem gente com um relógio de 20 dólares no pulso que marca a hora melhor do que
 O fabricante garante um erro de no máximo 30 segundos por mês. Cerca de um segundo por dia.
 O Rolex, que custa dezenas de milhares de reais, garante até dois segundos por dia. No mês, pode passar de um minuto.
 
-## 14–26s · Tradução
+## 14–24s · Tradução
 E não é defeito. É engenharia.
-O Casio tem um cristal de quartzo que vibra mais de 32 mil vezes por segundo, comandado por uma bateria.
-O Rolex é mecânico: centenas de peças, molas e engrenagens montadas à mão. É uma obra de arte, mas engrenagem sofre com temperatura, posição e movimento.
+O Casio tem um cristal de quartzo que vibra mais de 32 mil vezes por segundo e mantém o ritmo o tempo todo.
+O Rolex é mecânico: centenas de peças montadas à mão. Uma obra de arte, mas que sente temperatura, posição e movimento.
+Ou seja: o que faz a hora certa não é o preço do relógio. É o mecanismo que está trabalhando lá dentro.
 
-## 26–36s · Tensão
-Então quem compra um Rolex não está pagando pela hora certa. Está pagando por história, acabamento, status. E tudo bem, desde que saiba disso.
-O problema é quando a pessoa faz o mesmo com o dinheiro: acha que o produto mais caro, com a taxa mais alta, é automaticamente o que entrega mais.
+## 24–40s · Tensão (paralelo com o patrimônio)
+Com o seu patrimônio é igual.
+Não adianta ter os produtos mais bonitos, a carteira mais sofisticada, se não tem ninguém acertando o ritmo.
+E relógio não atrasa de uma vez. Atrasa um segundo por dia. Patrimônio também: uma taxa que ninguém revisou, um imposto que dava para evitar, um objetivo que mudou e a carteira não mudou junto.
+Ninguém percebe no dia. Percebe em dez anos.
 
-## 36–45s · Âncora + CTA
-Preço não é sinônimo de resultado. Antes de pagar caro, pergunte pelo que você está pagando.
-Quer saber se a sua carteira está pagando por resultado ou só por embalagem? Acesse o link na bio e me chama.
+## 40–50s · Âncora + CTA
+O que faz a diferença é ter a pessoa certa cuidando do seu patrimônio: alguém que conhece seus objetivos, acompanha de perto e ajusta a rota antes do atraso virar prejuízo.
+Quer alguém cuidando do ritmo do seu patrimônio? Acesse o link na bio e me chama.
 
 ---
 
@@ -30,7 +33,7 @@ Quer saber se a sua carteira está pagando por resultado ou só por embalagem? A
 - Rolex "Superlative Chronometer": precisão garantida de −2/+2 s/dia (até ~60 s/mês). Na prática, muitos Rolex ficam bem abaixo disso.
 - Cristal de quartzo dos relógios: 32.768 vibrações por segundo.
 
-**Cuidado:** o Casio não é o "único" relógio mais preciso que um Rolex. Qualquer relógio de quartzo comum tende a ser mais preciso que um mecânico. Por isso o roteiro não usa "único".
+**Cuidado:** o Casio não é o "único" relógio mais preciso que um Rolex; qualquer quartzo comum tende a ser mais preciso que um mecânico. Por isso o roteiro não usa "único".
 
 **Opções de gancho (teste das 4 perguntas):**
 1. Tem gente com um relógio de 20 dólares no pulso que marca a hora melhor do que um Rolex. *(escolhido)*
